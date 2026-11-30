@@ -1,11 +1,147 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-11-27T17:26:09.362Z",
+  "generatedAt": "2026-11-30T06:03:54.793Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "ad87a09278383bef867653f37c8289943947f4e6",
+        "subject": "fix(deps): update compose-ai-tools to v2.105.0 (#1839)",
+        "at": "2026-11-30T05:57:53Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "13d48a4af3bad80031303d1bb4cf7ec86ab42b7b",
+        "subject": "chore(deps): update yschimke/android-simulator action to v0.9.0 (#1838)",
+        "at": "2026-11-30T00:53:54Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "1340d8104ecd7140414fc5214dcdbdd898f14c3e",
+        "subject": "fix(deps): update ktfmt.gradle to v0.29.0 (#1837)",
+        "at": "2026-11-29T21:22:14Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "14cc219fb94c9388901827bf654ed6586bab96c6",
+        "subject": "chore(deps): update yschimke/android-simulator action to v0.8.0 (#1836)",
+        "at": "2026-11-29T18:53:03Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "ba657354eccc11bfb2aa89ebe76438373afddc4a",
+        "subject": "chore(deps): update compose-ai-tools (#1835)",
+        "at": "2026-11-29T18:49:14Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "69b22c0fca56a73fad8741c5e2930139c04ccf49",
+        "subject": "ci: report a requirable Simulator status on every PR (#1834)",
+        "at": "2026-11-29T15:34:21Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "71a102df8dd274d361b9412c57106e77c071bd6b",
+        "subject": "ci: run the simulator tests through android-simulator's reusable workflow (#1833)",
+        "at": "2026-11-29T15:20:50Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "a3301db2f93098b489c2f68a6b999c19dd46c4f7",
+        "subject": "test(simulator): zero-tap restore proves a live session end to end (#1832)",
+        "at": "2026-11-29T15:08:45Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "3e64bf6369ea07bb4be43e7a8a5ae747bc9ca76f",
+        "subject": "test(simulator): sign in through the phone's own browser (HARC_BROWSER=device) (#1829)",
+        "at": "2026-11-29T14:19:10Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "3a3437c582af4df589b604003ff762e00d8c7b72",
+        "subject": "ci: drop the Intel Mac desktop installer (#1831)",
+        "at": "2026-11-29T14:15:53Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "047c9dcdf5b9aefa7c986989f37491b894db7783",
+        "subject": "chore(deps): update yschimke/compose-ai-tools digest to 1e963a8 (#1830)",
+        "at": "2026-11-29T14:08:58Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "5c8457f21ead603f8daee7ada118daa611bfdc8b",
+        "subject": "test: simulator tests against a real Home Assistant, starting with zero-tap restore (#1827)",
+        "at": "2026-11-29T10:08:10Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "b58ad4ceb15d20f54e0cfe33eb98520665955496",
+        "subject": "chore(deps): update yschimke/compose-ai-tools digest to 67bec3d (#1828)",
+        "at": "2026-11-29T09:55:41Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "3dfc8c63d681281ad93da9d9e456696bb1286dc1",
+        "subject": "chore(deps): update yschimke/compose-ai-tools digest to 01f5e38 (#1826)",
+        "at": "2026-11-28T16:51:02Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "fe3e87c70cf51b52e95b602aa1695e2c1eb9f45d",
+        "subject": "chore(deps): update yschimke/compose-ai-tools digest to f0fc495 (#1825)",
+        "at": "2026-11-28T13:35:58Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "9dd9ab77ef53156b87b762ab74c8383aa181da86",
+        "subject": "chore(deps): update yschimke/compose-ai-tools digest to a110c0a (#1824)",
+        "at": "2026-11-28T06:24:51Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "ed214c397c0939ad36d2281e72f8ec8e6d7241ef",
+        "subject": "chore(deps): update yschimke/compose-ai-tools digest to ae16a71 (#1823)",
+        "at": "2026-11-28T02:44:10Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "4618bcd8aeb994d144123cb72a0d8eb4fdd0ba75",
         "subject": "chore(deps): update gradle to v9.9.3 (#1822)",
@@ -346,142 +482,6 @@
         "sha": "453e1e0eac345b34f954058c1c866ddfa251377e",
         "subject": "refactor: modernize AppGraph with Metro 1.6 bindings and preview graph (#1774)",
         "at": "2026-11-24T14:04:43Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "df8b5a54e14bfc73869fb84203131bf3c44c2c03",
-        "subject": "chore(deps): update compose-ai-tools (#1777)",
-        "at": "2026-11-24T13:41:23Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a0caaf556e2150cd92f8ac7f7445064b7c66a41f",
-        "subject": "fix: dashboard agent finds designs by word, drafts in fewer calls, retries busy providers (#1775)",
-        "at": "2026-11-24T13:35:04Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "7b596ba302696b21685b457c60000d11404ea787",
-        "subject": "feat: modernize Navigation 3 back stack, Material 3 Expressive host theme, and lifecycle collection (#1767)",
-        "at": "2026-11-24T11:54:25Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "2fbe6e637cdf3b0aea542316590d78e6f8aff41d",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to a58a334 (#1771)",
-        "at": "2026-11-24T11:09:36Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "180fe6f989592de7651c6255e795ab6b626d9300",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-ui-builder-bom to v3.157.0 (#1768)",
-        "at": "2026-11-24T10:55:41Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "6b96302ec4c549fa118a39c2a230aacb6a467f47",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to 072d0a7 (#1766)",
-        "at": "2026-11-24T07:57:10Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "2e3fde5db02af1511a05f5c7144f147b37317fad",
-        "subject": "chore(main): release 0.1.104 (#1765)",
-        "at": "2026-11-24T07:42:27Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "8059c7bf167b18daa88024b23303088138aab51a",
-        "subject": "chore(deps): update anthropics/claude-code-action action to v1.0.288 (#1763)",
-        "at": "2026-11-24T00:42:45Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "e785746f8c528f470d25e7487f2449f375d69e74",
-        "subject": "fix: re-render actions attribute changes and sync panel view route (#1761)",
-        "at": "2026-11-24T00:21:51Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "fd1746ff2d43d9f181a618eb0d0ddeb64c14370c",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-ui-builder-bom to v3.156.0 (#1764)",
-        "at": "2026-11-23T23:46:16Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "35909b20ee97a2f431dec9e7e90efb0b13877319",
-        "subject": "docs: specify PR monitoring for CI failures, merge conflicts, and comments (#1762)",
-        "at": "2026-11-23T23:34:26Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "1948856563bff469f7de478eb29e2a677932125a",
-        "subject": "chore(main): release 0.1.103 (#1753)",
-        "at": "2026-11-23T23:04:40Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "7ecb8f51b1fca8727c7e9dab03dfaac462ecbd4a",
-        "subject": "feat: hide unmapped semantic action buttons via Remote Compose visibility (#1759)",
-        "at": "2026-11-23T23:04:03Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "4a49747f08dc08bf8315907358dfec9eaa3df461",
-        "subject": "chore(deps): update anthropics/claude-code-action action to v1.0.287 (#1760)",
-        "at": "2026-11-23T22:53:50Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "da4d17e7c9fdb471eb0859c4b474cfffa5d120f9",
-        "subject": "feat(ha): promote hidden or selected dashboards to top-level Terrazzo sidebar panels (#1756)",
-        "at": "2026-11-23T22:34:46Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "bc27650930ce01a1e448b7e27d8f3580bccb5511",
-        "subject": "chore(deps): update ghcr.io/home-assistant/home-assistant docker tag to v2026.11.3 (#1757)",
-        "at": "2026-11-23T21:30:04Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "bccac62730e9279aff4410546438c26c29c9e303",
-        "subject": "fix(app-ui): apply recipes to direct templates and preserve semantic action targets (#1752)",
-        "at": "2026-11-23T21:07:33Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
