@@ -1,11 +1,83 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-01T18:08:41.250Z",
+  "generatedAt": "2026-12-02T03:37:58.255Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "82e1a0489a4eee461cd797573f92a6a907b29c41",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.0 (#1857)",
+        "at": "2026-12-02T03:31:26Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "a62b6cefa56db3038a3d30ccb366b410f161d96c",
+        "subject": "chore(deps): update github-actions (#1855)",
+        "at": "2026-12-02T03:22:10Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "a4a1e98294ee4ec6b0b49b4c6087ef94354825a7",
+        "subject": "chore(deps): update compose-ai-tools (#1856)",
+        "at": "2026-12-02T03:19:44Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "21613910be23878bae56781fc2fb5f982a08580f",
+        "subject": "chore(deps): update yschimke/compose-ai-tools digest to b363d32 (#1852)",
+        "at": "2026-12-02T03:07:50Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2d66a4da9c13892e388f283552ceaa80c609fc94",
+        "subject": "ci: bump sim-publish workflow to v0.15.1 (#1854)",
+        "at": "2026-12-01T21:07:17Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "50d3e2525a2afea598318f5f8c9416e79c7d7c62",
+        "subject": "chore(deps): update yschimke/android-simulator action to v0.15.0 (#1853)",
+        "at": "2026-12-01T20:31:14Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "3f342d6a148aa45cfecec2e17a224332d5ac0b7d",
+        "subject": "chore: fix HaClientAreasTest ktfmt, Wasm yarn.lock, and sim-publish v0.15.0 (#1851)",
+        "at": "2026-12-01T20:12:41Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "0c6753c42cd14fbffe2d9bd03909f527e34d2563",
+        "subject": "chore(deps): update yschimke/android-simulator action to v0.14.0 (#1850)",
+        "at": "2026-12-01T19:33:05Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "8b333244e2edcfde62e7eeef972ce587b2b786cf",
+        "subject": "ci: trigger sim-publish from sticky PR comment checkbox (#1849)",
+        "at": "2026-12-01T19:19:47Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "c6743f6e3aadba67674c8e7e8fc40721e28508dc",
         "subject": "chore(deps): update dependency org.jetbrains.compose to v1.13.0 (#1848)",
@@ -411,78 +483,6 @@
         "subject": "chore(deps): update compose-ai-tools (#1798)",
         "at": "2026-11-24T23:01:09Z",
         "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "8c19801bd3f13ccd53b0ff7e34b8de02bc47a465",
-        "subject": "chore(main): release 0.1.105 (#1770)",
-        "at": "2026-11-24T22:43:19Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "1a236db3bcc02d2c9be19f3b11f061111f277f39",
-        "subject": "fix: leave a template's named colors out of a pack's contract inputs (#1797)",
-        "at": "2026-11-24T21:01:21Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3d2599e9825fd8acf53af26ee625026ffaaeaee8",
-        "subject": "fix: preserve cancellation, use OkHttp on JVM, add WS keepalive, bound FCM wakes (#1776)",
-        "at": "2026-11-24T20:34:58Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "68ba2dac6a6250455e12dfc619c981a016e1dfa0",
-        "subject": "fix: refuse entity_id bindings, group find_designs by device, and publish pack contracts (#1796)",
-        "at": "2026-11-24T20:07:52Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "e8d9ce2d6b1a086f6b3530f83ac3031d25cf81f9",
-        "subject": "fix: dispatch widget DISABLED and RESTORED broadcasts off the main thread (#1791)",
-        "at": "2026-11-24T18:10:32Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "634c7fc6d28e8ebc10ac851fff2e494db513adc4",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to 1fc9933 (#1790)",
-        "at": "2026-11-24T17:47:36Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "8c992e247d0a83ba7f9c333e1a4705739d6d004a",
-        "subject": "feat: dashboard agent reuses warm conversations, reads house notes, reports progress and can be cancelled (#1789)",
-        "at": "2026-11-24T17:32:52Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "119df7a4731c0ec3097dc31ed8e2db6ff8b5d6b1",
-        "subject": "fix: hide the screen being navigated away from while it fades out (#1786)",
-        "at": "2026-11-24T15:35:18Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "c44cff6115b761169dbfd8eba00f4669e3cdab65",
-        "subject": "fix(ha-cards-catalog): declare card-surface as a builtin so the published templates validate (#1787)",
-        "at": "2026-11-24T15:35:13Z",
-        "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       }
