@@ -68,47 +68,9 @@
       "sourceFunction": "HaCardTileSticker",
       "parameters": [
         {
-          "name": "name",
-          "type": "String"
-        },
-        {
-          "name": "state",
-          "type": "String"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "icon",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "toggleable",
-          "type": "Boolean",
-          "hasDefault": true
-        },
-        {
-          "name": "isOn",
-          "type": "Boolean",
-          "hasDefault": true
-        },
-        {
-          "name": "activeColor",
-          "type": "RemoteColor",
-          "hasDefault": true
-        },
-        {
-          "name": "inactiveColor",
-          "type": "RemoteColor",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -177,34 +139,9 @@
       "sourceFunction": "HaCardEntityTileSticker",
       "parameters": [
         {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "domain",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "deviceClass",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "iconAttribute",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "iconConfig",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "unit",
-          "type": "String",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -236,47 +173,9 @@
       "sourceFunction": "HaCardEntityRowSticker",
       "parameters": [
         {
-          "name": "name",
-          "type": "String"
-        },
-        {
-          "name": "state",
-          "type": "String"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "icon",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "toggleable",
-          "type": "Boolean",
-          "hasDefault": true
-        },
-        {
-          "name": "isOn",
-          "type": "Boolean",
-          "hasDefault": true
-        },
-        {
-          "name": "activeColor",
-          "type": "RemoteColor",
-          "hasDefault": true
-        },
-        {
-          "name": "inactiveColor",
-          "type": "RemoteColor",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -308,32 +207,9 @@
       "sourceFunction": "HaCardMetricSticker",
       "parameters": [
         {
-          "name": "label",
-          "type": "String"
-        },
-        {
-          "name": "value",
-          "type": "String"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "unit",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "valueColor",
-          "type": "RemoteColor?",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -381,33 +257,9 @@
       "sourceFunction": "HaCardStatusChipSticker",
       "parameters": [
         {
-          "name": "status",
-          "type": "String"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "isOn",
-          "type": "Boolean",
-          "hasDefault": true
-        },
-        {
-          "name": "activeColor",
-          "type": "RemoteColor",
-          "hasDefault": true
-        },
-        {
-          "name": "inactiveColor",
-          "type": "RemoteColor",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -454,58 +306,9 @@
       "sourceFunction": "HaCardEntitiesSticker",
       "parameters": [
         {
-          "name": "title",
-          "type": "String"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "row1Name",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "row1State",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "row1Icon",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "row2Name",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "row2State",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "row2Icon",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "row3Name",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "row3State",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "row3Icon",
-          "type": "String",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -552,37 +355,9 @@
       "sourceFunction": "HaCardGaugeSticker",
       "parameters": [
         {
-          "name": "name",
-          "type": "String"
-        },
-        {
-          "name": "value",
-          "type": "Float"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "min",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "max",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "unit",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -629,47 +404,9 @@
       "sourceFunction": "HaCardThermostatSticker",
       "parameters": [
         {
-          "name": "name",
-          "type": "String"
-        },
-        {
-          "name": "current",
-          "type": "Float"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "target",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "min",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "max",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "unit",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "mode",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -716,58 +453,9 @@
       "sourceFunction": "HaCardGlanceSticker",
       "parameters": [
         {
-          "name": "title",
-          "type": "String"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "cell1Name",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "cell1State",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "cell1Icon",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "cell2Name",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "cell2State",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "cell2Icon",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "cell3Name",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "cell3State",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "cell3Icon",
-          "type": "String",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -815,18 +503,9 @@
       "sourceFunction": "HaCardHeadingSticker",
       "parameters": [
         {
-          "name": "title",
-          "type": "String"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "subtitle",
-          "type": "Boolean",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -895,53 +574,9 @@
       "sourceFunction": "HaCardButtonSticker",
       "parameters": [
         {
-          "name": "name",
-          "type": "String"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "icon",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "showName",
-          "type": "Boolean",
-          "hasDefault": true
-        },
-        {
-          "name": "toggleable",
-          "type": "Boolean",
-          "hasDefault": true
-        },
-        {
-          "name": "isOn",
-          "type": "Boolean",
-          "hasDefault": true
-        },
-        {
-          "name": "activeColor",
-          "type": "RemoteColor",
-          "hasDefault": true
-        },
-        {
-          "name": "inactiveColor",
-          "type": "RemoteColor",
-          "hasDefault": true
-        },
-        {
-          "name": "action",
-          "type": "String",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -988,28 +623,9 @@
       "sourceFunction": "HaCardToggleSticker",
       "parameters": [
         {
-          "name": "isOn",
-          "type": "Boolean"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "activeColor",
-          "type": "RemoteColor",
-          "hasDefault": true
-        },
-        {
-          "name": "inactiveColor",
-          "type": "RemoteColor",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -1041,23 +657,9 @@
       "sourceFunction": "HaCardIconSticker",
       "parameters": [
         {
-          "name": "icon",
-          "type": "String"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "color",
-          "type": "RemoteColor",
-          "hasDefault": true
-        },
-        {
-          "name": "sizeDp",
-          "type": "Int",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -1118,11 +720,6 @@
       "sourceDirectory": "ha-cards-catalog",
       "sourceFunction": "HaCardSurfaceSticker",
       "parameters": [
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
         {
           "name": "content",
           "type": "() -> Unit",
@@ -1201,11 +798,6 @@
       "sourceDirectory": "ha-cards-catalog",
       "sourceFunction": "HaDashboardSectionSticker",
       "parameters": [
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
         {
           "name": "content",
           "type": "() -> Unit",
@@ -1321,11 +913,6 @@
       "sourceFunction": "HaCardTemplateSticker",
       "parameters": [
         {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
           "name": "content",
           "type": "() -> Unit",
           "composableSlot": true
@@ -1400,7 +987,14 @@
       "sourceModule": ":ha-cards-catalog",
       "bodyLine": 429,
       "sourceDirectory": "ha-cards-catalog",
-      "sourceFunction": "HaCardUberThemeSticker"
+      "sourceFunction": "HaCardUberThemeSticker",
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "HaCard/UberThemeConsole",
@@ -1470,7 +1064,14 @@
       "sourceModule": ":ha-cards-catalog",
       "bodyLine": 450,
       "sourceDirectory": "ha-cards-catalog",
-      "sourceFunction": "HaCardUberThemeConsoleSticker"
+      "sourceFunction": "HaCardUberThemeConsoleSticker",
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "HaCard/ConsoleControls",
@@ -1620,7 +1221,14 @@
       "sourceModule": ":ha-cards-catalog",
       "bodyLine": 475,
       "sourceDirectory": "ha-cards-catalog",
-      "sourceFunction": "HaCardConsoleControlsSticker"
+      "sourceFunction": "HaCardConsoleControlsSticker",
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "HaCard/ConsoleServiceLabels",
@@ -1781,7 +1389,14 @@
       "sourceModule": ":ha-cards-catalog",
       "bodyLine": 557,
       "sourceDirectory": "ha-cards-catalog",
-      "sourceFunction": "HaCardUberThemeIkeaSticker"
+      "sourceFunction": "HaCardUberThemeIkeaSticker",
+      "parameters": [
+        {
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
+        }
+      ]
     },
     {
       "componentId": "Remote/Card",
@@ -1881,47 +1496,9 @@
       "sourceFunction": "HaCardThermometerSticker",
       "parameters": [
         {
-          "name": "name",
-          "type": "String"
-        },
-        {
-          "name": "value",
-          "type": "Float"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "unit",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "presentation",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "min",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "max",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "attribute",
-          "type": "String",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -1953,47 +1530,9 @@
       "sourceFunction": "HaCardThermometerTallSticker",
       "parameters": [
         {
-          "name": "name",
-          "type": "String"
-        },
-        {
-          "name": "value",
-          "type": "Float"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "unit",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "presentation",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "min",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "max",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "attribute",
-          "type": "String",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -2025,47 +1564,9 @@
       "sourceFunction": "HaCardThermometerShortSticker",
       "parameters": [
         {
-          "name": "name",
-          "type": "String"
-        },
-        {
-          "name": "value",
-          "type": "Float"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "unit",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "presentation",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "min",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "max",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "attribute",
-          "type": "String",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -2097,47 +1598,9 @@
       "sourceFunction": "HaCardThermometerChipSticker",
       "parameters": [
         {
-          "name": "name",
-          "type": "String"
-        },
-        {
-          "name": "value",
-          "type": "Float"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "unit",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "presentation",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "min",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "max",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "attribute",
-          "type": "String",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -2190,27 +1653,9 @@
       "sourceFunction": "HaCardBatterySticker",
       "parameters": [
         {
-          "name": "name",
-          "type": "String"
-        },
-        {
-          "name": "value",
-          "type": "Float"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "presentation",
-          "type": "String",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -2242,52 +1687,9 @@
       "sourceFunction": "HaCardMeasurementSticker",
       "parameters": [
         {
-          "name": "name",
-          "type": "String"
-        },
-        {
-          "name": "value",
-          "type": "Float"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "unit",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "kind",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "presentation",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "min",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "max",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "attribute",
-          "type": "String",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -2319,38 +1721,9 @@
       "sourceFunction": "HaCardArcMeterSticker",
       "parameters": [
         {
-          "name": "value",
-          "type": "Float"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "min",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "max",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "color",
-          "type": "RemoteColor",
-          "hasDefault": true
-        },
-        {
-          "name": "attribute",
-          "type": "String",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -2382,43 +1755,9 @@
       "sourceFunction": "HaCardBarMeterSticker",
       "parameters": [
         {
-          "name": "value",
-          "type": "Float"
-        },
-        {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "min",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "max",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "vertical",
-          "type": "Boolean",
-          "hasDefault": true
-        },
-        {
-          "name": "color",
-          "type": "RemoteColor",
-          "hasDefault": true
-        },
-        {
-          "name": "attribute",
-          "type": "String",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -2450,34 +1789,9 @@
       "sourceFunction": "HaCardGarageDoorSticker",
       "parameters": [
         {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "position",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "stateInt",
-          "type": "Int",
-          "hasDefault": true
-        },
-        {
-          "name": "widthDp",
-          "type": "Int",
-          "hasDefault": true
-        },
-        {
-          "name": "heightDp",
-          "type": "Int",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -2581,34 +1895,9 @@
       "sourceFunction": "HaCardWallThermostatSticker",
       "parameters": [
         {
-          "name": "modifier",
-          "type": "RemoteModifier",
-          "hasDefault": true
-        },
-        {
-          "name": "entityId",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "current",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "target",
-          "type": "Float",
-          "hasDefault": true
-        },
-        {
-          "name": "mode",
-          "type": "String",
-          "hasDefault": true
-        },
-        {
-          "name": "unit",
-          "type": "String",
-          "hasDefault": true
+          "name": "content",
+          "type": "() -> Unit",
+          "composableSlot": true
         }
       ]
     },
@@ -2795,7 +2084,7 @@
     "ee.schimke.ha:rc-components (RemoteHa* cards)"
   ],
   "renderer": "compose-preview 2.108.0",
-  "generatedAt": "2026-12-02T07:18:54.777Z",
+  "generatedAt": "2026-12-02T11:13:54.013Z",
   "display": {
     "surface": "light",
     "hero": "HaCard/Tile"
@@ -2902,7 +2191,7 @@
   "uiBuilderFile": "ui-builder.json",
   "source": {
     "repo": "yschimke/homeassistant-remotecompose",
-    "ref": "0d3555a9cda737415c2f0235a164a3ca2a095bc6",
+    "ref": "a7cdeb5c8a098b3827635f9bfc3a04f43fd210c9",
     "module": ":ha-cards-catalog"
   }
 }
