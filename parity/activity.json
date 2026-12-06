@@ -1,11 +1,91 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-04T01:32:29.467Z",
+  "generatedAt": "2026-12-06T07:38:23.489Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "7cddc0a00b323272b3a2ff0710edd042afc340d0",
+        "subject": "fix(tv,app): fix TV kiosk layout, live availability, preview labels, and cover button clipping (#1895)",
+        "at": "2026-12-06T07:32:06Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "0dda2cf4c936542a0d0cb9824f124f2fdb8b7f0e",
+        "subject": "chore(deps): update github-actions (#1896)",
+        "at": "2026-12-06T02:57:16Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "69cee1bbffcb1165750bddd1b8c6c77c3f947202",
+        "subject": "chore(deps): update yschimke/android-simulator action to v0.30.0 (#1894)",
+        "at": "2026-12-05T10:16:27Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "e1e2300430e257db685e742ce490d5858722b7f8",
+        "subject": "chore(deps): update yschimke/compose-ai-tools digest to 0833fa3 (#1891)",
+        "at": "2026-12-05T03:03:27Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "d0e169e0fc92035e1222e1e4fd81643c31bad994",
+        "subject": "chore(deps): update eclipse-temurin docker tag to v25 (#1893)",
+        "at": "2026-12-04T23:34:32Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "5649ddf4842169b6ea152918bf79732372cd7905",
+        "subject": "chore(deps): update github-actions (#1892)",
+        "at": "2026-12-04T23:04:21Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "49dc49fa2adebf9a61152e7e3f98f39e6f8483ec",
+        "subject": "chore(deps): update yschimke/android-simulator action to v0.28.0 (#1890)",
+        "at": "2026-12-04T18:46:26Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "e1ff2052ff4b21e618104fa0302d84f7bcc59007",
+        "subject": "chore(deps): update yschimke/compose-ai-tools digest to 042a79f (#1889)",
+        "at": "2026-12-04T18:43:00Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "a0cbb36f70e498146d4628e4240a15cec0ebcd4e",
+        "subject": "chore(deps): update yschimke/compose-ai-tools digest to 81839f3 (#1888)",
+        "at": "2026-12-04T07:51:46Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "01314f048d166d3c1cbaef15de7c9b4d56b4ee6a",
+        "subject": "chore(deps): update github-actions (#1886)",
+        "at": "2026-12-04T03:38:07Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "f533d84e2195b37f2957b3b6dc2eae25cdd83e59",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.2 (#1887)",
@@ -402,86 +482,6 @@
         "sha": "ba657354eccc11bfb2aa89ebe76438373afddc4a",
         "subject": "chore(deps): update compose-ai-tools (#1835)",
         "at": "2026-11-29T18:49:14Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "69b22c0fca56a73fad8741c5e2930139c04ccf49",
-        "subject": "ci: report a requirable Simulator status on every PR (#1834)",
-        "at": "2026-11-29T15:34:21Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "71a102df8dd274d361b9412c57106e77c071bd6b",
-        "subject": "ci: run the simulator tests through android-simulator's reusable workflow (#1833)",
-        "at": "2026-11-29T15:20:50Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a3301db2f93098b489c2f68a6b999c19dd46c4f7",
-        "subject": "test(simulator): zero-tap restore proves a live session end to end (#1832)",
-        "at": "2026-11-29T15:08:45Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3e64bf6369ea07bb4be43e7a8a5ae747bc9ca76f",
-        "subject": "test(simulator): sign in through the phone's own browser (HARC_BROWSER=device) (#1829)",
-        "at": "2026-11-29T14:19:10Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3a3437c582af4df589b604003ff762e00d8c7b72",
-        "subject": "ci: drop the Intel Mac desktop installer (#1831)",
-        "at": "2026-11-29T14:15:53Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "047c9dcdf5b9aefa7c986989f37491b894db7783",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to 1e963a8 (#1830)",
-        "at": "2026-11-29T14:08:58Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5c8457f21ead603f8daee7ada118daa611bfdc8b",
-        "subject": "test: simulator tests against a real Home Assistant, starting with zero-tap restore (#1827)",
-        "at": "2026-11-29T10:08:10Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b58ad4ceb15d20f54e0cfe33eb98520665955496",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to 67bec3d (#1828)",
-        "at": "2026-11-29T09:55:41Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3dfc8c63d681281ad93da9d9e456696bb1286dc1",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to 01f5e38 (#1826)",
-        "at": "2026-11-28T16:51:02Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "fe3e87c70cf51b52e95b602aa1695e2c1eb9f45d",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to f0fc495 (#1825)",
-        "at": "2026-11-28T13:35:58Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
