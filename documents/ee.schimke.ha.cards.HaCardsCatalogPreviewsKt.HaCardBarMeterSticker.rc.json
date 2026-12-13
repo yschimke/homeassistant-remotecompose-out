@@ -6,7 +6,7 @@
         "contentDescription": "",
         "profiles": 513,
         "densityAtGeneration": 2.625,
-        "byteLength": 695
+        "byteLength": 645
     },
     "operations": [
         {
@@ -37,14 +37,14 @@
         },
         {
             "type": "NamedVariable",
-            "varId": 52,
+            "varId": 50,
             "varName": "USER:WearM3.outlineVariant",
             "varType": "COLOR_TYPE"
         },
         {
             "type": "ColorConstant",
             "color": "0xffe0e0e0",
-            "colorId": 52
+            "colorId": 50
         },
         {
             "$tags": [
@@ -176,34 +176,6 @@
                                     "id": 48,
                                     "srcValues": [
                                         "@47",
-                                        "@47",
-                                        "@3211266",
-                                        2.0,
-                                        "@3211268"
-                                    ],
-                                    "animation": null
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "FloatExpression",
-                                    "id": 49,
-                                    "srcValues": [
-                                        "@48",
-                                        "@47",
-                                        "@3211265"
-                                    ],
-                                    "animation": null
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "FloatExpression",
-                                    "id": 50,
-                                    "srcValues": [
-                                        "@47",
                                         0.5,
                                         "@3211267"
                                     ],
@@ -214,7 +186,7 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 51,
+                                    "id": 49,
                                     "srcValues": [
                                         0.62
                                     ],
@@ -229,19 +201,19 @@
                                 {
                                     "type": "ColorConstant",
                                     "color": "0xff3a3a3a",
-                                    "colorId": 53
+                                    "colorId": 51
                                 },
                                 {
                                     "type": "ColorExpression",
-                                    "id": 54,
+                                    "id": 52,
                                     "mode": "TWEEN",
                                     "startColor": [
-                                        52.0,
-                                        52.0
+                                        50.0,
+                                        50.0
                                     ],
                                     "endColor": [
-                                        53.0,
-                                        53.0
+                                        51.0,
+                                        51.0
                                     ],
                                     "tween": [
                                         "@44",
@@ -253,7 +225,7 @@
                                     "paintBundle": {
                                         "type": "PaintBundle",
                                         "operations": [
-                                            "{type=ColorId, id=54}",
+                                            "{type=ColorId, id=52}",
                                             "{type=StrokeWidth, width={type=Value, value=0.0}}",
                                             "{type=StrokeCap, cap=0}",
                                             "{type=StrokeJoin, strokeJoin=0}",
@@ -275,24 +247,24 @@
                                         0.0
                                     ],
                                     "top": [
-                                        "@48",
-                                        "@48"
+                                        0.0,
+                                        0.0
                                     ],
                                     "right": [
                                         "@46",
                                         "@46"
                                     ],
                                     "bottom": [
-                                        "@49",
-                                        "@49"
+                                        "@47",
+                                        "@47"
                                     ],
                                     "rx": [
-                                        "@50",
-                                        "@50"
+                                        "@48",
+                                        "@48"
                                     ],
                                     "ry": [
-                                        "@50",
-                                        "@50"
+                                        "@48",
+                                        "@48"
                                     ],
                                     "type": "DrawRoundRect"
                                 },
@@ -310,11 +282,11 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 55,
+                                    "id": 53,
                                     "srcValues": [
                                         "@46",
-                                        "@51",
-                                        "@51",
+                                        "@49",
+                                        "@49",
                                         -1.0,
                                         "@3211267",
                                         0.62,
@@ -332,24 +304,24 @@
                                         0.0
                                     ],
                                     "top": [
+                                        0.0,
+                                        0.0
+                                    ],
+                                    "right": [
+                                        "@53",
+                                        "@53"
+                                    ],
+                                    "bottom": [
+                                        "@47",
+                                        "@47"
+                                    ],
+                                    "rx": [
                                         "@48",
                                         "@48"
                                     ],
-                                    "right": [
-                                        "@55",
-                                        "@55"
-                                    ],
-                                    "bottom": [
-                                        "@49",
-                                        "@49"
-                                    ],
-                                    "rx": [
-                                        "@50",
-                                        "@50"
-                                    ],
                                     "ry": [
-                                        "@50",
-                                        "@50"
+                                        "@48",
+                                        "@48"
                                     ],
                                     "type": "DrawRoundRect"
                                 },

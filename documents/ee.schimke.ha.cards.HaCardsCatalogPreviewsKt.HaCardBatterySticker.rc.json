@@ -6,7 +6,7 @@
         "contentDescription": "",
         "profiles": 513,
         "densityAtGeneration": 2.625,
-        "byteLength": 2615
+        "byteLength": 2544
     },
     "operations": [
         {
@@ -37,69 +37,69 @@
         },
         {
             "type": "NamedVariable",
-            "varId": 71,
+            "varId": 69,
             "varName": "USER:sensor.front_door_battery.numeric_state",
             "varType": "FLOAT_TYPE"
         },
         {
             "type": "FloatConstant",
-            "id": 71,
+            "id": 69,
             "value": 22.0
         },
         {
             "type": "NamedVariable",
-            "varId": 83,
+            "varId": 80,
             "varName": "USER:WearM3.outlineVariant",
             "varType": "COLOR_TYPE"
         },
         {
             "type": "ColorConstant",
             "color": "0xffe0e0e0",
-            "colorId": 83
+            "colorId": 80
         },
         {
             "type": "NamedVariable",
-            "varId": 87,
+            "varId": 84,
             "varName": "USER:WearM3.surfaceContainerHigh",
             "varType": "COLOR_TYPE"
         },
         {
             "type": "ColorConstant",
             "color": "0xffffffff",
-            "colorId": 87
+            "colorId": 84
         },
         {
             "type": "NamedVariable",
-            "varId": 100,
+            "varId": 97,
             "varName": "USER:sensor.front_door_battery.state",
             "varType": "STRING_TYPE"
         },
         {
             "type": "TextData",
-            "textId": 100,
+            "textId": 97,
             "text": "22 %"
         },
         {
             "type": "NamedVariable",
-            "varId": 101,
+            "varId": 98,
             "varName": "USER:WearM3.onSurface",
             "varType": "COLOR_TYPE"
         },
         {
             "type": "ColorConstant",
             "color": "0xff141414",
-            "colorId": 101
+            "colorId": 98
         },
         {
             "type": "NamedVariable",
-            "varId": 105,
+            "varId": 102,
             "varName": "USER:WearM3.onSurfaceVariant",
             "varType": "COLOR_TYPE"
         },
         {
             "type": "ColorConstant",
             "color": "0xff8f8f8f",
-            "colorId": 105
+            "colorId": 102
         },
         {
             "$tags": [
@@ -376,7 +376,7 @@
                                                     "id": 55,
                                                     "srcValues": [
                                                         "@50",
-                                                        2.0,
+                                                        7.692308,
                                                         "@3211268"
                                                     ],
                                                     "animation": null
@@ -389,7 +389,7 @@
                                                     "id": 56,
                                                     "srcValues": [
                                                         "@50",
-                                                        7.692308,
+                                                        22.222221,
                                                         "@3211268"
                                                     ],
                                                     "animation": null
@@ -401,22 +401,9 @@
                                                     "type": "FloatExpression",
                                                     "id": 57,
                                                     "srcValues": [
-                                                        "@50",
-                                                        22.222221,
-                                                        "@3211268"
-                                                    ],
-                                                    "animation": null
-                                                },
-                                                {
-                                                    "$tags": [
-                                                        "EXPRESSION"
-                                                    ],
-                                                    "type": "FloatExpression",
-                                                    "id": 58,
-                                                    "srcValues": [
                                                         -0.0,
+                                                        "@55",
                                                         "@56",
-                                                        "@57",
                                                         "@3211266",
                                                         -1.0,
                                                         "@3211267",
@@ -431,7 +418,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 59,
+                                                    "id": 58,
                                                     "srcValues": [
                                                         "@50",
                                                         0.035,
@@ -444,7 +431,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 60,
+                                                    "id": 59,
                                                     "srcValues": [
                                                         "@50",
                                                         11.111111,
@@ -457,11 +444,24 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 61,
+                                                    "id": 60,
                                                     "srcValues": [
                                                         "@51",
-                                                        "@60",
+                                                        "@59",
                                                         "@3211265"
+                                                    ],
+                                                    "animation": null
+                                                },
+                                                {
+                                                    "$tags": [
+                                                        "EXPRESSION"
+                                                    ],
+                                                    "type": "FloatExpression",
+                                                    "id": 61,
+                                                    "srcValues": [
+                                                        "@50",
+                                                        2.0,
+                                                        "@3211268"
                                                     ],
                                                     "animation": null
                                                 },
@@ -473,7 +473,7 @@
                                                     "id": 62,
                                                     "srcValues": [
                                                         "@49",
-                                                        "@55",
+                                                        "@61",
                                                         "@3211266",
                                                         2.0,
                                                         "@3211268"
@@ -488,7 +488,7 @@
                                                     "id": 63,
                                                     "srcValues": [
                                                         "@62",
-                                                        "@60",
+                                                        "@59",
                                                         "@3211265"
                                                     ],
                                                     "animation": null
@@ -513,7 +513,7 @@
                                                     "type": "FloatExpression",
                                                     "id": 65,
                                                     "srcValues": [
-                                                        "@55",
+                                                        "@61",
                                                         "@64",
                                                         "@3211266"
                                                     ],
@@ -526,11 +526,9 @@
                                                     "type": "FloatExpression",
                                                     "id": 66,
                                                     "srcValues": [
+                                                        "@63",
                                                         "@65",
-                                                        "@65",
-                                                        "@3211266",
-                                                        2.0,
-                                                        "@3211268"
+                                                        "@3211265"
                                                     ],
                                                     "animation": null
                                                 },
@@ -540,32 +538,6 @@
                                                     ],
                                                     "type": "FloatExpression",
                                                     "id": 67,
-                                                    "srcValues": [
-                                                        "@63",
-                                                        "@66",
-                                                        "@3211265"
-                                                    ],
-                                                    "animation": null
-                                                },
-                                                {
-                                                    "$tags": [
-                                                        "EXPRESSION"
-                                                    ],
-                                                    "type": "FloatExpression",
-                                                    "id": 68,
-                                                    "srcValues": [
-                                                        "@67",
-                                                        "@65",
-                                                        "@3211265"
-                                                    ],
-                                                    "animation": null
-                                                },
-                                                {
-                                                    "$tags": [
-                                                        "EXPRESSION"
-                                                    ],
-                                                    "type": "FloatExpression",
-                                                    "id": 69,
                                                     "srcValues": [
                                                         "@65",
                                                         0.5,
@@ -578,7 +550,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 70,
+                                                    "id": 68,
                                                     "srcValues": [
                                                         "@53",
                                                         "@64",
@@ -591,9 +563,9 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 72,
+                                                    "id": 70,
                                                     "srcValues": [
-                                                        "@71",
+                                                        "@69",
                                                         100.0,
                                                         "@3211268",
                                                         1.0,
@@ -612,9 +584,9 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 73,
+                                                    "id": 71,
                                                     "srcValues": [
-                                                        "@71",
+                                                        "@69",
                                                         100.0,
                                                         "@3211268",
                                                         1.0,
@@ -639,11 +611,11 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 74,
+                                                    "id": 72,
                                                     "srcValues": [
-                                                        "@73",
-                                                        "@72",
-                                                        "@73",
+                                                        "@71",
+                                                        "@70",
+                                                        "@71",
                                                         "@3211266",
                                                         "@44",
                                                         "@3211267",
@@ -656,11 +628,11 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 75,
+                                                    "id": 73,
                                                     "srcValues": [
-                                                        "@61",
-                                                        "@70",
-                                                        "@74",
+                                                        "@60",
+                                                        "@68",
+                                                        "@72",
                                                         "@3211267",
                                                         "@3211265"
                                                     ],
@@ -671,26 +643,15 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 76,
+                                                    "id": 74,
                                                     "srcValues": [
+                                                        "@65",
                                                         0.0,
                                                         1.0,
                                                         0.15,
-                                                        "@74",
+                                                        "@72",
                                                         "@3211266",
-                                                        "@3211290"
-                                                    ],
-                                                    "animation": null
-                                                },
-                                                {
-                                                    "$tags": [
-                                                        "EXPRESSION"
-                                                    ],
-                                                    "type": "FloatExpression",
-                                                    "id": 77,
-                                                    "srcValues": [
-                                                        "@65",
-                                                        "@76",
+                                                        "@3211290",
                                                         "@3211267"
                                                     ],
                                                     "animation": null
@@ -700,9 +661,9 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 78,
+                                                    "id": 75,
                                                     "srcValues": [
-                                                        "@77",
+                                                        "@74",
                                                         0.5,
                                                         "@3211267"
                                                     ],
@@ -713,10 +674,10 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 79,
+                                                    "id": 76,
                                                     "srcValues": [
                                                         "@51",
-                                                        "@57",
+                                                        "@56",
                                                         "@3211265"
                                                     ],
                                                     "animation": null
@@ -726,10 +687,10 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 80,
+                                                    "id": 77,
                                                     "srcValues": [
                                                         "@62",
-                                                        "@57",
+                                                        "@56",
                                                         "@3211265"
                                                     ],
                                                     "animation": null
@@ -739,7 +700,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 81,
+                                                    "id": 78,
                                                     "srcValues": [
                                                         "@62",
                                                         "@50",
@@ -754,21 +715,19 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 82,
+                                                    "id": 79,
                                                     "srcValues": [
                                                         "@63",
-                                                        "@66",
                                                         "@65",
                                                         1.0,
                                                         0.0,
                                                         0.15,
-                                                        "@74",
+                                                        "@72",
                                                         "@3211266",
                                                         "@3211290",
                                                         "@3211267",
                                                         2.0,
                                                         "@3211268",
-                                                        "@3211265",
                                                         "@3211265"
                                                     ],
                                                     "animation": null
@@ -776,19 +735,19 @@
                                                 {
                                                     "type": "ColorConstant",
                                                     "color": "0xff3a3a3a",
-                                                    "colorId": 84
+                                                    "colorId": 81
                                                 },
                                                 {
                                                     "type": "ColorExpression",
-                                                    "id": 85,
+                                                    "id": 82,
                                                     "mode": "TWEEN",
                                                     "startColor": [
-                                                        83.0,
-                                                        83.0
+                                                        80.0,
+                                                        80.0
                                                     ],
                                                     "endColor": [
-                                                        84.0,
-                                                        84.0
+                                                        81.0,
+                                                        81.0
                                                     ],
                                                     "tween": [
                                                         "@44",
@@ -800,7 +759,7 @@
                                                     "paintBundle": {
                                                         "type": "PaintBundle",
                                                         "operations": [
-                                                            "{type=ColorId, id=85}",
+                                                            "{type=ColorId, id=82}",
                                                             "{type=StrokeWidth, width={type=Value, value=0.0}}",
                                                             "{type=StrokeCap, cap=0}",
                                                             "{type=StrokeJoin, strokeJoin=0}",
@@ -821,10 +780,10 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 86,
+                                                    "id": 83,
                                                     "srcValues": [
                                                         "@62",
-                                                        "@55",
+                                                        "@61",
                                                         "@3211265"
                                                     ],
                                                     "animation": null
@@ -843,26 +802,26 @@
                                                         "@54"
                                                     ],
                                                     "bottom": [
-                                                        "@86",
-                                                        "@86"
+                                                        "@83",
+                                                        "@83"
                                                     ],
                                                     "rx": [
-                                                        "@56",
-                                                        "@56"
+                                                        "@55",
+                                                        "@55"
                                                     ],
                                                     "ry": [
-                                                        "@56",
-                                                        "@56"
+                                                        "@55",
+                                                        "@55"
                                                     ],
                                                     "type": "DrawRoundRect"
                                                 },
                                                 {
                                                     "type": "ColorExpression",
-                                                    "id": 88,
+                                                    "id": 85,
                                                     "mode": "TWEEN",
                                                     "startColor": [
-                                                        87.0,
-                                                        87.0
+                                                        84.0,
+                                                        84.0
                                                     ],
                                                     "endColor": [
                                                         43.0,
@@ -878,72 +837,6 @@
                                                     "paintBundle": {
                                                         "type": "PaintBundle",
                                                         "operations": [
-                                                            "{type=ColorId, id=88}"
-                                                        ]
-                                                    }
-                                                },
-                                                {
-                                                    "$tags": [
-                                                        "EXPRESSION"
-                                                    ],
-                                                    "type": "FloatExpression",
-                                                    "id": 89,
-                                                    "srcValues": [
-                                                        "@79",
-                                                        "@53",
-                                                        "@60",
-                                                        "@3211266",
-                                                        "@3211265"
-                                                    ],
-                                                    "animation": null
-                                                },
-                                                {
-                                                    "$tags": [
-                                                        "EXPRESSION"
-                                                    ],
-                                                    "type": "FloatExpression",
-                                                    "id": 90,
-                                                    "srcValues": [
-                                                        "@80",
-                                                        "@55",
-                                                        "@60",
-                                                        "@3211266",
-                                                        "@3211265"
-                                                    ],
-                                                    "animation": null
-                                                },
-                                                {
-                                                    "left": [
-                                                        "@79",
-                                                        "@79"
-                                                    ],
-                                                    "top": [
-                                                        "@80",
-                                                        "@80"
-                                                    ],
-                                                    "right": [
-                                                        "@89",
-                                                        "@89"
-                                                    ],
-                                                    "bottom": [
-                                                        "@90",
-                                                        "@90"
-                                                    ],
-                                                    "rx": [
-                                                        "@58",
-                                                        "@58"
-                                                    ],
-                                                    "ry": [
-                                                        "@58",
-                                                        "@58"
-                                                    ],
-                                                    "type": "DrawRoundRect"
-                                                },
-                                                {
-                                                    "type": "PaintData",
-                                                    "paintBundle": {
-                                                        "type": "PaintBundle",
-                                                        "operations": [
                                                             "{type=ColorId, id=85}"
                                                         ]
                                                     }
@@ -953,7 +846,73 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 91,
+                                                    "id": 86,
+                                                    "srcValues": [
+                                                        "@76",
+                                                        "@53",
+                                                        "@59",
+                                                        "@3211266",
+                                                        "@3211265"
+                                                    ],
+                                                    "animation": null
+                                                },
+                                                {
+                                                    "$tags": [
+                                                        "EXPRESSION"
+                                                    ],
+                                                    "type": "FloatExpression",
+                                                    "id": 87,
+                                                    "srcValues": [
+                                                        "@77",
+                                                        "@61",
+                                                        "@59",
+                                                        "@3211266",
+                                                        "@3211265"
+                                                    ],
+                                                    "animation": null
+                                                },
+                                                {
+                                                    "left": [
+                                                        "@76",
+                                                        "@76"
+                                                    ],
+                                                    "top": [
+                                                        "@77",
+                                                        "@77"
+                                                    ],
+                                                    "right": [
+                                                        "@86",
+                                                        "@86"
+                                                    ],
+                                                    "bottom": [
+                                                        "@87",
+                                                        "@87"
+                                                    ],
+                                                    "rx": [
+                                                        "@57",
+                                                        "@57"
+                                                    ],
+                                                    "ry": [
+                                                        "@57",
+                                                        "@57"
+                                                    ],
+                                                    "type": "DrawRoundRect"
+                                                },
+                                                {
+                                                    "type": "PaintData",
+                                                    "paintBundle": {
+                                                        "type": "PaintBundle",
+                                                        "operations": [
+                                                            "{type=ColorId, id=82}"
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "$tags": [
+                                                        "EXPRESSION"
+                                                    ],
+                                                    "type": "FloatExpression",
+                                                    "id": 88,
                                                     "srcValues": [
                                                         "@54",
                                                         "@52",
@@ -966,9 +925,9 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 92,
+                                                    "id": 89,
                                                     "srcValues": [
-                                                        "@81",
+                                                        "@78",
                                                         "@50",
                                                         5.0,
                                                         "@3211268",
@@ -982,24 +941,24 @@
                                                         "@54"
                                                     ],
                                                     "top": [
-                                                        "@81",
-                                                        "@81"
+                                                        "@78",
+                                                        "@78"
                                                     ],
                                                     "right": [
-                                                        "@91",
-                                                        "@91"
+                                                        "@88",
+                                                        "@88"
                                                     ],
                                                     "bottom": [
-                                                        "@92",
-                                                        "@92"
+                                                        "@89",
+                                                        "@89"
                                                     ],
                                                     "rx": [
-                                                        "@59",
-                                                        "@59"
+                                                        "@58",
+                                                        "@58"
                                                     ],
                                                     "ry": [
-                                                        "@59",
-                                                        "@59"
+                                                        "@58",
+                                                        "@58"
                                                     ],
                                                     "type": "DrawRoundRect"
                                                 },
@@ -1008,38 +967,38 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 93,
+                                                    "id": 90,
                                                     "srcValues": [
-                                                        "@61",
-                                                        "@70",
+                                                        "@60",
+                                                        "@68",
                                                         "@3211265"
                                                     ],
                                                     "animation": null
                                                 },
                                                 {
                                                     "left": [
-                                                        "@61",
-                                                        "@61"
+                                                        "@60",
+                                                        "@60"
                                                     ],
                                                     "top": [
+                                                        "@63",
+                                                        "@63"
+                                                    ],
+                                                    "right": [
+                                                        "@90",
+                                                        "@90"
+                                                    ],
+                                                    "bottom": [
+                                                        "@66",
+                                                        "@66"
+                                                    ],
+                                                    "rx": [
                                                         "@67",
                                                         "@67"
                                                     ],
-                                                    "right": [
-                                                        "@93",
-                                                        "@93"
-                                                    ],
-                                                    "bottom": [
-                                                        "@68",
-                                                        "@68"
-                                                    ],
-                                                    "rx": [
-                                                        "@69",
-                                                        "@69"
-                                                    ],
                                                     "ry": [
-                                                        "@69",
-                                                        "@69"
+                                                        "@67",
+                                                        "@67"
                                                     ],
                                                     "type": "DrawRoundRect"
                                                 },
@@ -1048,12 +1007,12 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 94,
+                                                    "id": 91,
                                                     "srcValues": [
                                                         1.0,
                                                         0.0,
                                                         15.0,
-                                                        "@71",
+                                                        "@69",
                                                         "@3211266",
                                                         "@3211290"
                                                     ],
@@ -1061,7 +1020,7 @@
                                                 },
                                                 {
                                                     "type": "ColorExpression",
-                                                    "id": 95,
+                                                    "id": 92,
                                                     "mode": "TWEEN",
                                                     "startColor": [
                                                         -1754827.0,
@@ -1072,26 +1031,26 @@
                                                         -24576.0
                                                     ],
                                                     "tween": [
-                                                        "@94",
-                                                        "@94"
+                                                        "@91",
+                                                        "@91"
                                                     ]
                                                 },
                                                 {
                                                     "type": "ColorConstant",
                                                     "color": "0xff43a047",
-                                                    "colorId": 96
+                                                    "colorId": 93
                                                 },
                                                 {
                                                     "$tags": [
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 97,
+                                                    "id": 94,
                                                     "srcValues": [
                                                         1.0,
                                                         0.0,
                                                         30.0,
-                                                        "@71",
+                                                        "@69",
                                                         "@3211266",
                                                         "@3211290"
                                                     ],
@@ -1099,19 +1058,19 @@
                                                 },
                                                 {
                                                     "type": "ColorExpression",
-                                                    "id": 98,
+                                                    "id": 95,
                                                     "mode": "TWEEN",
                                                     "startColor": [
-                                                        95.0,
-                                                        95.0
+                                                        92.0,
+                                                        92.0
                                                     ],
                                                     "endColor": [
-                                                        96.0,
-                                                        96.0
+                                                        93.0,
+                                                        93.0
                                                     ],
                                                     "tween": [
-                                                        "@97",
-                                                        "@97"
+                                                        "@94",
+                                                        "@94"
                                                     ]
                                                 },
                                                 {
@@ -1119,34 +1078,34 @@
                                                     "paintBundle": {
                                                         "type": "PaintBundle",
                                                         "operations": [
-                                                            "{type=ColorId, id=98}"
+                                                            "{type=ColorId, id=95}"
                                                         ]
                                                     }
                                                 },
                                                 {
                                                     "left": [
-                                                        "@61",
-                                                        "@61"
+                                                        "@60",
+                                                        "@60"
                                                     ],
                                                     "top": [
+                                                        "@63",
+                                                        "@63"
+                                                    ],
+                                                    "right": [
+                                                        "@73",
+                                                        "@73"
+                                                    ],
+                                                    "bottom": [
+                                                        "@66",
+                                                        "@66"
+                                                    ],
+                                                    "rx": [
                                                         "@67",
                                                         "@67"
                                                     ],
-                                                    "right": [
-                                                        "@75",
-                                                        "@75"
-                                                    ],
-                                                    "bottom": [
-                                                        "@68",
-                                                        "@68"
-                                                    ],
-                                                    "rx": [
-                                                        "@69",
-                                                        "@69"
-                                                    ],
                                                     "ry": [
-                                                        "@69",
-                                                        "@69"
+                                                        "@67",
+                                                        "@67"
                                                     ],
                                                     "type": "DrawRoundRect"
                                                 },
@@ -1164,38 +1123,38 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 99,
+                                                    "id": 96,
                                                     "srcValues": [
-                                                        "@82",
-                                                        "@77",
+                                                        "@79",
+                                                        "@74",
                                                         "@3211265"
                                                     ],
                                                     "animation": null
                                                 },
                                                 {
                                                     "left": [
-                                                        "@61",
-                                                        "@61"
+                                                        "@60",
+                                                        "@60"
                                                     ],
                                                     "top": [
-                                                        "@82",
-                                                        "@82"
+                                                        "@79",
+                                                        "@79"
                                                     ],
                                                     "right": [
+                                                        "@73",
+                                                        "@73"
+                                                    ],
+                                                    "bottom": [
+                                                        "@96",
+                                                        "@96"
+                                                    ],
+                                                    "rx": [
                                                         "@75",
                                                         "@75"
                                                     ],
-                                                    "bottom": [
-                                                        "@99",
-                                                        "@99"
-                                                    ],
-                                                    "rx": [
-                                                        "@78",
-                                                        "@78"
-                                                    ],
                                                     "ry": [
-                                                        "@78",
-                                                        "@78"
+                                                        "@75",
+                                                        "@75"
                                                     ],
                                                     "type": "DrawRoundRect"
                                                 },
@@ -1252,19 +1211,19 @@
                                                 {
                                                     "type": "ColorConstant",
                                                     "color": "0xffe6e6e6",
-                                                    "colorId": 102
+                                                    "colorId": 99
                                                 },
                                                 {
                                                     "type": "ColorExpression",
-                                                    "id": 103,
+                                                    "id": 100,
                                                     "mode": "TWEEN",
                                                     "startColor": [
-                                                        101.0,
-                                                        101.0
+                                                        98.0,
+                                                        98.0
                                                     ],
                                                     "endColor": [
-                                                        102.0,
-                                                        102.0
+                                                        99.0,
+                                                        99.0
                                                     ],
                                                     "tween": [
                                                         "@44",
@@ -1314,7 +1273,7 @@
                                                     "paddingRight": 0.0,
                                                     "paddingTop": 0.0,
                                                     "paddingBottom": 0.0,
-                                                    "textId": 100,
+                                                    "textId": 97,
                                                     "flags": 0,
                                                     "color": [
                                                         -1.6777216E7,
@@ -1343,25 +1302,25 @@
                                                     "list": [
                                                         {
                                                             "type": "TextData",
-                                                            "textId": 104,
+                                                            "textId": 101,
                                                             "text": "Front door lock"
                                                         },
                                                         {
                                                             "type": "ColorConstant",
                                                             "color": "0xffa0a0a0",
-                                                            "colorId": 106
+                                                            "colorId": 103
                                                         },
                                                         {
                                                             "type": "ColorExpression",
-                                                            "id": 107,
+                                                            "id": 104,
                                                             "mode": "TWEEN",
                                                             "startColor": [
-                                                                105.0,
-                                                                105.0
+                                                                102.0,
+                                                                102.0
                                                             ],
                                                             "endColor": [
-                                                                106.0,
-                                                                106.0
+                                                                103.0,
+                                                                103.0
                                                             ],
                                                             "tween": [
                                                                 "@44",
@@ -1399,7 +1358,7 @@
                                                             "paddingRight": 0.0,
                                                             "paddingTop": 0.0,
                                                             "paddingBottom": 0.0,
-                                                            "textId": 104,
+                                                            "textId": 101,
                                                             "flags": 0,
                                                             "color": [
                                                                 -1.6777216E7,

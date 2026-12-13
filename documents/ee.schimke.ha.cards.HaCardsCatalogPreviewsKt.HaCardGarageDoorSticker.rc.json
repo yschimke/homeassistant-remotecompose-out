@@ -6,7 +6,7 @@
         "contentDescription": "",
         "profiles": 513,
         "densityAtGeneration": 2.625,
-        "byteLength": 13005
+        "byteLength": 12964
     },
     "operations": [
         {
@@ -37,24 +37,24 @@
         },
         {
             "type": "NamedVariable",
-            "varId": 142,
+            "varId": 141,
             "varName": "USER:cover.garage_door.state_int",
             "varType": "INT_TYPE"
         },
         {
             "type": "IntegerConstant",
-            "id": 142,
+            "id": 141,
             "value": 1
         },
         {
             "type": "NamedVariable",
-            "varId": 145,
+            "varId": 144,
             "varName": "USER:cover.garage_door.current_position",
             "varType": "FLOAT_TYPE"
         },
         {
             "type": "FloatConstant",
-            "id": 145,
+            "id": 144,
             "value": 40.0
         },
         {
@@ -1382,21 +1382,6 @@
                                     "type": "FloatExpression",
                                     "id": 140,
                                     "srcValues": [
-                                        "@138",
-                                        "@46",
-                                        40.0,
-                                        "@3211268",
-                                        "@3211265"
-                                    ],
-                                    "animation": null
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "FloatExpression",
-                                    "id": 141,
-                                    "srcValues": [
                                         "@46",
                                         1.7142857,
                                         "@3211268"
@@ -1408,13 +1393,13 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "IntegerExpression",
-                                    "id": 143,
+                                    "id": 142,
                                     "mask": 120,
                                     "srcValues": [
                                         1,
                                         0,
                                         0,
-                                        142,
+                                        141,
                                         65538,
                                         65552,
                                         65558
@@ -1426,13 +1411,13 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "IntegerExpression",
-                                    "id": 144,
+                                    "id": 143,
                                     "mask": 120,
                                     "srcValues": [
                                         1,
                                         0,
                                         1,
-                                        142,
+                                        141,
                                         65538,
                                         65552,
                                         65558
@@ -1444,27 +1429,29 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 146,
+                                    "id": 145,
                                     "srcValues": [
                                         0.5,
                                         1.0,
-                                        "@143",
+                                        "@142",
                                         "@3211290",
                                         0.0,
-                                        "@144",
+                                        "@143",
                                         "@3211290",
-                                        "@145",
+                                        "@144",
                                         100.0,
                                         "@3211270",
                                         -1.0,
                                         "@3211267",
                                         0.0,
                                         "@3211270",
-                                        0.01,
+                                        -1.0,
                                         "@3211267",
+                                        -100.0,
+                                        "@3211268",
                                         1.0,
                                         "@3211265",
-                                        "@145",
+                                        "@144",
                                         -1000.0,
                                         "@3211266",
                                         "@3211290"
@@ -1476,27 +1463,29 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 147,
+                                    "id": 146,
                                     "srcValues": [
                                         0.5,
                                         1.0,
-                                        "@143",
+                                        "@142",
                                         "@3211290",
                                         0.0,
-                                        "@144",
+                                        "@143",
                                         "@3211290",
-                                        "@145",
+                                        "@144",
                                         100.0,
                                         "@3211270",
                                         -1.0,
                                         "@3211267",
                                         0.0,
                                         "@3211270",
-                                        0.01,
+                                        -1.0,
                                         "@3211267",
+                                        -100.0,
+                                        "@3211268",
                                         1.0,
                                         "@3211265",
-                                        "@145",
+                                        "@144",
                                         -1000.0,
                                         "@3211266",
                                         "@3211290"
@@ -1514,13 +1503,13 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 148,
+                                    "id": 147,
                                     "srcValues": [
                                         "@104",
-                                        "@141",
-                                        "@147",
+                                        "@140",
                                         "@146",
-                                        "@147",
+                                        "@145",
+                                        "@146",
                                         "@3211266",
                                         "@44",
                                         "@3211267",
@@ -1535,9 +1524,24 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
+                                    "id": 148,
+                                    "srcValues": [
+                                        "@138",
+                                        "@46",
+                                        40.0,
+                                        "@3211268",
+                                        "@3211265"
+                                    ],
+                                    "animation": null
+                                },
+                                {
+                                    "$tags": [
+                                        "EXPRESSION"
+                                    ],
+                                    "type": "FloatExpression",
                                     "id": 149,
                                     "srcValues": [
-                                        "@148",
+                                        "@147",
                                         "@46",
                                         6.857143,
                                         "@3211268",
@@ -1591,7 +1595,7 @@
                                     "type": "FloatExpression",
                                     "id": 153,
                                     "srcValues": [
-                                        "@140",
+                                        "@148",
                                         "@152",
                                         "@3211265"
                                     ],
@@ -1656,19 +1660,6 @@
                                     "type": "FloatExpression",
                                     "id": 158,
                                     "srcValues": [
-                                        "@157",
-                                        "@156",
-                                        "@3211265"
-                                    ],
-                                    "animation": null
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "FloatExpression",
-                                    "id": 159,
-                                    "srcValues": [
                                         "@138",
                                         "@46",
                                         4.6601944,
@@ -1682,9 +1673,9 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 160,
+                                    "id": 159,
                                     "srcValues": [
-                                        "@159",
+                                        "@158",
                                         "@152",
                                         "@3211265"
                                     ],
@@ -1695,7 +1686,7 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 161,
+                                    "id": 160,
                                     "srcValues": [
                                         "@138",
                                         "@46",
@@ -1710,9 +1701,9 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 162,
+                                    "id": 161,
                                     "srcValues": [
-                                        "@161",
+                                        "@160",
                                         "@152",
                                         "@3211265"
                                     ],
@@ -1723,7 +1714,7 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 163,
+                                    "id": 162,
                                     "srcValues": [
                                         "@138",
                                         "@46",
@@ -1738,9 +1729,9 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 164,
+                                    "id": 163,
                                     "srcValues": [
-                                        "@163",
+                                        "@162",
                                         "@152",
                                         "@3211265"
                                     ],
@@ -1751,9 +1742,9 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 165,
+                                    "id": 164,
                                     "srcValues": [
-                                        "@148",
+                                        "@147",
                                         "@46",
                                         3.4285715,
                                         "@3211268",
@@ -1766,10 +1757,23 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
+                                    "id": 165,
+                                    "srcValues": [
+                                        "@164",
+                                        "@150",
+                                        "@3211265"
+                                    ],
+                                    "animation": null
+                                },
+                                {
+                                    "$tags": [
+                                        "EXPRESSION"
+                                    ],
+                                    "type": "FloatExpression",
                                     "id": 166,
                                     "srcValues": [
                                         "@165",
-                                        "@150",
+                                        "@154",
                                         "@3211265"
                                     ],
                                     "animation": null
@@ -1782,19 +1786,6 @@
                                     "id": 167,
                                     "srcValues": [
                                         "@166",
-                                        "@154",
-                                        "@3211265"
-                                    ],
-                                    "animation": null
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "FloatExpression",
-                                    "id": 168,
-                                    "srcValues": [
-                                        "@167",
                                         "@156",
                                         "@3211266"
                                     ],
@@ -1805,22 +1796,9 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 169,
+                                    "id": 168,
                                     "srcValues": [
-                                        "@168",
-                                        "@156",
-                                        "@3211265"
-                                    ],
-                                    "animation": null
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "FloatExpression",
-                                    "id": 170,
-                                    "srcValues": [
-                                        "@148",
+                                        "@147",
                                         "@46",
                                         2.2857144,
                                         "@3211268",
@@ -1833,9 +1811,9 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 171,
+                                    "id": 169,
                                     "srcValues": [
-                                        "@170",
+                                        "@168",
                                         "@150",
                                         "@3211265"
                                     ],
@@ -1846,11 +1824,37 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 172,
+                                    "id": 170,
                                     "srcValues": [
-                                        "@171",
+                                        "@169",
                                         "@154",
                                         "@3211265"
+                                    ],
+                                    "animation": null
+                                },
+                                {
+                                    "$tags": [
+                                        "EXPRESSION"
+                                    ],
+                                    "type": "FloatExpression",
+                                    "id": 171,
+                                    "srcValues": [
+                                        "@170",
+                                        "@156",
+                                        "@3211266"
+                                    ],
+                                    "animation": null
+                                },
+                                {
+                                    "$tags": [
+                                        "EXPRESSION"
+                                    ],
+                                    "type": "FloatExpression",
+                                    "id": 172,
+                                    "srcValues": [
+                                        "@147",
+                                        "@140",
+                                        "@3211266"
                                     ],
                                     "animation": null
                                 },
@@ -1862,8 +1866,8 @@
                                     "id": 173,
                                     "srcValues": [
                                         "@172",
-                                        "@156",
-                                        "@3211266"
+                                        "@150",
+                                        "@3211265"
                                     ],
                                     "animation": null
                                 },
@@ -1875,45 +1879,6 @@
                                     "id": 174,
                                     "srcValues": [
                                         "@173",
-                                        "@156",
-                                        "@3211265"
-                                    ],
-                                    "animation": null
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "FloatExpression",
-                                    "id": 175,
-                                    "srcValues": [
-                                        "@148",
-                                        "@141",
-                                        "@3211266"
-                                    ],
-                                    "animation": null
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "FloatExpression",
-                                    "id": 176,
-                                    "srcValues": [
-                                        "@175",
-                                        "@150",
-                                        "@3211265"
-                                    ],
-                                    "animation": null
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "FloatExpression",
-                                    "id": 177,
-                                    "srcValues": [
-                                        "@176",
                                         "@154",
                                         "@3211265"
                                     ],
@@ -1924,7 +1889,7 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 178,
+                                    "id": 175,
                                     "srcValues": [
                                         "@46",
                                         120.0,
@@ -1937,10 +1902,23 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 179,
+                                    "id": 176,
+                                    "srcValues": [
+                                        "@173",
+                                        "@175",
+                                        "@3211265"
+                                    ],
+                                    "animation": null
+                                },
+                                {
+                                    "$tags": [
+                                        "EXPRESSION"
+                                    ],
+                                    "type": "FloatExpression",
+                                    "id": 177,
                                     "srcValues": [
                                         "@176",
-                                        "@178",
+                                        "@175",
                                         "@3211265"
                                     ],
                                     "animation": null
@@ -1950,20 +1928,7 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 180,
-                                    "srcValues": [
-                                        "@179",
-                                        "@178",
-                                        "@3211265"
-                                    ],
-                                    "animation": null
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "FloatExpression",
-                                    "id": 181,
+                                    "id": 178,
                                     "srcValues": [
                                         "@46",
                                         6.6666665,
@@ -1976,7 +1941,7 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 182,
+                                    "id": 179,
                                     "srcValues": [
                                         "@46",
                                         2.1238937,
@@ -1989,7 +1954,7 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 183,
+                                    "id": 180,
                                     "srcValues": [
                                         "@46",
                                         17.142857,
@@ -2002,7 +1967,7 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 184,
+                                    "id": 181,
                                     "srcValues": [
                                         "@46",
                                         2.0689654,
@@ -2015,7 +1980,7 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 185,
+                                    "id": 182,
                                     "srcValues": [
                                         "@46",
                                         14.117647,
@@ -2028,7 +1993,7 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 186,
+                                    "id": 183,
                                     "srcValues": [
                                         "@46",
                                         1.6348773,
@@ -2041,23 +2006,10 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 187,
+                                    "id": 184,
                                     "srcValues": [
-                                        "@46",
-                                        1.2903225,
-                                        "@3211268"
-                                    ],
-                                    "animation": null
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "FloatExpression",
-                                    "id": 188,
-                                    "srcValues": [
-                                        "@140",
-                                        "@178",
+                                        "@148",
+                                        "@175",
                                         "@3211265"
                                     ],
                                     "animation": null
@@ -2067,10 +2019,10 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 189,
+                                    "id": 185,
                                     "srcValues": [
-                                        "@159",
-                                        "@178",
+                                        "@158",
+                                        "@175",
                                         "@3211265"
                                     ],
                                     "animation": null
@@ -2080,7 +2032,7 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 190,
+                                    "id": 186,
                                     "srcValues": [
                                         "@46",
                                         18.227848,
@@ -2093,10 +2045,10 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 191,
+                                    "id": 187,
                                     "srcValues": [
-                                        "@161",
-                                        "@178",
+                                        "@160",
+                                        "@175",
                                         "@3211265"
                                     ],
                                     "animation": null
@@ -2106,10 +2058,10 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 192,
+                                    "id": 188,
                                     "srcValues": [
-                                        "@163",
-                                        "@178",
+                                        "@162",
+                                        "@175",
                                         "@3211265"
                                     ],
                                     "animation": null
@@ -2119,20 +2071,7 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 193,
-                                    "srcValues": [
-                                        "@148",
-                                        "@178",
-                                        "@3211266"
-                                    ],
-                                    "animation": null
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "FloatExpression",
-                                    "id": 194,
+                                    "id": 189,
                                     "srcValues": [
                                         "@46",
                                         26.666666,
@@ -2145,14 +2084,14 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 195,
+                                    "id": 190,
                                     "srcValues": [
                                         "@138",
                                         "@46",
                                         2.5531914,
                                         "@3211268",
                                         "@3211265",
-                                        "@194",
+                                        "@189",
                                         "@3211266"
                                     ],
                                     "animation": null
@@ -2162,10 +2101,10 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 196,
+                                    "id": 191,
                                     "srcValues": [
-                                        "@148",
-                                        "@194",
+                                        "@147",
+                                        "@189",
                                         "@3211266"
                                     ],
                                     "animation": null
@@ -8626,7 +8565,7 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 197,
+                                    "id": 192,
                                     "srcValues": [
                                         "@49",
                                         "@46",
@@ -8641,9 +8580,9 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 198,
+                                    "id": 193,
                                     "srcValues": [
-                                        "@181",
+                                        "@178",
                                         "@74",
                                         "@3211265"
                                     ],
@@ -8655,16 +8594,16 @@
                                         "@49"
                                     ],
                                     "top": [
-                                        "@181",
-                                        "@181"
+                                        "@178",
+                                        "@178"
                                     ],
                                     "right": [
-                                        "@197",
-                                        "@197"
+                                        "@192",
+                                        "@192"
                                     ],
                                     "bottom": [
-                                        "@198",
-                                        "@198"
+                                        "@193",
+                                        "@193"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -8682,10 +8621,10 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 199,
+                                    "id": 194,
                                     "srcValues": [
-                                        "@182",
-                                        "@183",
+                                        "@179",
+                                        "@180",
                                         "@3211265"
                                     ],
                                     "animation": null
@@ -8695,9 +8634,9 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 200,
+                                    "id": 195,
                                     "srcValues": [
-                                        "@183",
+                                        "@180",
                                         "@46",
                                         15.0,
                                         "@3211268",
@@ -8707,20 +8646,20 @@
                                 },
                                 {
                                     "left": [
-                                        "@182",
-                                        "@182"
+                                        "@179",
+                                        "@179"
                                     ],
                                     "top": [
-                                        "@183",
-                                        "@183"
+                                        "@180",
+                                        "@180"
                                     ],
                                     "right": [
-                                        "@199",
-                                        "@199"
+                                        "@194",
+                                        "@194"
                                     ],
                                     "bottom": [
-                                        "@200",
-                                        "@200"
+                                        "@195",
+                                        "@195"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -8729,20 +8668,20 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "IntegerExpression",
-                                    "id": 201,
+                                    "id": 196,
                                     "mask": 31864,
                                     "srcValues": [
                                         1,
                                         0,
                                         2,
-                                        142,
+                                        141,
                                         65538,
                                         65552,
                                         65558,
                                         1,
                                         0,
                                         3,
-                                        142,
+                                        141,
                                         65538,
                                         65552,
                                         65558,
@@ -8752,7 +8691,7 @@
                                 },
                                 {
                                     "type": "ColorExpression",
-                                    "id": 202,
+                                    "id": 197,
                                     "mode": "TWEEN",
                                     "startColor": [
                                         -1.072426E7,
@@ -8763,8 +8702,8 @@
                                         -10929.0
                                     ],
                                     "tween": [
-                                        "@201",
-                                        "@201"
+                                        "@196",
+                                        "@196"
                                     ]
                                 },
                                 {
@@ -8772,7 +8711,7 @@
                                     "paintBundle": {
                                         "type": "PaintBundle",
                                         "operations": [
-                                            "{type=ColorId, id=202}"
+                                            "{type=ColorId, id=197}"
                                         ]
                                     }
                                 },
@@ -8781,9 +8720,9 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 203,
+                                    "id": 198,
                                     "srcValues": [
-                                        "@184",
+                                        "@181",
                                         "@97",
                                         "@3211265"
                                     ],
@@ -8794,9 +8733,9 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 204,
+                                    "id": 199,
                                     "srcValues": [
-                                        "@185",
+                                        "@182",
                                         "@74",
                                         "@3211265"
                                     ],
@@ -8804,20 +8743,20 @@
                                 },
                                 {
                                     "left": [
-                                        "@184",
-                                        "@184"
+                                        "@181",
+                                        "@181"
                                     ],
                                     "top": [
-                                        "@185",
-                                        "@185"
+                                        "@182",
+                                        "@182"
                                     ],
                                     "right": [
-                                        "@203",
-                                        "@203"
+                                        "@198",
+                                        "@198"
                                     ],
                                     "bottom": [
-                                        "@204",
-                                        "@204"
+                                        "@199",
+                                        "@199"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -8835,10 +8774,10 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 205,
+                                    "id": 200,
                                     "srcValues": [
                                         "@104",
-                                        "@141",
+                                        "@140",
                                         "@3211265"
                                     ],
                                     "animation": null
@@ -8857,8 +8796,8 @@
                                         "@139"
                                     ],
                                     "bottom": [
-                                        "@205",
-                                        "@205"
+                                        "@200",
+                                        "@200"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -8876,9 +8815,9 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 206,
+                                    "id": 201,
                                     "srcValues": [
-                                        "@186",
+                                        "@183",
                                         "@46",
                                         6.122449,
                                         "@3211268",
@@ -8892,16 +8831,16 @@
                                         "@138"
                                     ],
                                     "top": [
-                                        "@186",
-                                        "@186"
+                                        "@183",
+                                        "@183"
                                     ],
                                     "right": [
                                         "@139",
                                         "@139"
                                     ],
                                     "bottom": [
-                                        "@206",
-                                        "@206"
+                                        "@201",
+                                        "@201"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -8919,13 +8858,11 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 207,
+                                    "id": 202,
                                     "srcValues": [
-                                        "@187",
-                                        "@47",
-                                        "@187",
-                                        "@3211266",
-                                        "@3211265"
+                                        "@46",
+                                        1.2903225,
+                                        "@3211268"
                                     ],
                                     "animation": null
                                 },
@@ -8935,16 +8872,16 @@
                                         0.0
                                     ],
                                     "top": [
-                                        "@187",
-                                        "@187"
+                                        "@202",
+                                        "@202"
                                     ],
                                     "right": [
                                         "@46",
                                         "@46"
                                     ],
                                     "bottom": [
-                                        "@207",
-                                        "@207"
+                                        "@47",
+                                        "@47"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -8971,8 +8908,350 @@
                                         "@139"
                                     ],
                                     "bottom": [
+                                        "@147",
+                                        "@147"
+                                    ],
+                                    "type": "DrawRect"
+                                },
+                                {
+                                    "$tags": [
+                                        "EXPRESSION"
+                                    ],
+                                    "type": "FloatExpression",
+                                    "id": 203,
+                                    "srcValues": [
+                                        1.0,
+                                        0.0,
+                                        "@46",
+                                        7.0588236,
+                                        "@3211268",
+                                        "@140",
+                                        "@146",
+                                        "@145",
+                                        "@146",
+                                        "@3211266",
+                                        "@44",
+                                        "@3211267",
+                                        "@3211265",
+                                        "@3211267",
+                                        "@3211266",
+                                        "@3211290"
+                                    ],
+                                    "animation": null
+                                },
+                                {
+                                    "type": "ColorExpression",
+                                    "id": 204,
+                                    "mode": "TWEEN",
+                                    "startColor": [
+                                        0.0,
+                                        0.0
+                                    ],
+                                    "endColor": [
+                                        -4343116.0,
+                                        -4343116.0
+                                    ],
+                                    "tween": [
+                                        "@203",
+                                        "@203"
+                                    ]
+                                },
+                                {
+                                    "type": "PaintData",
+                                    "paintBundle": {
+                                        "type": "PaintBundle",
+                                        "operations": [
+                                            "{type=ColorId, id=204}"
+                                        ]
+                                    }
+                                },
+                                {
+                                    "$tags": [
+                                        "EXPRESSION"
+                                    ],
+                                    "type": "FloatExpression",
+                                    "id": 205,
+                                    "srcValues": [
+                                        "@149",
+                                        "@156",
+                                        "@3211265"
+                                    ],
+                                    "animation": null
+                                },
+                                {
+                                    "left": [
+                                        "@138",
+                                        "@138"
+                                    ],
+                                    "top": [
+                                        "@149",
+                                        "@149"
+                                    ],
+                                    "right": [
+                                        "@139",
+                                        "@139"
+                                    ],
+                                    "bottom": [
+                                        "@205",
+                                        "@205"
+                                    ],
+                                    "type": "DrawRect"
+                                },
+                                {
+                                    "type": "ColorExpression",
+                                    "id": 206,
+                                    "mode": "TWEEN",
+                                    "startColor": [
+                                        0.0,
+                                        0.0
+                                    ],
+                                    "endColor": [
+                                        -1776931.0,
+                                        -1776931.0
+                                    ],
+                                    "tween": [
+                                        "@203",
+                                        "@203"
+                                    ]
+                                },
+                                {
+                                    "type": "PaintData",
+                                    "paintBundle": {
+                                        "type": "PaintBundle",
+                                        "operations": [
+                                            "{type=ColorId, id=206}"
+                                        ]
+                                    }
+                                },
+                                {
+                                    "left": [
                                         "@148",
                                         "@148"
+                                    ],
+                                    "top": [
+                                        "@151",
+                                        "@151"
+                                    ],
+                                    "right": [
+                                        "@153",
+                                        "@153"
+                                    ],
+                                    "bottom": [
+                                        "@155",
+                                        "@155"
+                                    ],
+                                    "type": "DrawRect"
+                                },
+                                {
+                                    "type": "ColorExpression",
+                                    "id": 207,
+                                    "mode": "TWEEN",
+                                    "startColor": [
+                                        0.0,
+                                        0.0
+                                    ],
+                                    "endColor": [
+                                        -3553600.0,
+                                        -3553600.0
+                                    ],
+                                    "tween": [
+                                        "@203",
+                                        "@203"
+                                    ]
+                                },
+                                {
+                                    "type": "PaintData",
+                                    "paintBundle": {
+                                        "type": "PaintBundle",
+                                        "operations": [
+                                            "{type=ColorId, id=207}"
+                                        ]
+                                    }
+                                },
+                                {
+                                    "left": [
+                                        "@148",
+                                        "@148"
+                                    ],
+                                    "top": [
+                                        "@157",
+                                        "@157"
+                                    ],
+                                    "right": [
+                                        "@153",
+                                        "@153"
+                                    ],
+                                    "bottom": [
+                                        "@155",
+                                        "@155"
+                                    ],
+                                    "type": "DrawRect"
+                                },
+                                {
+                                    "type": "PaintData",
+                                    "paintBundle": {
+                                        "type": "PaintBundle",
+                                        "operations": [
+                                            "{type=ColorId, id=206}"
+                                        ]
+                                    }
+                                },
+                                {
+                                    "left": [
+                                        "@158",
+                                        "@158"
+                                    ],
+                                    "top": [
+                                        "@151",
+                                        "@151"
+                                    ],
+                                    "right": [
+                                        "@159",
+                                        "@159"
+                                    ],
+                                    "bottom": [
+                                        "@155",
+                                        "@155"
+                                    ],
+                                    "type": "DrawRect"
+                                },
+                                {
+                                    "type": "PaintData",
+                                    "paintBundle": {
+                                        "type": "PaintBundle",
+                                        "operations": [
+                                            "{type=ColorId, id=207}"
+                                        ]
+                                    }
+                                },
+                                {
+                                    "left": [
+                                        "@158",
+                                        "@158"
+                                    ],
+                                    "top": [
+                                        "@157",
+                                        "@157"
+                                    ],
+                                    "right": [
+                                        "@159",
+                                        "@159"
+                                    ],
+                                    "bottom": [
+                                        "@155",
+                                        "@155"
+                                    ],
+                                    "type": "DrawRect"
+                                },
+                                {
+                                    "type": "PaintData",
+                                    "paintBundle": {
+                                        "type": "PaintBundle",
+                                        "operations": [
+                                            "{type=ColorId, id=206}"
+                                        ]
+                                    }
+                                },
+                                {
+                                    "left": [
+                                        "@160",
+                                        "@160"
+                                    ],
+                                    "top": [
+                                        "@151",
+                                        "@151"
+                                    ],
+                                    "right": [
+                                        "@161",
+                                        "@161"
+                                    ],
+                                    "bottom": [
+                                        "@155",
+                                        "@155"
+                                    ],
+                                    "type": "DrawRect"
+                                },
+                                {
+                                    "type": "PaintData",
+                                    "paintBundle": {
+                                        "type": "PaintBundle",
+                                        "operations": [
+                                            "{type=ColorId, id=207}"
+                                        ]
+                                    }
+                                },
+                                {
+                                    "left": [
+                                        "@160",
+                                        "@160"
+                                    ],
+                                    "top": [
+                                        "@157",
+                                        "@157"
+                                    ],
+                                    "right": [
+                                        "@161",
+                                        "@161"
+                                    ],
+                                    "bottom": [
+                                        "@155",
+                                        "@155"
+                                    ],
+                                    "type": "DrawRect"
+                                },
+                                {
+                                    "type": "PaintData",
+                                    "paintBundle": {
+                                        "type": "PaintBundle",
+                                        "operations": [
+                                            "{type=ColorId, id=206}"
+                                        ]
+                                    }
+                                },
+                                {
+                                    "left": [
+                                        "@162",
+                                        "@162"
+                                    ],
+                                    "top": [
+                                        "@151",
+                                        "@151"
+                                    ],
+                                    "right": [
+                                        "@163",
+                                        "@163"
+                                    ],
+                                    "bottom": [
+                                        "@155",
+                                        "@155"
+                                    ],
+                                    "type": "DrawRect"
+                                },
+                                {
+                                    "type": "PaintData",
+                                    "paintBundle": {
+                                        "type": "PaintBundle",
+                                        "operations": [
+                                            "{type=ColorId, id=207}"
+                                        ]
+                                    }
+                                },
+                                {
+                                    "left": [
+                                        "@162",
+                                        "@162"
+                                    ],
+                                    "top": [
+                                        "@157",
+                                        "@157"
+                                    ],
+                                    "right": [
+                                        "@163",
+                                        "@163"
+                                    ],
+                                    "bottom": [
+                                        "@155",
+                                        "@155"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -8986,12 +9265,12 @@
                                         1.0,
                                         0.0,
                                         "@46",
-                                        7.0588236,
+                                        3.4782608,
                                         "@3211268",
-                                        "@141",
-                                        "@147",
+                                        "@140",
                                         "@146",
-                                        "@147",
+                                        "@145",
+                                        "@146",
                                         "@3211266",
                                         "@44",
                                         "@3211267",
@@ -9035,7 +9314,7 @@
                                     "type": "FloatExpression",
                                     "id": 210,
                                     "srcValues": [
-                                        "@149",
+                                        "@164",
                                         "@156",
                                         "@3211265"
                                     ],
@@ -9047,8 +9326,8 @@
                                         "@138"
                                     ],
                                     "top": [
-                                        "@149",
-                                        "@149"
+                                        "@164",
+                                        "@164"
                                     ],
                                     "right": [
                                         "@139",
@@ -9088,20 +9367,20 @@
                                 },
                                 {
                                     "left": [
-                                        "@140",
-                                        "@140"
+                                        "@148",
+                                        "@148"
                                     ],
                                     "top": [
-                                        "@151",
-                                        "@151"
+                                        "@165",
+                                        "@165"
                                     ],
                                     "right": [
                                         "@153",
                                         "@153"
                                     ],
                                     "bottom": [
-                                        "@155",
-                                        "@155"
+                                        "@166",
+                                        "@166"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -9133,20 +9412,20 @@
                                 },
                                 {
                                     "left": [
-                                        "@140",
-                                        "@140"
+                                        "@148",
+                                        "@148"
                                     ],
                                     "top": [
-                                        "@157",
-                                        "@157"
+                                        "@167",
+                                        "@167"
                                     ],
                                     "right": [
                                         "@153",
                                         "@153"
                                     ],
                                     "bottom": [
-                                        "@158",
-                                        "@158"
+                                        "@166",
+                                        "@166"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -9161,20 +9440,20 @@
                                 },
                                 {
                                     "left": [
+                                        "@158",
+                                        "@158"
+                                    ],
+                                    "top": [
+                                        "@165",
+                                        "@165"
+                                    ],
+                                    "right": [
                                         "@159",
                                         "@159"
                                     ],
-                                    "top": [
-                                        "@151",
-                                        "@151"
-                                    ],
-                                    "right": [
-                                        "@160",
-                                        "@160"
-                                    ],
                                     "bottom": [
-                                        "@155",
-                                        "@155"
+                                        "@166",
+                                        "@166"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -9189,48 +9468,48 @@
                                 },
                                 {
                                     "left": [
+                                        "@158",
+                                        "@158"
+                                    ],
+                                    "top": [
+                                        "@167",
+                                        "@167"
+                                    ],
+                                    "right": [
                                         "@159",
                                         "@159"
                                     ],
-                                    "top": [
-                                        "@157",
-                                        "@157"
+                                    "bottom": [
+                                        "@166",
+                                        "@166"
                                     ],
-                                    "right": [
+                                    "type": "DrawRect"
+                                },
+                                {
+                                    "type": "PaintData",
+                                    "paintBundle": {
+                                        "type": "PaintBundle",
+                                        "operations": [
+                                            "{type=ColorId, id=211}"
+                                        ]
+                                    }
+                                },
+                                {
+                                    "left": [
                                         "@160",
                                         "@160"
                                     ],
-                                    "bottom": [
-                                        "@158",
-                                        "@158"
+                                    "top": [
+                                        "@165",
+                                        "@165"
                                     ],
-                                    "type": "DrawRect"
-                                },
-                                {
-                                    "type": "PaintData",
-                                    "paintBundle": {
-                                        "type": "PaintBundle",
-                                        "operations": [
-                                            "{type=ColorId, id=211}"
-                                        ]
-                                    }
-                                },
-                                {
-                                    "left": [
+                                    "right": [
                                         "@161",
                                         "@161"
                                     ],
-                                    "top": [
-                                        "@151",
-                                        "@151"
-                                    ],
-                                    "right": [
-                                        "@162",
-                                        "@162"
-                                    ],
                                     "bottom": [
-                                        "@155",
-                                        "@155"
+                                        "@166",
+                                        "@166"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -9245,20 +9524,20 @@
                                 },
                                 {
                                     "left": [
+                                        "@160",
+                                        "@160"
+                                    ],
+                                    "top": [
+                                        "@167",
+                                        "@167"
+                                    ],
+                                    "right": [
                                         "@161",
                                         "@161"
                                     ],
-                                    "top": [
-                                        "@157",
-                                        "@157"
-                                    ],
-                                    "right": [
-                                        "@162",
-                                        "@162"
-                                    ],
                                     "bottom": [
-                                        "@158",
-                                        "@158"
+                                        "@166",
+                                        "@166"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -9273,20 +9552,20 @@
                                 },
                                 {
                                     "left": [
+                                        "@162",
+                                        "@162"
+                                    ],
+                                    "top": [
+                                        "@165",
+                                        "@165"
+                                    ],
+                                    "right": [
                                         "@163",
                                         "@163"
                                     ],
-                                    "top": [
-                                        "@151",
-                                        "@151"
-                                    ],
-                                    "right": [
-                                        "@164",
-                                        "@164"
-                                    ],
                                     "bottom": [
-                                        "@155",
-                                        "@155"
+                                        "@166",
+                                        "@166"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -9301,20 +9580,20 @@
                                 },
                                 {
                                     "left": [
+                                        "@162",
+                                        "@162"
+                                    ],
+                                    "top": [
+                                        "@167",
+                                        "@167"
+                                    ],
+                                    "right": [
                                         "@163",
                                         "@163"
                                     ],
-                                    "top": [
-                                        "@157",
-                                        "@157"
-                                    ],
-                                    "right": [
-                                        "@164",
-                                        "@164"
-                                    ],
                                     "bottom": [
-                                        "@158",
-                                        "@158"
+                                        "@166",
+                                        "@166"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -9328,12 +9607,12 @@
                                         1.0,
                                         0.0,
                                         "@46",
-                                        3.4782608,
+                                        2.3076923,
                                         "@3211268",
-                                        "@141",
-                                        "@147",
+                                        "@140",
                                         "@146",
-                                        "@147",
+                                        "@145",
+                                        "@146",
                                         "@3211266",
                                         "@44",
                                         "@3211267",
@@ -9377,7 +9656,7 @@
                                     "type": "FloatExpression",
                                     "id": 215,
                                     "srcValues": [
-                                        "@165",
+                                        "@168",
                                         "@156",
                                         "@3211265"
                                     ],
@@ -9389,8 +9668,8 @@
                                         "@138"
                                     ],
                                     "top": [
-                                        "@165",
-                                        "@165"
+                                        "@168",
+                                        "@168"
                                     ],
                                     "right": [
                                         "@139",
@@ -9430,20 +9709,20 @@
                                 },
                                 {
                                     "left": [
-                                        "@140",
-                                        "@140"
+                                        "@148",
+                                        "@148"
                                     ],
                                     "top": [
-                                        "@166",
-                                        "@166"
+                                        "@169",
+                                        "@169"
                                     ],
                                     "right": [
                                         "@153",
                                         "@153"
                                     ],
                                     "bottom": [
-                                        "@167",
-                                        "@167"
+                                        "@170",
+                                        "@170"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -9475,20 +9754,20 @@
                                 },
                                 {
                                     "left": [
-                                        "@140",
-                                        "@140"
+                                        "@148",
+                                        "@148"
                                     ],
                                     "top": [
-                                        "@168",
-                                        "@168"
+                                        "@171",
+                                        "@171"
                                     ],
                                     "right": [
                                         "@153",
                                         "@153"
                                     ],
                                     "bottom": [
-                                        "@169",
-                                        "@169"
+                                        "@170",
+                                        "@170"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -9503,20 +9782,20 @@
                                 },
                                 {
                                     "left": [
+                                        "@158",
+                                        "@158"
+                                    ],
+                                    "top": [
+                                        "@169",
+                                        "@169"
+                                    ],
+                                    "right": [
                                         "@159",
                                         "@159"
                                     ],
-                                    "top": [
-                                        "@166",
-                                        "@166"
-                                    ],
-                                    "right": [
-                                        "@160",
-                                        "@160"
-                                    ],
                                     "bottom": [
-                                        "@167",
-                                        "@167"
+                                        "@170",
+                                        "@170"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -9531,48 +9810,48 @@
                                 },
                                 {
                                     "left": [
+                                        "@158",
+                                        "@158"
+                                    ],
+                                    "top": [
+                                        "@171",
+                                        "@171"
+                                    ],
+                                    "right": [
                                         "@159",
                                         "@159"
                                     ],
-                                    "top": [
-                                        "@168",
-                                        "@168"
+                                    "bottom": [
+                                        "@170",
+                                        "@170"
                                     ],
-                                    "right": [
+                                    "type": "DrawRect"
+                                },
+                                {
+                                    "type": "PaintData",
+                                    "paintBundle": {
+                                        "type": "PaintBundle",
+                                        "operations": [
+                                            "{type=ColorId, id=216}"
+                                        ]
+                                    }
+                                },
+                                {
+                                    "left": [
                                         "@160",
                                         "@160"
                                     ],
-                                    "bottom": [
+                                    "top": [
                                         "@169",
                                         "@169"
                                     ],
-                                    "type": "DrawRect"
-                                },
-                                {
-                                    "type": "PaintData",
-                                    "paintBundle": {
-                                        "type": "PaintBundle",
-                                        "operations": [
-                                            "{type=ColorId, id=216}"
-                                        ]
-                                    }
-                                },
-                                {
-                                    "left": [
+                                    "right": [
                                         "@161",
                                         "@161"
                                     ],
-                                    "top": [
-                                        "@166",
-                                        "@166"
-                                    ],
-                                    "right": [
-                                        "@162",
-                                        "@162"
-                                    ],
                                     "bottom": [
-                                        "@167",
-                                        "@167"
+                                        "@170",
+                                        "@170"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -9587,20 +9866,20 @@
                                 },
                                 {
                                     "left": [
+                                        "@160",
+                                        "@160"
+                                    ],
+                                    "top": [
+                                        "@171",
+                                        "@171"
+                                    ],
+                                    "right": [
                                         "@161",
                                         "@161"
                                     ],
-                                    "top": [
-                                        "@168",
-                                        "@168"
-                                    ],
-                                    "right": [
-                                        "@162",
-                                        "@162"
-                                    ],
                                     "bottom": [
-                                        "@169",
-                                        "@169"
+                                        "@170",
+                                        "@170"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -9615,20 +9894,20 @@
                                 },
                                 {
                                     "left": [
+                                        "@162",
+                                        "@162"
+                                    ],
+                                    "top": [
+                                        "@169",
+                                        "@169"
+                                    ],
+                                    "right": [
                                         "@163",
                                         "@163"
                                     ],
-                                    "top": [
-                                        "@166",
-                                        "@166"
-                                    ],
-                                    "right": [
-                                        "@164",
-                                        "@164"
-                                    ],
                                     "bottom": [
-                                        "@167",
-                                        "@167"
+                                        "@170",
+                                        "@170"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -9643,20 +9922,20 @@
                                 },
                                 {
                                     "left": [
+                                        "@162",
+                                        "@162"
+                                    ],
+                                    "top": [
+                                        "@171",
+                                        "@171"
+                                    ],
+                                    "right": [
                                         "@163",
                                         "@163"
                                     ],
-                                    "top": [
-                                        "@168",
-                                        "@168"
-                                    ],
-                                    "right": [
-                                        "@164",
-                                        "@164"
-                                    ],
                                     "bottom": [
-                                        "@169",
-                                        "@169"
+                                        "@170",
+                                        "@170"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -9670,12 +9949,12 @@
                                         1.0,
                                         0.0,
                                         "@46",
-                                        2.3076923,
+                                        1.7266186,
                                         "@3211268",
-                                        "@141",
-                                        "@147",
+                                        "@140",
                                         "@146",
-                                        "@147",
+                                        "@145",
+                                        "@146",
                                         "@3211266",
                                         "@44",
                                         "@3211267",
@@ -9719,7 +9998,7 @@
                                     "type": "FloatExpression",
                                     "id": 220,
                                     "srcValues": [
-                                        "@170",
+                                        "@172",
                                         "@156",
                                         "@3211265"
                                     ],
@@ -9731,8 +10010,8 @@
                                         "@138"
                                     ],
                                     "top": [
-                                        "@170",
-                                        "@170"
+                                        "@172",
+                                        "@172"
                                     ],
                                     "right": [
                                         "@139",
@@ -9753,8 +10032,8 @@
                                         0.0
                                     ],
                                     "endColor": [
-                                        -1776931.0,
-                                        -1776931.0
+                                        -1.2495253E7,
+                                        -1.2495253E7
                                     ],
                                     "tween": [
                                         "@218",
@@ -9772,20 +10051,20 @@
                                 },
                                 {
                                     "left": [
-                                        "@140",
-                                        "@140"
+                                        "@148",
+                                        "@148"
                                     ],
                                     "top": [
-                                        "@171",
-                                        "@171"
+                                        "@173",
+                                        "@173"
                                     ],
                                     "right": [
                                         "@153",
                                         "@153"
                                     ],
                                     "bottom": [
-                                        "@172",
-                                        "@172"
+                                        "@174",
+                                        "@174"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -9798,8 +10077,8 @@
                                         0.0
                                     ],
                                     "endColor": [
-                                        -3553600.0,
-                                        -3553600.0
+                                        -6310713.0,
+                                        -6310713.0
                                     ],
                                     "tween": [
                                         "@218",
@@ -9816,241 +10095,140 @@
                                     }
                                 },
                                 {
-                                    "left": [
-                                        "@140",
-                                        "@140"
-                                    ],
-                                    "top": [
-                                        "@173",
-                                        "@173"
-                                    ],
-                                    "right": [
-                                        "@153",
-                                        "@153"
-                                    ],
-                                    "bottom": [
-                                        "@174",
-                                        "@174"
-                                    ],
-                                    "type": "DrawRect"
-                                },
-                                {
-                                    "type": "PaintData",
-                                    "paintBundle": {
-                                        "type": "PaintBundle",
-                                        "operations": [
-                                            "{type=ColorId, id=221}"
-                                        ]
-                                    }
-                                },
-                                {
-                                    "left": [
-                                        "@159",
-                                        "@159"
-                                    ],
-                                    "top": [
-                                        "@171",
-                                        "@171"
-                                    ],
-                                    "right": [
-                                        "@160",
-                                        "@160"
-                                    ],
-                                    "bottom": [
-                                        "@172",
-                                        "@172"
-                                    ],
-                                    "type": "DrawRect"
-                                },
-                                {
-                                    "type": "PaintData",
-                                    "paintBundle": {
-                                        "type": "PaintBundle",
-                                        "operations": [
-                                            "{type=ColorId, id=222}"
-                                        ]
-                                    }
-                                },
-                                {
-                                    "left": [
-                                        "@159",
-                                        "@159"
-                                    ],
-                                    "top": [
-                                        "@173",
-                                        "@173"
-                                    ],
-                                    "right": [
-                                        "@160",
-                                        "@160"
-                                    ],
-                                    "bottom": [
-                                        "@174",
-                                        "@174"
-                                    ],
-                                    "type": "DrawRect"
-                                },
-                                {
-                                    "type": "PaintData",
-                                    "paintBundle": {
-                                        "type": "PaintBundle",
-                                        "operations": [
-                                            "{type=ColorId, id=221}"
-                                        ]
-                                    }
-                                },
-                                {
-                                    "left": [
-                                        "@161",
-                                        "@161"
-                                    ],
-                                    "top": [
-                                        "@171",
-                                        "@171"
-                                    ],
-                                    "right": [
-                                        "@162",
-                                        "@162"
-                                    ],
-                                    "bottom": [
-                                        "@172",
-                                        "@172"
-                                    ],
-                                    "type": "DrawRect"
-                                },
-                                {
-                                    "type": "PaintData",
-                                    "paintBundle": {
-                                        "type": "PaintBundle",
-                                        "operations": [
-                                            "{type=ColorId, id=222}"
-                                        ]
-                                    }
-                                },
-                                {
-                                    "left": [
-                                        "@161",
-                                        "@161"
-                                    ],
-                                    "top": [
-                                        "@173",
-                                        "@173"
-                                    ],
-                                    "right": [
-                                        "@162",
-                                        "@162"
-                                    ],
-                                    "bottom": [
-                                        "@174",
-                                        "@174"
-                                    ],
-                                    "type": "DrawRect"
-                                },
-                                {
-                                    "type": "PaintData",
-                                    "paintBundle": {
-                                        "type": "PaintBundle",
-                                        "operations": [
-                                            "{type=ColorId, id=221}"
-                                        ]
-                                    }
-                                },
-                                {
-                                    "left": [
-                                        "@163",
-                                        "@163"
-                                    ],
-                                    "top": [
-                                        "@171",
-                                        "@171"
-                                    ],
-                                    "right": [
-                                        "@164",
-                                        "@164"
-                                    ],
-                                    "bottom": [
-                                        "@172",
-                                        "@172"
-                                    ],
-                                    "type": "DrawRect"
-                                },
-                                {
-                                    "type": "PaintData",
-                                    "paintBundle": {
-                                        "type": "PaintBundle",
-                                        "operations": [
-                                            "{type=ColorId, id=222}"
-                                        ]
-                                    }
-                                },
-                                {
-                                    "left": [
-                                        "@163",
-                                        "@163"
-                                    ],
-                                    "top": [
-                                        "@173",
-                                        "@173"
-                                    ],
-                                    "right": [
-                                        "@164",
-                                        "@164"
-                                    ],
-                                    "bottom": [
-                                        "@174",
-                                        "@174"
-                                    ],
-                                    "type": "DrawRect"
-                                },
-                                {
                                     "$tags": [
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
                                     "id": 223,
                                     "srcValues": [
-                                        1.0,
-                                        0.0,
-                                        "@46",
-                                        1.7266186,
-                                        "@3211268",
-                                        "@141",
-                                        "@147",
-                                        "@146",
-                                        "@147",
-                                        "@3211266",
-                                        "@44",
-                                        "@3211267",
-                                        "@3211265",
-                                        "@3211267",
-                                        "@3211266",
-                                        "@3211290"
+                                        "@184",
+                                        "@186",
+                                        "@3211265"
                                     ],
                                     "animation": null
                                 },
                                 {
-                                    "type": "ColorExpression",
-                                    "id": 224,
-                                    "mode": "TWEEN",
-                                    "startColor": [
-                                        0.0,
-                                        0.0
+                                    "left": [
+                                        "@184",
+                                        "@184"
                                     ],
-                                    "endColor": [
-                                        -4343116.0,
-                                        -4343116.0
+                                    "top": [
+                                        "@176",
+                                        "@176"
                                     ],
-                                    "tween": [
+                                    "right": [
                                         "@223",
                                         "@223"
-                                    ]
+                                    ],
+                                    "bottom": [
+                                        "@177",
+                                        "@177"
+                                    ],
+                                    "type": "DrawRect"
                                 },
                                 {
                                     "type": "PaintData",
                                     "paintBundle": {
                                         "type": "PaintBundle",
                                         "operations": [
-                                            "{type=ColorId, id=224}"
+                                            "{type=ColorId, id=221}"
+                                        ]
+                                    }
+                                },
+                                {
+                                    "left": [
+                                        "@158",
+                                        "@158"
+                                    ],
+                                    "top": [
+                                        "@173",
+                                        "@173"
+                                    ],
+                                    "right": [
+                                        "@159",
+                                        "@159"
+                                    ],
+                                    "bottom": [
+                                        "@174",
+                                        "@174"
+                                    ],
+                                    "type": "DrawRect"
+                                },
+                                {
+                                    "type": "PaintData",
+                                    "paintBundle": {
+                                        "type": "PaintBundle",
+                                        "operations": [
+                                            "{type=ColorId, id=222}"
+                                        ]
+                                    }
+                                },
+                                {
+                                    "$tags": [
+                                        "EXPRESSION"
+                                    ],
+                                    "type": "FloatExpression",
+                                    "id": 224,
+                                    "srcValues": [
+                                        "@185",
+                                        "@186",
+                                        "@3211265"
+                                    ],
+                                    "animation": null
+                                },
+                                {
+                                    "left": [
+                                        "@185",
+                                        "@185"
+                                    ],
+                                    "top": [
+                                        "@176",
+                                        "@176"
+                                    ],
+                                    "right": [
+                                        "@224",
+                                        "@224"
+                                    ],
+                                    "bottom": [
+                                        "@177",
+                                        "@177"
+                                    ],
+                                    "type": "DrawRect"
+                                },
+                                {
+                                    "type": "PaintData",
+                                    "paintBundle": {
+                                        "type": "PaintBundle",
+                                        "operations": [
+                                            "{type=ColorId, id=221}"
+                                        ]
+                                    }
+                                },
+                                {
+                                    "left": [
+                                        "@160",
+                                        "@160"
+                                    ],
+                                    "top": [
+                                        "@173",
+                                        "@173"
+                                    ],
+                                    "right": [
+                                        "@161",
+                                        "@161"
+                                    ],
+                                    "bottom": [
+                                        "@174",
+                                        "@174"
+                                    ],
+                                    "type": "DrawRect"
+                                },
+                                {
+                                    "type": "PaintData",
+                                    "paintBundle": {
+                                        "type": "PaintBundle",
+                                        "operations": [
+                                            "{type=ColorId, id=222}"
                                         ]
                                     }
                                 },
@@ -10061,69 +10239,24 @@
                                     "type": "FloatExpression",
                                     "id": 225,
                                     "srcValues": [
-                                        "@175",
-                                        "@156",
+                                        "@187",
+                                        "@186",
                                         "@3211265"
                                     ],
                                     "animation": null
                                 },
                                 {
                                     "left": [
-                                        "@138",
-                                        "@138"
-                                    ],
-                                    "top": [
-                                        "@175",
-                                        "@175"
-                                    ],
-                                    "right": [
-                                        "@139",
-                                        "@139"
-                                    ],
-                                    "bottom": [
-                                        "@225",
-                                        "@225"
-                                    ],
-                                    "type": "DrawRect"
-                                },
-                                {
-                                    "type": "ColorExpression",
-                                    "id": 226,
-                                    "mode": "TWEEN",
-                                    "startColor": [
-                                        0.0,
-                                        0.0
-                                    ],
-                                    "endColor": [
-                                        -1.2495253E7,
-                                        -1.2495253E7
-                                    ],
-                                    "tween": [
-                                        "@223",
-                                        "@223"
-                                    ]
-                                },
-                                {
-                                    "type": "PaintData",
-                                    "paintBundle": {
-                                        "type": "PaintBundle",
-                                        "operations": [
-                                            "{type=ColorId, id=226}"
-                                        ]
-                                    }
-                                },
-                                {
-                                    "left": [
-                                        "@140",
-                                        "@140"
+                                        "@187",
+                                        "@187"
                                     ],
                                     "top": [
                                         "@176",
                                         "@176"
                                     ],
                                     "right": [
-                                        "@153",
-                                        "@153"
+                                        "@225",
+                                        "@225"
                                     ],
                                     "bottom": [
                                         "@177",
@@ -10132,28 +10265,39 @@
                                     "type": "DrawRect"
                                 },
                                 {
-                                    "type": "ColorExpression",
-                                    "id": 227,
-                                    "mode": "TWEEN",
-                                    "startColor": [
-                                        0.0,
-                                        0.0
+                                    "type": "PaintData",
+                                    "paintBundle": {
+                                        "type": "PaintBundle",
+                                        "operations": [
+                                            "{type=ColorId, id=221}"
+                                        ]
+                                    }
+                                },
+                                {
+                                    "left": [
+                                        "@162",
+                                        "@162"
                                     ],
-                                    "endColor": [
-                                        -6310713.0,
-                                        -6310713.0
+                                    "top": [
+                                        "@173",
+                                        "@173"
                                     ],
-                                    "tween": [
-                                        "@223",
-                                        "@223"
-                                    ]
+                                    "right": [
+                                        "@163",
+                                        "@163"
+                                    ],
+                                    "bottom": [
+                                        "@174",
+                                        "@174"
+                                    ],
+                                    "type": "DrawRect"
                                 },
                                 {
                                     "type": "PaintData",
                                     "paintBundle": {
                                         "type": "PaintBundle",
                                         "operations": [
-                                            "{type=ColorId, id=227}"
+                                            "{type=ColorId, id=222}"
                                         ]
                                     }
                                 },
@@ -10162,10 +10306,10 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 228,
+                                    "id": 226,
                                     "srcValues": [
                                         "@188",
-                                        "@190",
+                                        "@186",
                                         "@3211265"
                                     ],
                                     "animation": null
@@ -10176,223 +10320,16 @@
                                         "@188"
                                     ],
                                     "top": [
-                                        "@179",
-                                        "@179"
-                                    ],
-                                    "right": [
-                                        "@228",
-                                        "@228"
-                                    ],
-                                    "bottom": [
-                                        "@180",
-                                        "@180"
-                                    ],
-                                    "type": "DrawRect"
-                                },
-                                {
-                                    "type": "PaintData",
-                                    "paintBundle": {
-                                        "type": "PaintBundle",
-                                        "operations": [
-                                            "{type=ColorId, id=226}"
-                                        ]
-                                    }
-                                },
-                                {
-                                    "left": [
-                                        "@159",
-                                        "@159"
-                                    ],
-                                    "top": [
                                         "@176",
                                         "@176"
                                     ],
                                     "right": [
-                                        "@160",
-                                        "@160"
+                                        "@226",
+                                        "@226"
                                     ],
                                     "bottom": [
                                         "@177",
                                         "@177"
-                                    ],
-                                    "type": "DrawRect"
-                                },
-                                {
-                                    "type": "PaintData",
-                                    "paintBundle": {
-                                        "type": "PaintBundle",
-                                        "operations": [
-                                            "{type=ColorId, id=227}"
-                                        ]
-                                    }
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "FloatExpression",
-                                    "id": 229,
-                                    "srcValues": [
-                                        "@189",
-                                        "@190",
-                                        "@3211265"
-                                    ],
-                                    "animation": null
-                                },
-                                {
-                                    "left": [
-                                        "@189",
-                                        "@189"
-                                    ],
-                                    "top": [
-                                        "@179",
-                                        "@179"
-                                    ],
-                                    "right": [
-                                        "@229",
-                                        "@229"
-                                    ],
-                                    "bottom": [
-                                        "@180",
-                                        "@180"
-                                    ],
-                                    "type": "DrawRect"
-                                },
-                                {
-                                    "type": "PaintData",
-                                    "paintBundle": {
-                                        "type": "PaintBundle",
-                                        "operations": [
-                                            "{type=ColorId, id=226}"
-                                        ]
-                                    }
-                                },
-                                {
-                                    "left": [
-                                        "@161",
-                                        "@161"
-                                    ],
-                                    "top": [
-                                        "@176",
-                                        "@176"
-                                    ],
-                                    "right": [
-                                        "@162",
-                                        "@162"
-                                    ],
-                                    "bottom": [
-                                        "@177",
-                                        "@177"
-                                    ],
-                                    "type": "DrawRect"
-                                },
-                                {
-                                    "type": "PaintData",
-                                    "paintBundle": {
-                                        "type": "PaintBundle",
-                                        "operations": [
-                                            "{type=ColorId, id=227}"
-                                        ]
-                                    }
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "FloatExpression",
-                                    "id": 230,
-                                    "srcValues": [
-                                        "@191",
-                                        "@190",
-                                        "@3211265"
-                                    ],
-                                    "animation": null
-                                },
-                                {
-                                    "left": [
-                                        "@191",
-                                        "@191"
-                                    ],
-                                    "top": [
-                                        "@179",
-                                        "@179"
-                                    ],
-                                    "right": [
-                                        "@230",
-                                        "@230"
-                                    ],
-                                    "bottom": [
-                                        "@180",
-                                        "@180"
-                                    ],
-                                    "type": "DrawRect"
-                                },
-                                {
-                                    "type": "PaintData",
-                                    "paintBundle": {
-                                        "type": "PaintBundle",
-                                        "operations": [
-                                            "{type=ColorId, id=226}"
-                                        ]
-                                    }
-                                },
-                                {
-                                    "left": [
-                                        "@163",
-                                        "@163"
-                                    ],
-                                    "top": [
-                                        "@176",
-                                        "@176"
-                                    ],
-                                    "right": [
-                                        "@164",
-                                        "@164"
-                                    ],
-                                    "bottom": [
-                                        "@177",
-                                        "@177"
-                                    ],
-                                    "type": "DrawRect"
-                                },
-                                {
-                                    "type": "PaintData",
-                                    "paintBundle": {
-                                        "type": "PaintBundle",
-                                        "operations": [
-                                            "{type=ColorId, id=227}"
-                                        ]
-                                    }
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "FloatExpression",
-                                    "id": 231,
-                                    "srcValues": [
-                                        "@192",
-                                        "@190",
-                                        "@3211265"
-                                    ],
-                                    "animation": null
-                                },
-                                {
-                                    "left": [
-                                        "@192",
-                                        "@192"
-                                    ],
-                                    "top": [
-                                        "@179",
-                                        "@179"
-                                    ],
-                                    "right": [
-                                        "@231",
-                                        "@231"
-                                    ],
-                                    "bottom": [
-                                        "@180",
-                                        "@180"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -10410,11 +10347,11 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 232,
+                                    "id": 227,
                                     "srcValues": [
-                                        "@193",
-                                        "@178",
-                                        "@3211265"
+                                        "@147",
+                                        "@175",
+                                        "@3211266"
                                     ],
                                     "animation": null
                                 },
@@ -10424,16 +10361,16 @@
                                         "@138"
                                     ],
                                     "top": [
-                                        "@193",
-                                        "@193"
+                                        "@227",
+                                        "@227"
                                     ],
                                     "right": [
                                         "@139",
                                         "@139"
                                     ],
                                     "bottom": [
-                                        "@232",
-                                        "@232"
+                                        "@147",
+                                        "@147"
                                     ],
                                     "type": "DrawRect"
                                 },
@@ -10442,17 +10379,17 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 233,
+                                    "id": 228,
                                     "srcValues": [
                                         1.0,
                                         0.0,
                                         "@46",
                                         6.857143,
                                         "@3211268",
-                                        "@141",
-                                        "@147",
+                                        "@140",
                                         "@146",
-                                        "@147",
+                                        "@145",
+                                        "@146",
                                         "@3211266",
                                         "@44",
                                         "@3211267",
@@ -10468,20 +10405,34 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "IntegerExpression",
-                                    "id": 234,
-                                    "mask": 29,
+                                    "id": 229,
+                                    "mask": 490616,
                                     "srcValues": [
-                                        201,
+                                        1,
+                                        0,
+                                        2,
+                                        141,
+                                        65538,
+                                        65552,
+                                        65558,
+                                        1,
+                                        0,
+                                        3,
+                                        141,
+                                        65538,
+                                        65552,
+                                        65558,
+                                        65545,
                                         1,
                                         65547,
-                                        233,
+                                        228,
                                         65546
                                     ],
-                                    "srcValuesMask": 29
+                                    "srcValuesMask": 490616
                                 },
                                 {
                                     "type": "ColorExpression",
-                                    "id": 235,
+                                    "id": 230,
                                     "mode": "TWEEN",
                                     "startColor": [
                                         0.0,
@@ -10492,8 +10443,8 @@
                                         -8750989.0
                                     ],
                                     "tween": [
-                                        "@234",
-                                        "@234"
+                                        "@229",
+                                        "@229"
                                     ]
                                 },
                                 {
@@ -10501,7 +10452,7 @@
                                     "paintBundle": {
                                         "type": "PaintBundle",
                                         "operations": [
-                                            "{type=ColorId, id=235}"
+                                            "{type=ColorId, id=230}"
                                         ]
                                     }
                                 },
@@ -10510,9 +10461,9 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 236,
+                                    "id": 231,
                                     "srcValues": [
-                                        "@195",
+                                        "@190",
                                         "@46",
                                         13.333333,
                                         "@3211268",
@@ -10525,9 +10476,9 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 237,
+                                    "id": 232,
                                     "srcValues": [
-                                        "@196",
+                                        "@191",
                                         "@46",
                                         80.0,
                                         "@3211268",
@@ -10537,20 +10488,20 @@
                                 },
                                 {
                                     "left": [
-                                        "@195",
-                                        "@195"
+                                        "@190",
+                                        "@190"
                                     ],
                                     "top": [
-                                        "@196",
-                                        "@196"
+                                        "@191",
+                                        "@191"
                                     ],
                                     "right": [
-                                        "@236",
-                                        "@236"
+                                        "@231",
+                                        "@231"
                                     ],
                                     "bottom": [
-                                        "@237",
-                                        "@237"
+                                        "@232",
+                                        "@232"
                                     ],
                                     "type": "DrawRect"
                                 },
