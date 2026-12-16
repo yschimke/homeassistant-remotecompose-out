@@ -1,11 +1,99 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-14T16:56:52.946Z",
+  "generatedAt": "2026-12-16T10:43:04.143Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "5703b5462eda3ad7b85a25cd7537d16c257e7c12",
+        "subject": "feat(ha-cards): Remote JSON recipes for the catalog's components (#1949)",
+        "at": "2026-12-16T10:35:21Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "9f6e2cbf7d3bbb87dfeee25bed5005b1d879733b",
+        "subject": "fix(card-designs): draw previews at one fixed instant (#1948)",
+        "at": "2026-12-15T22:34:11Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "5c365d89bc10a0b6d04825f4915e6aeeb26b2181",
+        "subject": "fix(ci): prune card design preview channels whose pull request closed (#1947)",
+        "at": "2026-12-15T22:07:01Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "eaf818bc7c4b7ee7fdcf540e3eddbe555138035a",
+        "subject": "fix(deps): update compose-preview-server to 3.217.0 (#1946)",
+        "at": "2026-12-15T21:43:20Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "f728c10e9edcafb66e0cd30cc7c62e9c61b59a37",
+        "subject": "fix(deps): update dependency firebase-admin to v14.7.0 (#1945)",
+        "at": "2026-12-15T21:43:14Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "b46033da4eb4f4b9379b8fc8cc2dafef4eaeb05f",
+        "subject": "fix(deps): update dependency firebase-functions to v7.4.1 (#1944)",
+        "at": "2026-12-15T21:18:54Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "9a419018b883a0e46e7e01c6e48f088e5711f430",
+        "subject": "chore(deps): update dependency firebase-tools to v15.40.0 (#1942)",
+        "at": "2026-12-15T04:09:20Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "74d160d56d1607a96b8bd0541231f7ffdadf6e79",
+        "subject": "chore(deps): update dependency pyyaml to v6.0.5 (#1941)",
+        "at": "2026-12-15T04:07:38Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "c3130185f2fac089640408c07170fe5dea4dde6c",
+        "subject": "feat: run the benchmark build's demo mode over a loopback Home Assistant (#1940)",
+        "at": "2026-12-14T23:09:15Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "dd4cd9ff4ae2f96ced38c7f158c69d3781ff8df5",
+        "subject": "fix(deps): update compose-preview-server to 3.216.0 (#1934)",
+        "at": "2026-12-14T18:29:54Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "cdc98d351bd848573a3e26580cf6c1304e83215b",
+        "subject": "perf: raise the phone's memory budget to 176 MB from a real-server calibration (#1939)",
+        "at": "2026-12-14T18:11:31Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "99bae3fe72e25245972d885a1953687efe5d9af4",
         "subject": "fix: listen for package memory budgets and calibrate the phone's background budget (#1938)",
@@ -394,94 +482,6 @@
         "sha": "f533d84e2195b37f2957b3b6dc2eae25cdd83e59",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.2 (#1887)",
         "at": "2026-12-04T01:22:32Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "815c3cfb66e9bca010dd13fae9e5b1a8e35ee8cc",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to dc8489a (#1885)",
-        "at": "2026-12-04T01:06:33Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3e28985fc3056c67028a628c8ae2df88d68808f3",
-        "subject": "chore(deps): update yschimke/android-simulator action to v0.23.0 (#1884)",
-        "at": "2026-12-03T20:02:39Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b9109717a44965106358abd4ebce9988ad02179d",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to e30a989 (#1882)",
-        "at": "2026-12-03T19:59:25Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "59f95226ee3e4905e6ac58789727d492a799bd06",
-        "subject": "chore(deps): update dependency firebase-tools to v15.38.1 (#1883)",
-        "at": "2026-12-03T19:59:10Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "292a7c0dd6cc1e9737b57cee8091a30d0e0e703d",
-        "subject": "chore(deps): update yschimke/android-simulator action to v0.21.0 (#1881)",
-        "at": "2026-12-03T09:35:59Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5d81fac071b4e7fdc42c0210b2c9f80f5c5211d7",
-        "subject": "ci(sim-publish): bump android-simulator to v0.21.0 (#1880)",
-        "at": "2026-12-03T09:35:01Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "41c84c6bf4ed65ca28a68f629f148fe7a614c4a7",
-        "subject": "fix(deps): update dependency androidx.compose:compose-bom-alpha to v2026.12.00 (#1874)",
-        "at": "2026-12-03T09:13:34Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "e5020645ff1725f088ba045b5f784257519b4519",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to ddc7f94 (#1878)",
-        "at": "2026-12-03T07:38:07Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "9bf9e791a23205d6c126413ddb90787be83e4877",
-        "subject": "chore(deps): update dependency firebase-tools to v15.38.0 (#1879)",
-        "at": "2026-12-03T07:38:00Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "42e275e191bbad53d08f7221c0ebb92bdf9ece37",
-        "subject": "chore(deps): update dependency com.google.devtools.ksp to v2.3.15 (#1875)",
-        "at": "2026-12-03T01:59:53Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "05e9ba442f1ce1608d24e8b0c150ccade6903585",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to c3c9646 (#1868)",
-        "at": "2026-12-03T01:55:19Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
