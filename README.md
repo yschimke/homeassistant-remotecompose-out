@@ -1,6 +1,6 @@
 # Accessibility Report
 
-_Auto-generated from `compose-preview/a11y/pr`. 34 preview(s) across 2 module(s) · 4 error(s) · 3 warning(s) · 74 info._
+_Auto-generated from `compose-preview/a11y/pr`. 33 preview(s) across 2 module(s) · 3 error(s) · 3 warning(s) · 74 info._
 
 Browse inline; image URLs are pinned to the commit SHA on the baseline branch so links keep resolving after merge.
 
@@ -301,11 +301,3 @@ _No findings._
 <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/previews/Uber_Ikea_Light_uber_IKEA_Showroom_light-8d311518.a11y.png" width="400" />
 
 _No findings._
-
-### `WrapContentHeightFixAlpha010`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/previews/WrapContentHeightFixAlpha010_wrap_content_height_fix_WrapAdaptive_player-21200e61.a11y.png" width="400" />
-
-| # | Level | Rule | Element | Message |
-|--:|---|---|---|---|
-| 1 | ERROR | SpeakableTextPresentCheck | androidx.compose.remote.player.view.RemoteComposePlayer | This item may not have a label readable by screen readers. |
