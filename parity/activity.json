@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-21T19:11:16.787Z",
+  "generatedAt": "2026-12-21T20:18:32.886Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "beb32c79a0e11b18415b424516ab1a46d9a796e4",
+        "subject": "fix(widget): flatten static graphics layers for launcher widgets (#2038)",
+        "at": "2026-12-21T19:45:00Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "49d870d86ebedddc9e171e4824614b9ef0599cef",
         "subject": "fix: declare the Wasm dashboard runtime dependency on js-joda directly (#2037)",
@@ -474,14 +482,6 @@
         "sha": "18412d022665b62f2208fc0c8d023569fb58ffe3",
         "subject": "feat: keep the Card Designs add-on current and point setup at our MCP server (#1977)",
         "at": "2026-12-20T00:47:39Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f79f1e42eddf0b9be5e4e48e634406bb81e22424",
-        "subject": "fix: read full multi-chunk response body in wall picture proxy (#1976)",
-        "at": "2026-12-20T00:03:53Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
