@@ -15,7 +15,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;JJFFLandroidx/compose/foundation/BorderStroke;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -333,7 +334,8 @@
                 "descriptor": "(Ljava/lang/String;Landroidx/compose/ui/Modifier;JLandroidx/compose/foundation/text/TextAutoSize;JLandroidx/compose/ui/text/font/FontStyle;Landroidx/compose/ui/text/font/FontWeight;Landroidx/compose/ui/text/font/FontFamily;JLandroidx/compose/ui/text/style/TextDecoration;Landroidx/compose/ui/text/style/TextAlign;JIZIILkotlin/jvm/functions/Function1;Landroidx/compose/ui/text/TextStyle;Landroidx/compose/runtime/Composer;III)V",
                 "sourceFile": null,
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1275,7 +1277,8 @@
                 "descriptor": "(Lee/schimke/ha/rc/components/HaUberTheme;ZLjava/lang/String;Lee/schimke/ha/model/HaSnapshot;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/AmbientCardPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1378,7 +1381,8 @@
                 "descriptor": "(Lee/schimke/ha/rc/components/HaTheme;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/AnimationPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1456,7 +1460,8 @@
                 "descriptor": "(ZLandroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/AppIconPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1504,6 +1509,66 @@
             "overloads": []
         },
         {
+            "canonicalId": "previews/ee.schimke.ha.previews.CameraWindowPreviewsKt.RuggedCameras",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "ee.schimke.ha.previews.CameraWindowPreviewsKt",
+                "callable": "ee.schimke.ha.previews.RuggedCameras",
+                "name": "RuggedCameras",
+                "origin": "PROJECT",
+                "jvmName": "RuggedCameras",
+                "descriptor": "(ZLandroidx/compose/runtime/Composer;I)V",
+                "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CameraWindowPreviews.kt",
+                "docs": "unavailable",
+                "receiver": null,
+                "ownerIsObject": false
+            },
+            "parameters": [
+                {
+                    "name": "darkTheme",
+                    "type": "Boolean",
+                    "typeFqn": "kotlin.Boolean",
+                    "hasDefault": false,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                }
+            ],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "ee.schimke.ha.previews.CameraWindowPreviewsKt.Kit_RuggedDigital_Cameras_Dark_kit__Rugged_Digital_cameras__dark_",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "ee.schimke.ha.previews.CameraWindowPreviewsKt.Kit_RuggedDigital_Cameras_Light_kit__Rugged_Digital_cameras__light_",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": null,
+                "imports": [],
+                "refusedReason": "not public or internal, so a generated file cannot call it",
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": false,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": false,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": []
+        },
+        {
             "canonicalId": "previews/ee.schimke.ha.previews.CardPreviewMatrixKt.CardPreviewMatrix",
             "componentIds": [],
             "symbol": {
@@ -1515,7 +1580,8 @@
                 "descriptor": "(Lee/schimke/ha/model/CardConfig;Lee/schimke/ha/model/HaSnapshot;Lee/schimke/ha/previews/WidgetGridSize;ILjava/lang/String;Lee/schimke/ha/rc/components/PictureImageStrategy;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CardPreviewMatrix.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -1731,7 +1797,8 @@
                 "descriptor": "(Lee/schimke/ha/rc/components/HaTheme;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CardPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2379,7 +2446,8 @@
                 "descriptor": "(Lee/schimke/ha/rc/components/HaTheme;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CardPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2438,7 +2506,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CardPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2508,7 +2577,8 @@
                 "descriptor": "(Lee/schimke/ha/rc/components/HaUberTheme;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CommunityFamilyPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2607,7 +2677,8 @@
                 "descriptor": "(Ljava/lang/String;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/DashboardPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2754,7 +2825,8 @@
                 "descriptor": "(Ljava/lang/String;ILandroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/DashboardPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2875,6 +2947,121 @@
             "overloads": []
         },
         {
+            "canonicalId": "previews/ee.schimke.ha.previews.DevicePackPreviewsKt.PackDesign",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "ee.schimke.ha.previews.DevicePackPreviewsKt",
+                "callable": "ee.schimke.ha.previews.PackDesign",
+                "name": "PackDesign",
+                "origin": "PROJECT",
+                "jvmName": "PackDesign",
+                "descriptor": "(Ljava/lang/String;Landroidx/compose/runtime/Composer;I)V",
+                "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/DevicePackPreviews.kt",
+                "docs": "unavailable",
+                "receiver": null,
+                "ownerIsObject": false
+            },
+            "parameters": [
+                {
+                    "name": "path",
+                    "type": "String",
+                    "typeFqn": "kotlin.String",
+                    "hasDefault": false,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                }
+            ],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.GarageDoorAlertPreview_Garage_door___Alert",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.GarageDoorControlsMaterial3Preview_Garage_door___Material_3",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.GarageDoorControlsOverlayPreview_Garage_door___Overlay",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.GarageDoorControlsSkeuomorphicPreview_Garage_door___Wall_console",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.GarageDoorRealWorldPreview_Garage_door___Real_world",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.GarageDoorToolbarPreview_Garage_door___Toolbar_item",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.ThermostatAlertPreview_Thermostat___Alert",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.ThermostatControlsMaterial3Preview_Thermostat___Material_3",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.ThermostatControlsOverlayPreview_Thermostat___Overlay",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.ThermostatControlsRoundPreview_Thermostat___Round_dial",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.ThermostatControlsSkeuomorphicPreview_Thermostat___Wall_unit",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.ThermostatRealWorldPreview_Thermostat___Real_world",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.ThermostatToolbarPreview_Thermostat___Toolbar_item",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": null,
+                "imports": [],
+                "refusedReason": "not public or internal, so a generated file cannot call it",
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": false,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": false,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": []
+        },
+        {
             "canonicalId": "previews/ee.schimke.ha.previews.ExpressiveBlockPreviewsKt.Expressive",
             "componentIds": [],
             "symbol": {
@@ -2886,7 +3073,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ExpressiveBlockPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -2966,7 +3154,8 @@
                 "descriptor": "(Ljava/util/List;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/FlexBoxPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3035,7 +3224,8 @@
                 "descriptor": "(Lee/schimke/ha/rc/components/HaTheme;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/GarageShutterCardPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3163,7 +3353,8 @@
                 "descriptor": "(Lee/schimke/ha/rc/components/HaTheme;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ImagePreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3222,7 +3413,8 @@
                 "descriptor": "(Lee/schimke/ha/rc/components/HaTheme;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ImagePreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3310,7 +3502,8 @@
                 "descriptor": "(Lee/schimke/ha/rc/components/HaTheme;Ljava/lang/String;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ImagePreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3382,7 +3575,8 @@
                 "descriptor": "(Lee/schimke/ha/rc/components/HaTheme;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/PictureEntityStrategyPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3438,16 +3632,17 @@
                 "name": "CapturingRemoteContentPreview",
                 "origin": "PROJECT",
                 "jvmName": "CapturingRemoteContentPreview",
-                "descriptor": "(Landroidx/compose/remote/creation/profile/Profile;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
+                "descriptor": "(Lee/schimke/composeai/rccreation/common/Profile;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/RcDocumentCapture.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
                     "name": "profile",
                     "type": "Profile",
-                    "typeFqn": "androidx.compose.remote.creation.profile.Profile",
+                    "typeFqn": "ee.schimke.composeai.rccreation.common.Profile",
                     "hasDefault": false,
                     "composableSlot": false,
                     "composableSlotReceiver": null,
@@ -3513,6 +3708,11 @@
                     "group": null
                 },
                 {
+                    "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.GarageDoorTravelPreview_Garage_door___Travel",
+                    "componentId": null,
+                    "group": null
+                },
+                {
                     "previewId": "ee.schimke.ha.previews.ExpressiveBlockPreviewsKt.ExpressiveAmbient_expressive_ambient",
                     "componentId": null,
                     "group": null
@@ -3567,7 +3767,8 @@
                 "descriptor": "(Landroidx/compose/runtime/Composer;I)Lkotlin/jvm/functions/Function1;",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/RcDocumentCapture.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [],
             "slots": [],
@@ -3619,7 +3820,8 @@
                 "descriptor": "(ZLandroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/SectionFlexPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3688,7 +3890,8 @@
                 "descriptor": "(Lee/schimke/ha/rc/components/HaTheme;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ShutterCardPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3778,10 +3981,11 @@
                 "name": "ConstraintMatrix",
                 "origin": "PROJECT",
                 "jvmName": "ConstraintMatrix",
-                "descriptor": "(Ljava/lang/String;Landroidx/compose/remote/creation/profile/Profile;Landroidx/compose/runtime/Composer;I)V",
+                "descriptor": "(Ljava/lang/String;Lee/schimke/composeai/rccreation/common/Profile;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/SizingExperimentPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3800,7 +4004,7 @@
                 {
                     "name": "profile",
                     "type": "Profile",
-                    "typeFqn": "androidx.compose.remote.creation.profile.Profile",
+                    "typeFqn": "ee.schimke.composeai.rccreation.common.Profile",
                     "hasDefault": false,
                     "composableSlot": false,
                     "composableSlotReceiver": null,
@@ -3850,10 +4054,11 @@
                 "name": "DebugStack",
                 "origin": "PROJECT",
                 "jvmName": "DebugStack",
-                "descriptor": "(Ljava/lang/String;Landroidx/compose/remote/creation/profile/Profile;Lee/schimke/ha/previews/SlotHeightStrategy;Landroidx/compose/runtime/Composer;I)V",
+                "descriptor": "(Ljava/lang/String;Lee/schimke/composeai/rccreation/common/Profile;Lee/schimke/ha/previews/SlotHeightStrategy;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/SizingExperimentPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -3872,7 +4077,7 @@
                 {
                     "name": "profile",
                     "type": "Profile",
-                    "typeFqn": "androidx.compose.remote.creation.profile.Profile",
+                    "typeFqn": "ee.schimke.composeai.rccreation.common.Profile",
                     "hasDefault": false,
                     "composableSlot": false,
                     "composableSlotReceiver": null,
@@ -3958,7 +4163,8 @@
                 "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/SizingExperimentPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [],
             "slots": [],
@@ -3998,7 +4204,8 @@
                 "descriptor": "(Ljava/util/List;ILjava/util/List;Lee/schimke/ha/model/HaSnapshot;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ThemeKitPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4121,7 +4328,8 @@
                 "descriptor": "(Lee/schimke/ha/rc/components/HaUberTheme;ZLandroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ThemeKitPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4187,6 +4395,76 @@
                     "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_EvDash_Light_kit__EV_Dash__light_",
                     "componentId": null,
                     "group": null
+                },
+                {
+                    "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_RuggedDigital_Dark_kit__Rugged_Digital__dark_",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_RuggedDigital_Light_kit__Rugged_Digital__light_",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": null,
+                "imports": [],
+                "refusedReason": "not public or internal, so a generated file cannot call it",
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": false,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": false,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": []
+        },
+        {
+            "canonicalId": "previews/ee.schimke.ha.previews.ThemeKitPreviewsKt.RuggedWatch",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "ee.schimke.ha.previews.ThemeKitPreviewsKt",
+                "callable": "ee.schimke.ha.previews.RuggedWatch",
+                "name": "RuggedWatch",
+                "origin": "PROJECT",
+                "jvmName": "RuggedWatch",
+                "descriptor": "(ZLandroidx/compose/runtime/Composer;I)V",
+                "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ThemeKitPreviews.kt",
+                "docs": "unavailable",
+                "receiver": null,
+                "ownerIsObject": false
+            },
+            "parameters": [
+                {
+                    "name": "darkTheme",
+                    "type": "Boolean",
+                    "typeFqn": "kotlin.Boolean",
+                    "hasDefault": false,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                }
+            ],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_RuggedDigital_Watch_Dark_kit__Rugged_Digital_watch__dark_",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_RuggedDigital_Watch_Light_kit__Rugged_Digital_watch__light_",
+                    "componentId": null,
+                    "group": null
                 }
             ],
             "code": {
@@ -4218,7 +4496,8 @@
                 "descriptor": "(Lee/schimke/ha/rc/components/ThemeStyle;ZLandroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ThemePreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4330,7 +4609,8 @@
                 "descriptor": "(Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/Tier2CardPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4535,7 +4815,8 @@
                 "descriptor": "(Lee/schimke/ha/rc/components/HaTheme;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/TileCardPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4609,6 +4890,11 @@
                     "group": null
                 },
                 {
+                    "previewId": "ee.schimke.ha.previews.TileCardPreviewsKt.Tile_Cover_OpenClose_Inline_tile___garage_door__inline_open_close",
+                    "componentId": null,
+                    "group": null
+                },
+                {
                     "previewId": "ee.schimke.ha.previews.TileCardPreviewsKt.Tile_LightOn_Dark_tile___light_on__dark_",
                     "componentId": null,
                     "group": null
@@ -4658,7 +4944,8 @@
                 "descriptor": "(FZLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ToggleSwitchPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4740,7 +5027,8 @@
                 "descriptor": "(Lee/schimke/ha/rc/components/HaTheme;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ToggleSwitchPreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -4838,7 +5126,8 @@
                 "descriptor": "(Lee/schimke/ha/rc/components/HaUberTheme;ZLandroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/UberThemePreviews.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5070,7 +5359,8 @@
                 "descriptor": "(Lee/schimke/ha/rc/components/HaUberTheme;Ljava/util/List;ZLandroidx/compose/runtime/Composer;II)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/UberThemeSheets.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5465,7 +5755,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/WrapContentHeightRepro.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5519,7 +5810,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/WrapContentHeightRepro.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
@@ -5573,7 +5865,8 @@
                 "descriptor": "(Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/Composer;I)V",
                 "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/WrapContentHeightRepro.kt",
                 "docs": "unavailable",
-                "receiver": null
+                "receiver": null,
+                "ownerIsObject": false
             },
             "parameters": [
                 {
