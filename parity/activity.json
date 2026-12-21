@@ -1,11 +1,83 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-21T15:31:40.541Z",
+  "generatedAt": "2026-12-21T17:23:06.099Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "ec410a76b7dc0c86c5c3aa5cc0db4f22ab30c854",
+        "subject": "chore(main): release 1.4.0 (#2026)",
+        "at": "2026-12-21T16:46:31Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "c658020ef234b2504d640c7dd6fd1e726dc69a53",
+        "subject": "feat: guide desktop agent setup and suggest frequently used controls on Android (#2033)",
+        "at": "2026-12-21T16:44:33Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "09ec71f02c29b063c41e1f4338b4e892ccab882e",
+        "subject": "fix(design-server): allow HaCellSize bindings in user templates (#2034)",
+        "at": "2026-12-21T16:43:21Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "3aa9e0f0b2a984fd3db27ec80714bd3abc68cc40",
+        "subject": "feat(app): add Refresh designs now button in Settings (#2031)",
+        "at": "2026-12-21T16:09:20Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "7cc1c890b1dccbadc6ff90337188420753ebfa7a",
+        "subject": "feat: default new Terrazzo MCP connections to dashboard drafts (#2032)",
+        "at": "2026-12-21T15:58:29Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "df3d6a7a63f2d59e3fbd8a8b607a7f2382e5135e",
+        "subject": "feat: try dashboard improvements locally and connect external agents (#2028)",
+        "at": "2026-12-21T15:42:33Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2ff44cf6b0a1427886bc37eba033a072334bb55c",
+        "subject": "fix(design-server): ignore untouched theme copies in compiler version check (#2030)",
+        "at": "2026-12-21T15:40:36Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "1b78dd1d84f272ece8a3a947c7d76eab21b31d8e",
+        "subject": "fix(design-server): recompile unpinned UI Builder designs on compiler upgrade (#2029)",
+        "at": "2026-12-21T15:28:28Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "cfc70d990c5ed78e4af015498afed918a9d48e40",
+        "subject": "ci: skip macOS and Windows desktop installer runners on pull requests (#2027)",
+        "at": "2026-12-21T14:55:24Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "bf04252ac2b1fbe2d8cc026b9198be55fe0808e3",
         "subject": "ci: shard unit tests, gate lanes by changed paths, and drop duplicate PR work (#2025)",
@@ -410,78 +482,6 @@
         "sha": "10d59e91788f93355b0a32fcb84ce6de00059d77",
         "subject": "docs: log the hosted ui.coo.ee garage publish friction (#1978)",
         "at": "2026-12-20T00:01:31Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "67346b421150fe7ef95bd8ab66f78ccfb327d1b1",
-        "subject": "fix: publish a design its owner made on ui.coo.ee (#1974)",
-        "at": "2026-12-19T23:54:21Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a632a0aa55d891d69099a0370bd5fcdb0caed194",
-        "subject": "fix: send the token when fetching a design by key, and link UI Builder from the add-on (#1969)",
-        "at": "2026-12-19T23:41:06Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "bff9b7a89fdd0890a7e34fa021aba5343aa2fc83",
-        "subject": "feat: guided setup for the Card Designs add-on and AI assistants (#1968)",
-        "at": "2026-12-19T23:26:11Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "724cf4503ca9bf82b22593ab55e5277d462199ba",
-        "subject": "fix: load the add-on editor's Wasm from ui.coo.ee, since ingress cuts it short (#1972)",
-        "at": "2026-12-19T23:24:01Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0f2cdc86c583e4142fb7e8e8085c812069c285bb",
-        "subject": "fix: harden OAuth CSRF, LAN token policy, admin API gate, and CI workflows (#1966)",
-        "at": "2026-12-19T23:14:26Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "17be90cf40f1e0e0784a849beffb8efabe70ea40",
-        "subject": "fix: send the Card Designs add-on's nginx errors to its log (#1970)",
-        "at": "2026-12-19T23:08:59Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "d69f915793fc34727368f7800bc188f46a2a9c5a",
-        "subject": "chore(deps): update ghcr.io/home-assistant/home-assistant docker tag to v2026.12.3 (#1971)",
-        "at": "2026-12-19T23:06:14Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "64a2cc5e04e7b171e4599114a32f527002f8ca02",
-        "subject": "perf: refresh phone and Wear baseline profiles (#1967)",
-        "at": "2026-12-19T22:35:56Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "edc51e73ed02e24e1f09aade4a50c04ff3b37862",
-        "subject": "build: cut 1.0.0 next and bump minor on each release (#1965)",
-        "at": "2026-12-19T21:29:18Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
