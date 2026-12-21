@@ -1,488 +1,488 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-17T08:04:00.473Z",
+  "generatedAt": "2026-12-21T00:19:25.503Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
       {
-        "sha": "0491f01449b53d4be1348d946a52ddfe32035fbc",
-        "subject": "feat(ha-cards): Remote JSON recipes for cards, rows and readings (#1950)",
-        "at": "2026-12-17T07:55:17Z",
+        "sha": "89069dceb54e780a838d060c32e174d6e2e23595",
+        "subject": "ci: publish ha-cards with the export driver that reads float and color kinds (#2014)",
+        "at": "2026-12-21T00:12:10Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "8bdfec7e86ed9b4d35fb81fd78331a25035734cd",
-        "subject": "feat: restore sign-in from the restore key's largeBlob (#1943)",
-        "at": "2026-12-16T12:15:09Z",
+        "sha": "99b06e3cd30b4faa9a30a64ccd184bb064394a5e",
+        "subject": "ci: give the CMP/Wasm parity gate the card fonts (#2013)",
+        "at": "2026-12-20T23:08:12Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "5703b5462eda3ad7b85a25cd7537d16c257e7c12",
-        "subject": "feat(ha-cards): Remote JSON recipes for the catalog's components (#1949)",
-        "at": "2026-12-16T10:35:21Z",
+        "sha": "2c8893cf387df3342459ea55c7eb6160d9950ad6",
+        "subject": "fix: declare the ha-cards theme colours for Remote JSON export (#2011)",
+        "at": "2026-12-20T22:37:54Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "9f6e2cbf7d3bbb87dfeee25bed5005b1d879733b",
-        "subject": "fix(card-designs): draw previews at one fixed instant (#1948)",
-        "at": "2026-12-15T22:34:11Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5c365d89bc10a0b6d04825f4915e6aeeb26b2181",
-        "subject": "fix(ci): prune card design preview channels whose pull request closed (#1947)",
-        "at": "2026-12-15T22:07:01Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "eaf818bc7c4b7ee7fdcf540e3eddbe555138035a",
-        "subject": "fix(deps): update compose-preview-server to 3.217.0 (#1946)",
-        "at": "2026-12-15T21:43:20Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f728c10e9edcafb66e0cd30cc7c62e9c61b59a37",
-        "subject": "fix(deps): update dependency firebase-admin to v14.7.0 (#1945)",
-        "at": "2026-12-15T21:43:14Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b46033da4eb4f4b9379b8fc8cc2dafef4eaeb05f",
-        "subject": "fix(deps): update dependency firebase-functions to v7.4.1 (#1944)",
-        "at": "2026-12-15T21:18:54Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "9a419018b883a0e46e7e01c6e48f088e5711f430",
-        "subject": "chore(deps): update dependency firebase-tools to v15.40.0 (#1942)",
-        "at": "2026-12-15T04:09:20Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "74d160d56d1607a96b8bd0541231f7ffdadf6e79",
-        "subject": "chore(deps): update dependency pyyaml to v6.0.5 (#1941)",
-        "at": "2026-12-15T04:07:38Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "c3130185f2fac089640408c07170fe5dea4dde6c",
-        "subject": "feat: run the benchmark build's demo mode over a loopback Home Assistant (#1940)",
-        "at": "2026-12-14T23:09:15Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "dd4cd9ff4ae2f96ced38c7f158c69d3781ff8df5",
-        "subject": "fix(deps): update compose-preview-server to 3.216.0 (#1934)",
-        "at": "2026-12-14T18:29:54Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "cdc98d351bd848573a3e26580cf6c1304e83215b",
-        "subject": "perf: raise the phone's memory budget to 176 MB from a real-server calibration (#1939)",
-        "at": "2026-12-14T18:11:31Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "99bae3fe72e25245972d885a1953687efe5d9af4",
-        "subject": "fix: listen for package memory budgets and calibrate the phone's background budget (#1938)",
-        "at": "2026-12-14T16:48:11Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "9a15a10a06015fec614a58c5c3680d1930d33473",
-        "subject": "fix(deps): update compose-ai-tools to v2.110.1 (#1935)",
-        "at": "2026-12-14T08:44:59Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5308559bd0d11bf636064f02a61f0da35e4f726e",
-        "subject": "fix(design-server): run a UI Builder server that bundles the catalog's runtime (#1932)",
-        "at": "2026-12-13T18:16:33Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "df1245d674482498f0b8b1e9fd7ea4a37306a8a1",
-        "subject": "fix(deps): update compose-ai-tools (#1916)",
-        "at": "2026-12-13T13:04:03Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "ec5e5288124f81d0ed8b8c00e50ed1ba61756b2d",
-        "subject": "chore(main): release 0.1.109 (#1903)",
-        "at": "2026-12-13T11:51:09Z",
+        "sha": "fd8ae97586f61b29b8e7ce962a92e01d2278f119",
+        "subject": "chore(main): release 1.2.0 (#2003)",
+        "at": "2026-12-20T19:29:07Z",
         "author": "github-actions[bot]",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "814da7d0b1e87cc758c1e5fe3d708d3e985be9c3",
-        "subject": "ci: promote releases to Play closed testing a day after internal, and production when enabled (#1930)",
-        "at": "2026-12-13T11:46:04Z",
+        "sha": "95c28570d0ce86e6f12b930c6e86ce617933f5c1",
+        "subject": "feat: Android loads linked-account designs through Home Assistant (#2010)",
+        "at": "2026-12-20T19:19:17Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "40996651d9dfda6a7b48d08387a3f3f7e04f13aa",
-        "subject": "fix(ci): repair the plugin, design-server and Wear benchmark checks (#1931)",
-        "at": "2026-12-13T11:45:49Z",
+        "sha": "7db2d50175a9259814aa36f15c1a4adf554d8845",
+        "subject": "feat: Home Assistant fetches private card designs for every client (#2009)",
+        "at": "2026-12-20T18:59:31Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "87a6697d72ddd1f3890e73c49785cdbb9f9f5e9c",
-        "subject": "ci: close a duplicate release PR from a run racing its merge (#1929)",
-        "at": "2026-12-12T15:49:22Z",
+        "sha": "6a315a85c4edacd64790eec9ebb4eda9f6ca8972",
+        "subject": "fix: seed Card Studio with a Remote Compose card's wrapped entity (#2008)",
+        "at": "2026-12-20T18:29:30Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "3c597db0f851031af371e4c02f4d27dbfd49e7c2",
-        "subject": "chore(renovate): skip compose-ai-tools 2.109.2 (#1927)",
-        "at": "2026-12-12T03:05:28Z",
+        "sha": "518c4aa8fa1f34568f28ed7e02aab70e62274085",
+        "subject": "fix: notice a removed Card Designs add-on in Card Studio (#2007)",
+        "at": "2026-12-20T18:18:44Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "029fdae7aaceba65318da4d123655f88d95605ff",
-        "subject": "chore(deps): update gradle to v9.9.4 (#1926)",
-        "at": "2026-12-11T03:57:01Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "cd10e1c712247b8bb4e00dabacb37d063e9b2b91",
-        "subject": "chore(deps): update ghcr.io/home-assistant/home-assistant docker tag to v2026.12.2 (#1925)",
-        "at": "2026-12-11T03:35:46Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "aa9bc04182ffdb2d00ffe0ac571c0acc97fa030f",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.3 (#1913)",
-        "at": "2026-12-11T03:19:36Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "c70959d6c2195b68d4559dd09beabcda05c24779",
-        "subject": "chore(deps): update github-actions (#1923)",
-        "at": "2026-12-10T06:48:55Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "58a4294d463f332a79560b4fee4aa228fd3165d6",
-        "subject": "chore(deps): update dependency firebase-tools to v15.39.0 (#1924)",
-        "at": "2026-12-10T06:46:31Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a1dddc956aad75bcdbfcd17cc9d5ee1cf86a389c",
-        "subject": "fix(deps): update dependency com.google.firebase:firebase-bom to v35.3.0 (#1922)",
-        "at": "2026-12-09T20:57:32Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "657e8b19d06ce191314e3edb47de60dfe35b8c42",
-        "subject": "chore(deps): update dependency node to v26.15.0 (#1921)",
-        "at": "2026-12-09T20:56:53Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "246c45ceaa72168ecabb64c7f3e9e26af0b17729",
-        "subject": "chore(deps): update dependency python to v3.15.3 (#1920)",
-        "at": "2026-12-09T01:21:14Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "adbe66f326f70539719b7f98b68e18c72eeb8dc1",
-        "subject": "chore(deps): update python docker tag to v3.15.3 (#1919)",
-        "at": "2026-12-09T01:12:50Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "dd25bb39d86907f1b6f2ad86f9a3d20651722276",
-        "subject": "fix(deps): update dependency firebase-admin to v14.6.0 (#1918)",
-        "at": "2026-12-08T19:06:18Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3645bae29baadd69f5101a5e258a35d8a6fd057d",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-ui-builder-bom to v3.164.0 (#1917)",
-        "at": "2026-12-08T18:57:24Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5bca1ed0b7b8dbea897674a1fd6a8b0b9dc65de7",
-        "subject": "chore(deps): update github-actions (#1915)",
-        "at": "2026-12-08T18:56:46Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "aed91a1d12cee837fd2458bab84b20490f02769c",
-        "subject": "feat: log MemoryBudgetManager over-budget events with exponential backoff (#1914)",
-        "at": "2026-12-08T09:05:13Z",
+        "sha": "9edd07ce6dd2f4f61ec6245602be67271d79b3e4",
+        "subject": "feat: carry card session pictures by digest (#2006)",
+        "at": "2026-12-20T18:18:09Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "12e4d17644eecd39f31e385ea73149508bf4b7ca",
-        "subject": "fix(deps): update coil to v3.7.0 (#1912)",
-        "at": "2026-12-08T08:42:49Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b878b01134fa22b4897cb4ba2aa0dec6323d4c57",
-        "subject": "perf: declare release-only perceptible and background memory budgets (#1911)",
-        "at": "2026-12-08T08:02:47Z",
+        "sha": "42db71d0897437c524d8dfb9ad0868a3a756d5a1",
+        "subject": "docs: log the friction from the Card Studio garage copy (#2005)",
+        "at": "2026-12-20T17:54:58Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "953967ce0a2bdc5edfd493a13085d78db63ea54d",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to a7ba2a6 (#1910)",
-        "at": "2026-12-08T05:15:23Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "aa692239c519fdab7a95f8eb5fd1bce8f4bf7419",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to 7636708 (#1907)",
-        "at": "2026-12-07T22:52:06Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "141f12b26b63d94d8c792d0d561c9d3857eadffd",
-        "subject": "chore(deps): update yschimke/android-simulator action to v0.38.0 (#1909)",
-        "at": "2026-12-07T22:49:37Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "9fbb33bb3cd90fe84d04463d356d52bf8dabadac",
-        "subject": "chore(deps): update ghcr.io/home-assistant/home-assistant docker tag to v2026.12.1 (#1908)",
-        "at": "2026-12-07T22:48:36Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "9e2fc22de78268d92203a1bee47ea6354cc7d3cd",
-        "subject": "perf: respond to Android 18 soft-limit trims, MemoryBudgetManager, and UI-stop cache cleanup (#1906)",
-        "at": "2026-12-07T22:23:11Z",
+        "sha": "0a04fed44cf4d087180ada60659dafdf253ccdf7",
+        "subject": "fix: make the Continue in Claude prompt stand on its own (#2004)",
+        "at": "2026-12-20T17:54:55Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "db41882514278972fcf3f9057597cd1aac6dc686",
-        "subject": "ci: attach the TV, glasses and Quest debug APKs to releases (#1904)",
-        "at": "2026-12-07T09:19:47Z",
+        "sha": "043b5747d03225d4572f215fd54f7410b1078228",
+        "subject": "feat: working thermostat, humidifier and media controls on web and desktop (#2002)",
+        "at": "2026-12-20T15:33:50Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "cbd10b13c9b60fdb297b7ad4f62f0f3f785d167c",
-        "subject": "chore(deps): update yschimke/android-simulator action to v0.36.0 (#1905)",
-        "at": "2026-12-07T09:11:19Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "9dd6f57fbe475370bf728f7d70d75157d868b38f",
-        "subject": "feat(wear): resolve home network names through the phone (#1902)",
-        "at": "2026-12-07T08:10:28Z",
+        "sha": "f8984de0e0a845971d57d451edc4a94da36e499d",
+        "subject": "feat: show card design failures in the logs view and on the card (#2001)",
+        "at": "2026-12-20T14:49:06Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "c173bfbfe06724ee6a6eb54f2125a1494032edf0",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to 7cb2672 (#1901)",
-        "at": "2026-12-07T06:53:46Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "21d8c2fac346b7cc5ca7b567345c7e71253ce3b1",
-        "subject": "chore(main): release 0.1.108 (#1813)",
-        "at": "2026-12-07T06:38:01Z",
+        "sha": "9c0ec22aec1dbd9a3570803458ddfe06af408755",
+        "subject": "chore(main): release 1.1.0 (#1992)",
+        "at": "2026-12-20T14:32:53Z",
         "author": "github-actions[bot]",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "643134a38b064467e3be7d5ad15ad14f3805f0e1",
-        "subject": "chore(deps): update yschimke/android-simulator action to v0.35.0 (#1900)",
-        "at": "2026-12-07T02:38:21Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "ebffa7eff29139fa6894f3ea6a8124f4f5c67700",
-        "subject": "fix(deps): update compose-ai-tools (#1899)",
-        "at": "2026-12-07T02:36:35Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "ae020110c6b795186926656eb33c3d4e6a502258",
-        "subject": "chore(deps): update yschimke/android-simulator action to v0.34.0 (#1898)",
-        "at": "2026-12-06T14:00:11Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "72b9a75f1af1887b9b3094234f8c3b9995223eab",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to 06c2e76 (#1897)",
-        "at": "2026-12-06T13:57:57Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "7cddc0a00b323272b3a2ff0710edd042afc340d0",
-        "subject": "fix(tv,app): fix TV kiosk layout, live availability, preview labels, and cover button clipping (#1895)",
-        "at": "2026-12-06T07:32:06Z",
+        "sha": "878ea39b0b0bdaf3c4fb50f421f175340784fc8a",
+        "subject": "feat: a roomier, chat-forward agent chat, docked or floating, with working cards on web and desktop (#2000)",
+        "at": "2026-12-20T14:27:01Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "0dda2cf4c936542a0d0cb9824f124f2fdb8b7f0e",
-        "subject": "chore(deps): update github-actions (#1896)",
-        "at": "2026-12-06T02:57:16Z",
+        "sha": "d6eb726a08e09e7ea1bcb527fdd0fde0b993ce45",
+        "subject": "fix: embed bitmaps a card draws in JVM card design captures (#1997)",
+        "at": "2026-12-20T13:53:14Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "36abd6569a5153848dda79718e5d49028342d335",
+        "subject": "feat: opt-in card design diagnostics to analytics (#1998)",
+        "at": "2026-12-20T13:37:01Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "e8717d65e6dd821fe4df769070622eb8eb9dfa7b",
+        "subject": "fix: install named designs the HA add-on lacks from the account design server (#1999)",
+        "at": "2026-12-20T13:36:57Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "34f9a3d74ec8af1677fca4c7176fa40244832121",
+        "subject": "build: shard card-designs parity tests and drop the generator from test (#1996)",
+        "at": "2026-12-20T11:00:02Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "011fb15fc511d17ce0d8a6ffcfa9989d6bcb934c",
+        "subject": "feat: the chat shows cards with working controls and A2UI's basic catalog (#1990)",
+        "at": "2026-12-20T10:28:32Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "4cfa18ced749bd81da340b1cfa13c36e49ce6b07",
+        "subject": "ci: shard Unit tests and run card designs in their own workflow (#1994)",
+        "at": "2026-12-20T10:00:04Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "d0ebea3f0bde92b0d9544566176f24b69b0b5865",
+        "subject": "feat: apply an agent's draft from the dashboard chat (#1988)",
+        "at": "2026-12-20T09:46:31Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "c5d537692cd9bff0ecd9b457b050b53e81729241",
+        "subject": "docs: chat card controls are read-only until the person unlocks (#1993)",
+        "at": "2026-12-20T09:45:54Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "edf018e16b2ef47f6f6dd5fa6623dd5d6ee61062",
+        "subject": "docs: allow a person's taps on agent-chosen chat cards (#1991)",
+        "at": "2026-12-20T09:08:33Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "465fc0e2f85f523776220b150594a7ebc66e8b39",
+        "subject": "feat: one menu entry per job on the dashboard (#1982)",
+        "at": "2026-12-20T08:52:15Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "76eefae986a36b76ce630c35bf667d002af8fb7e",
+        "subject": "build: drop the 1.0.0 release-as pin now 1.0.0 is out (#1989)",
+        "at": "2026-12-20T08:42:57Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "d21e02ef991d9ab9bb5d6ee624bc3de7aa78484f",
+        "subject": "chore(main): release 1.0.0 (#1973)",
+        "at": "2026-12-20T08:40:13Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "82d6fe1f00f70e5278ee9c63a274d227fc26431c",
+        "subject": "perf: refresh phone and Wear baseline profiles (#1980)",
+        "at": "2026-12-20T08:39:12Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "b280f21d3accc9916748cfda65f8f3d82f162d67",
+        "subject": "docs: propose Livery template cards in Home Assistant chat over A2UI (#1986)",
+        "at": "2026-12-20T08:37:41Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "c34d180ccef03e9778245e51ce7ca47b18433501",
+        "subject": "docs: plan for a better agent chat on mobile (#1987)",
+        "at": "2026-12-20T08:37:21Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "a20913134c6f4abe4b38489f72c4213c577ce2ab",
+        "subject": "fix: draw a dashboard card's private user: design, and keep a fallback tile's cover buttons (#1985)",
+        "at": "2026-12-20T08:18:36Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "e8b4f84fe6fc85dcc51c81630228d3bb2423838f",
+        "subject": "feat: tell agent sessions apart in the list, and end them from it (#1984)",
+        "at": "2026-12-20T08:09:47Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2434b15f9e4636694f0c6f8a001af4bd8413583f",
+        "subject": "feat: an agent applies a dashboard draft when the person asks, once they have seen it (#1983)",
+        "at": "2026-12-20T07:34:02Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "089aaf4cb21943ff91a93c3c7a3ffce81b126879",
+        "subject": "fix: hand the owner a share link when their UI Builder design is private (#1981)",
+        "at": "2026-12-20T07:15:10Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "490b2f3e8ad464d37d8391048f0b5e4f247fedbd",
+        "subject": "fix: a failed Supervisor lookup leaves the add-on repair alone and retries (#1979)",
+        "at": "2026-12-20T01:07:32Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "18412d022665b62f2208fc0c8d023569fb58ffe3",
+        "subject": "feat: keep the Card Designs add-on current and point setup at our MCP server (#1977)",
+        "at": "2026-12-20T00:47:39Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "f79f1e42eddf0b9be5e4e48e634406bb81e22424",
+        "subject": "fix: read full multi-chunk response body in wall picture proxy (#1976)",
+        "at": "2026-12-20T00:03:53Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "829b981e4475375227917467110add63d435ef25",
+        "subject": "ci: capture nonzero compose-preview exit without aborting release diff (#1975)",
+        "at": "2026-12-20T00:02:15Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "10d59e91788f93355b0a32fcb84ce6de00059d77",
+        "subject": "docs: log the hosted ui.coo.ee garage publish friction (#1978)",
+        "at": "2026-12-20T00:01:31Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "67346b421150fe7ef95bd8ab66f78ccfb327d1b1",
+        "subject": "fix: publish a design its owner made on ui.coo.ee (#1974)",
+        "at": "2026-12-19T23:54:21Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "a632a0aa55d891d69099a0370bd5fcdb0caed194",
+        "subject": "fix: send the token when fetching a design by key, and link UI Builder from the add-on (#1969)",
+        "at": "2026-12-19T23:41:06Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "bff9b7a89fdd0890a7e34fa021aba5343aa2fc83",
+        "subject": "feat: guided setup for the Card Designs add-on and AI assistants (#1968)",
+        "at": "2026-12-19T23:26:11Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "724cf4503ca9bf82b22593ab55e5277d462199ba",
+        "subject": "fix: load the add-on editor's Wasm from ui.coo.ee, since ingress cuts it short (#1972)",
+        "at": "2026-12-19T23:24:01Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "0f2cdc86c583e4142fb7e8e8085c812069c285bb",
+        "subject": "fix: harden OAuth CSRF, LAN token policy, admin API gate, and CI workflows (#1966)",
+        "at": "2026-12-19T23:14:26Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "17be90cf40f1e0e0784a849beffb8efabe70ea40",
+        "subject": "fix: send the Card Designs add-on's nginx errors to its log (#1970)",
+        "at": "2026-12-19T23:08:59Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "d69f915793fc34727368f7800bc188f46a2a9c5a",
+        "subject": "chore(deps): update ghcr.io/home-assistant/home-assistant docker tag to v2026.12.3 (#1971)",
+        "at": "2026-12-19T23:06:14Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "69cee1bbffcb1165750bddd1b8c6c77c3f947202",
-        "subject": "chore(deps): update yschimke/android-simulator action to v0.30.0 (#1894)",
-        "at": "2026-12-05T10:16:27Z",
-        "author": "renovate[bot]",
+        "sha": "64a2cc5e04e7b171e4599114a32f527002f8ca02",
+        "subject": "perf: refresh phone and Wear baseline profiles (#1967)",
+        "at": "2026-12-19T22:35:56Z",
+        "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "e1e2300430e257db685e742ce490d5858722b7f8",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to 0833fa3 (#1891)",
-        "at": "2026-12-05T03:03:27Z",
-        "author": "renovate[bot]",
+        "sha": "edc51e73ed02e24e1f09aade4a50c04ff3b37862",
+        "subject": "build: cut 1.0.0 next and bump minor on each release (#1965)",
+        "at": "2026-12-19T21:29:18Z",
+        "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "d0e169e0fc92035e1222e1e4fd81643c31bad994",
-        "subject": "chore(deps): update eclipse-temurin docker tag to v25 (#1893)",
-        "at": "2026-12-04T23:34:32Z",
-        "author": "renovate[bot]",
+        "sha": "a5d40b9e47ba4d98c2a9fb3db62ceb3304c3878f",
+        "subject": "chore(main): release 0.1.111 (#1956)",
+        "at": "2026-12-19T19:54:32Z",
+        "author": "github-actions[bot]",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "5649ddf4842169b6ea152918bf79732372cd7905",
-        "subject": "chore(deps): update github-actions (#1892)",
-        "at": "2026-12-04T23:04:21Z",
-        "author": "renovate[bot]",
+        "sha": "eee3be420a4659bcd6dfc858fe3cfc90867977f1",
+        "subject": "feat: offer thermostat pack designs to find_designs and wrap thermostat cards (#1964)",
+        "at": "2026-12-19T19:46:07Z",
+        "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "49dc49fa2adebf9a61152e7e3f98f39e6f8483ec",
-        "subject": "chore(deps): update yschimke/android-simulator action to v0.28.0 (#1890)",
-        "at": "2026-12-04T18:46:26Z",
-        "author": "renovate[bot]",
+        "sha": "1e83efc1b478eb8be426b8c0e08839932d413d08",
+        "subject": "feat: round thermostat dial with heating glow, eco leaf and humidity (#1963)",
+        "at": "2026-12-19T19:35:39Z",
+        "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "e1ff2052ff4b21e618104fa0302d84f7bcc59007",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to 042a79f (#1889)",
-        "at": "2026-12-04T18:43:00Z",
-        "author": "renovate[bot]",
+        "sha": "8b4a039527bd892598af188e32520a8d5766a7f2",
+        "subject": "fix: open UI Builder under the add-on ingress root, not its panel entry (#1958)",
+        "at": "2026-12-19T17:47:39Z",
+        "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       },
       {
-        "sha": "a0cbb36f70e498146d4628e4240a15cec0ebcd4e",
-        "subject": "chore(deps): update yschimke/compose-ai-tools digest to 81839f3 (#1888)",
-        "at": "2026-12-04T07:51:46Z",
-        "author": "renovate[bot]",
+        "sha": "c1cdf824291a296b1234a7f21a91cea5c710bfa1",
+        "subject": "feat: open a pull request's card designs in the app from a link (#1955)",
+        "at": "2026-12-19T17:45:34Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "db08885a05041760af42eae9f8250201f631032c",
+        "subject": "feat: let agents publish add-on card designs (#1960)",
+        "at": "2026-12-19T17:42:53Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "0a6b51c76867c1ba13c7ad17fd36085e2714bec5",
+        "subject": "ci: wait for the Terrazzo panel before the installed HA tests (#1962)",
+        "at": "2026-12-19T17:42:38Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "04a856e520ca0c9a2502974b151fe20ce8aa6135",
+        "subject": "ci: resolve through the authenticated coo.ee Maven cache when CI has its token (#1959)",
+        "at": "2026-12-19T17:40:38Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "90d65b6e7c0b2e0e98b1bbff15be4f7ba3e59180",
+        "subject": "fix(deps): update rc-players to 4.16.0 (#1952)",
+        "at": "2026-12-19T17:35:00Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "1cccae74639a9fa5ef5854f2980a7cf8f05a1f4a",
+        "subject": "docs: point agents at the compose-ui-builder skills before ui_builder_* tools (#1957)",
+        "at": "2026-12-19T17:25:38Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "1568781b764ec61760590b1fb64708e257527dfe",
+        "subject": "fix(terrazzo): thread-safe panel sync, ToolResult returns and agent friction fixes (#1954)",
+        "at": "2026-12-19T17:23:01Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "8e54f1e73f7df2623d9ab739551bcbd641495b8e",
+        "subject": "ci: start CI's Gradle homes from a fresh cache once (#1961)",
+        "at": "2026-12-19T16:55:19Z",
+        "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       }

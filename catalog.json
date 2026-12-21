@@ -1683,6 +1683,20 @@
         },
         {
           "bounds": {
+            "x": 377,
+            "y": 338,
+            "width": 192,
+            "height": 40
+          },
+          "padding": {
+            "start": 9.142858,
+            "top": 6.095238,
+            "end": 8.761905,
+            "bottom": 6.095238
+          }
+        },
+        {
+          "bounds": {
             "x": 58,
             "y": 505,
             "width": 829,
@@ -1821,7 +1835,7 @@
       "wireframe": "wireframes/remote-card.svg",
       "sourceFile": "src/androidMain/kotlin/ee/schimke/ha/cards/RemoteMaterial3Stickers.kt",
       "sourceModule": ":ha-cards-catalog",
-      "bodyLine": 87,
+      "bodyLine": 91,
       "sourceDirectory": "ha-cards-catalog",
       "sourceFunction": "RemoteCardSticker",
       "parameters": [
@@ -2613,6 +2627,138 @@
       ]
     },
     {
+      "componentId": "HaCard/RoundThermostat",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/hacard-roundthermostat/ideal__default__compact.png",
+          "state": "default",
+          "width": 578,
+          "height": 683,
+          "size": "compact",
+          "livePreview": "https://preview.coo.ee/ha-cards/p/hacard-roundthermostat__ideal__default__compact",
+          "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardRoundThermostatSticker",
+          "density": 2.625
+        }
+      ],
+      "greenlines": [
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button \"Lower set point\"",
+          "detail": {
+            "role": "button",
+            "label": "Lower set point",
+            "bounds": {
+              "x": 126,
+              "y": 533,
+              "width": 126,
+              "height": 126
+            }
+          },
+          "bounds": {
+            "x": 126,
+            "y": 533,
+            "width": 126,
+            "height": 126
+          }
+        },
+        {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button \"Raise set point\"",
+          "detail": {
+            "role": "button",
+            "label": "Raise set point",
+            "bounds": {
+              "x": 326,
+              "y": 533,
+              "width": 126,
+              "height": 126
+            }
+          },
+          "bounds": {
+            "x": 326,
+            "y": 533,
+            "width": 126,
+            "height": 126
+          }
+        }
+      ],
+      "redlines": [],
+      "group": "Devices",
+      "caption": "A round learning thermostat: a steel ring round a face that glows orange while it heats, the set point large, lit ticks from the room temperature to the set point, a leaf in eco and the room's humidity, all following the climate entity live.",
+      "noReference": "No published design kit covers Home Assistant cards in Remote Compose.",
+      "wireframe": "wireframes/hacard-roundthermostat.svg",
+      "sourceFile": "src/androidMain/kotlin/ee/schimke/ha/cards/HaCardsCatalogPreviews.kt",
+      "sourceModule": ":ha-cards-catalog",
+      "bodyLine": 613,
+      "sourceDirectory": "ha-cards-catalog",
+      "sourceFunction": "HaCardRoundThermostatSticker",
+      "parameters": [
+        {
+          "name": "modifier",
+          "type": "RemoteModifier",
+          "hasDefault": true
+        },
+        {
+          "name": "entityId",
+          "type": "String",
+          "hasDefault": true
+        },
+        {
+          "name": "current",
+          "type": "Float",
+          "hasDefault": true
+        },
+        {
+          "name": "target",
+          "type": "Float",
+          "hasDefault": true
+        },
+        {
+          "name": "min",
+          "type": "Float",
+          "hasDefault": true
+        },
+        {
+          "name": "max",
+          "type": "Float",
+          "hasDefault": true
+        },
+        {
+          "name": "humidity",
+          "type": "Float",
+          "hasDefault": true
+        },
+        {
+          "name": "hvacAction",
+          "type": "String",
+          "hasDefault": true
+        },
+        {
+          "name": "preset",
+          "type": "String",
+          "hasDefault": true
+        },
+        {
+          "name": "mode",
+          "type": "String",
+          "hasDefault": true
+        },
+        {
+          "name": "unit",
+          "type": "String",
+          "hasDefault": true
+        },
+        {
+          "name": "sizeDp",
+          "type": "Int",
+          "hasDefault": true
+        }
+      ]
+    },
+    {
       "componentId": "Remote/Button",
       "images": [
         {
@@ -2672,7 +2818,7 @@
       "wireframe": "wireframes/remote-button.svg",
       "sourceFile": "src/androidMain/kotlin/ee/schimke/ha/cards/RemoteMaterial3Stickers.kt",
       "sourceModule": ":ha-cards-catalog",
-      "bodyLine": 105,
+      "bodyLine": 109,
       "sourceDirectory": "ha-cards-catalog",
       "sourceFunction": "RemoteButtonSticker",
       "parameters": [
@@ -2743,7 +2889,7 @@
       "wireframe": "wireframes/remote-switchbutton.svg",
       "sourceFile": "src/androidMain/kotlin/ee/schimke/ha/cards/RemoteMaterial3Stickers.kt",
       "sourceModule": ":ha-cards-catalog",
-      "bodyLine": 117,
+      "bodyLine": 121,
       "sourceDirectory": "ha-cards-catalog",
       "sourceFunction": "RemoteSwitchButtonSticker",
       "parameters": [
@@ -2777,7 +2923,7 @@
       "wireframe": "wireframes/remote-text.svg",
       "sourceFile": "src/androidMain/kotlin/ee/schimke/ha/cards/RemoteMaterial3Stickers.kt",
       "sourceModule": ":ha-cards-catalog",
-      "bodyLine": 136,
+      "bodyLine": 140,
       "sourceDirectory": "ha-cards-catalog",
       "sourceFunction": "RemoteTextSticker",
       "parameters": [
@@ -2794,8 +2940,8 @@
     "androidx.wear.compose.remote:remote-material3",
     "ee.schimke.ha:rc-components (RemoteHa* cards)"
   ],
-  "renderer": "compose-preview 2.112.0",
-  "generatedAt": "2026-12-17T08:03:57.005Z",
+  "renderer": "compose-preview 2.113.4",
+  "generatedAt": "2026-12-21T00:19:22.590Z",
   "display": {
     "surface": "light",
     "hero": "HaCard/Tile"
@@ -2902,7 +3048,7 @@
   "uiBuilderFile": "ui-builder.json",
   "source": {
     "repo": "yschimke/homeassistant-remotecompose",
-    "ref": "0491f01449b53d4be1348d946a52ddfe32035fbc",
+    "ref": "89069dceb54e780a838d060c32e174d6e2e23595",
     "module": ":ha-cards-catalog"
   }
 }

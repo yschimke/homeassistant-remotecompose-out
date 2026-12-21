@@ -6,12 +6,12 @@
         "contentDescription": "",
         "profiles": 513,
         "densityAtGeneration": 2.625,
-        "byteLength": 909
+        "byteLength": 707
     },
     "operations": [
         {
             "$unserialized": "Header",
-            "text": "HEADER v1.1.0\n  DOC_WIDTH 252\n  DOC_HEIGHT 147\n  DOC_DENSITY_AT_GENERATION 2.625\n  DOC_CONTENT_DESCRIPTION \n  DOC_PROFILES 513\n  DENSITY_BEHAVIOR 0"
+            "text": "HEADER v1.1.0\n  DOC_WIDTH 252\n  DOC_HEIGHT 147\n  DOC_DENSITY_AT_GENERATION 2.625\n  DOC_CONTENT_DESCRIPTION \n  DOC_PROFILES 513\n  MEASURE_VERSION 5\n  DENSITY_BEHAVIOR 0"
         },
         {
             "type": "NamedVariable",
@@ -88,142 +88,52 @@
                             "type": "FloatExpression",
                             "id": 46,
                             "srcValues": [
-                                1.0
-                            ],
-                            "animation": {
-                                "type": "FloatAnimation",
-                                "initialValue": "NaN",
-                                "targetValue": "NaN",
-                                "duration": 0.2,
-                                "easing": "CUBIC_STANDARD"
-                            }
-                        },
-                        {
-                            "$tags": [
-                                "EXPRESSION"
-                            ],
-                            "type": "FloatExpression",
-                            "id": 47,
-                            "srcValues": [
-                                "@46",
-                                "@46",
-                                -1.0,
-                                "@3211267",
                                 1.0,
-                                "@3211265",
                                 "@44",
-                                "@3211267",
-                                "@3211265"
+                                "@3211266"
                             ],
                             "animation": null
+                        },
+                        {
+                            "type": "ColorExpression",
+                            "id": 47,
+                            "mode": "ARGB",
+                            "a": [
+                                "@46",
+                                "@46"
+                            ],
+                            "r": [
+                                1.0,
+                                1.0
+                            ],
+                            "g": [
+                                0.75686276,
+                                0.75686276
+                            ],
+                            "b": [
+                                0.02745098,
+                                0.02745098
+                            ]
                         },
                         {
                             "type": "ColorExpression",
                             "id": 48,
-                            "mode": "TWEEN",
-                            "startColor": [
-                                -7368817.0,
-                                -7368817.0
-                            ],
-                            "endColor": [
-                                -16121.0,
-                                -16121.0
-                            ],
-                            "tween": [
-                                "@47",
-                                "@47"
-                            ]
-                        },
-                        {
-                            "type": "COLOR_ALPHA",
-                            "id": 49,
-                            "colorId": 48
-                        },
-                        {
-                            "$tags": [
-                                "EXPRESSION"
-                            ],
-                            "type": "FloatExpression",
-                            "id": 50,
-                            "srcValues": [
-                                "@49",
+                            "mode": "ARGB",
+                            "a": [
                                 "@44",
-                                -1.0,
-                                "@3211267",
+                                "@44"
+                            ],
+                            "r": [
                                 1.0,
-                                "@3211265",
-                                "@3211267"
-                            ],
-                            "animation": null
-                        },
-                        {
-                            "type": "COLOR_RED",
-                            "id": 51,
-                            "colorId": 48
-                        },
-                        {
-                            "type": "COLOR_GREEN",
-                            "id": 52,
-                            "colorId": 48
-                        },
-                        {
-                            "type": "COLOR_BLUE",
-                            "id": 53,
-                            "colorId": 48
-                        },
-                        {
-                            "type": "ColorExpression",
-                            "id": 54,
-                            "mode": "ARGB",
-                            "a": [
-                                "@50",
-                                "@50"
-                            ],
-                            "r": [
-                                "@51",
-                                "@51"
+                                1.0
                             ],
                             "g": [
-                                "@52",
-                                "@52"
+                                0.75686276,
+                                0.75686276
                             ],
                             "b": [
-                                "@53",
-                                "@53"
-                            ]
-                        },
-                        {
-                            "$tags": [
-                                "EXPRESSION"
-                            ],
-                            "type": "FloatExpression",
-                            "id": 55,
-                            "srcValues": [
-                                "@49",
-                                "@44",
-                                "@3211267"
-                            ],
-                            "animation": null
-                        },
-                        {
-                            "type": "ColorExpression",
-                            "id": 56,
-                            "mode": "ARGB",
-                            "a": [
-                                "@55",
-                                "@55"
-                            ],
-                            "r": [
-                                "@51",
-                                "@51"
-                            ],
-                            "g": [
-                                "@52",
-                                "@52"
-                            ],
-                            "b": [
-                                "@53",
-                                "@53"
+                                0.02745098,
+                                0.02745098
                             ]
                         },
                         {
@@ -295,27 +205,10 @@
                                         "EXPRESSION"
                                     ],
                                     "type": "FloatExpression",
-                                    "id": 59,
+                                    "id": 53,
                                     "srcValues": [
-                                        "@47",
-                                        14.0,
-                                        "@3211267",
-                                        3.0,
-                                        "@3211265",
-                                        2.625,
-                                        "@3211267"
-                                    ],
-                                    "animation": null
-                                },
-                                {
-                                    "$tags": [
-                                        "EXPRESSION"
-                                    ],
-                                    "type": "FloatExpression",
-                                    "id": 62,
-                                    "srcValues": [
-                                        "@60",
-                                        "@61",
+                                        "@51",
+                                        "@52",
                                         "@3211270",
                                         2.0,
                                         "@3211268"
@@ -323,21 +216,16 @@
                                     "animation": null
                                 },
                                 {
-                                    "type": "ColorConstant",
-                                    "color": "0xffffffff",
-                                    "colorId": 63
-                                },
-                                {
                                     "type": "ColorExpression",
-                                    "id": 64,
+                                    "id": 54,
                                     "mode": "TWEEN",
                                     "startColor": [
-                                        63.0,
-                                        63.0
+                                        -1.0,
+                                        -1.0
                                     ],
                                     "endColor": [
-                                        48.0,
-                                        48.0
+                                        -16121.0,
+                                        -16121.0
                                     ],
                                     "tween": [
                                         "@44",
@@ -346,13 +234,13 @@
                                 },
                                 {
                                     "type": "ComponentValue",
-                                    "valueId": 57,
+                                    "valueId": 49,
                                     "componentValueType": "WIDTH",
                                     "componentId": -1000002
                                 },
                                 {
                                     "type": "ComponentValue",
-                                    "valueId": 58,
+                                    "valueId": 50,
                                     "componentValueType": "HEIGHT",
                                     "componentId": -1000002
                                 },
@@ -417,7 +305,7 @@
                                             "y": 0.0,
                                             "width": 0.0,
                                             "height": 0.0,
-                                            "colorId": 54,
+                                            "colorId": 47,
                                             "shapeType": "RECTANGLE"
                                         },
                                         {
@@ -431,7 +319,7 @@
                                             "height": 0.0,
                                             "borderWidth": 5.25,
                                             "roundedCornerRadius": 28.875,
-                                            "colorId": 56,
+                                            "colorId": 48,
                                             "shapeType": "ROUNDED_RECTANGLE",
                                             "useLegacyDrawing": false
                                         }
@@ -445,19 +333,19 @@
                                     "id": -1000004,
                                     "x": 0.0,
                                     "y": 0.0,
-                                    "width": "@59",
+                                    "width": 60.625,
                                     "height": 23.875,
                                     "visibility": "VISIBLE",
                                     "list": [
                                         {
                                             "type": "ComponentValue",
-                                            "valueId": 60,
+                                            "valueId": 51,
                                             "componentValueType": "WIDTH",
                                             "componentId": -1000004
                                         },
                                         {
                                             "type": "ComponentValue",
-                                            "valueId": 61,
+                                            "valueId": 52,
                                             "componentValueType": "HEIGHT",
                                             "componentId": -1000004
                                         },
@@ -472,7 +360,7 @@
                                                         "MODIFIER"
                                                     ],
                                                     "type": "PaddingModifierOperation",
-                                                    "left": "@59",
+                                                    "left": 44.625,
                                                     "top": 7.875,
                                                     "right": 0.0,
                                                     "bottom": 0.0
@@ -501,20 +389,20 @@
                                                 },
                                                 {
                                                     "topStart": [
-                                                        "@62",
-                                                        "@62"
+                                                        "@53",
+                                                        "@53"
                                                     ],
                                                     "topEnd": [
-                                                        "@62",
-                                                        "@62"
+                                                        "@53",
+                                                        "@53"
                                                     ],
                                                     "bottomStart": [
-                                                        "@62",
-                                                        "@62"
+                                                        "@53",
+                                                        "@53"
                                                     ],
                                                     "bottomEnd": [
-                                                        "@62",
-                                                        "@62"
+                                                        "@53",
+                                                        "@53"
                                                     ],
                                                     "$tags": [
                                                         "MODIFIER"
@@ -532,13 +420,13 @@
                                                     "y": 0.0,
                                                     "width": 0.0,
                                                     "height": 0.0,
-                                                    "colorId": 64,
+                                                    "colorId": 54,
                                                     "shapeType": "RECTANGLE"
                                                 }
                                             ]
                                         }
                                     ],
-                                    "paddingLeft": "@59",
+                                    "paddingLeft": 44.625,
                                     "paddingRight": 0.0,
                                     "paddingTop": 7.875,
                                     "paddingBottom": 0.0,

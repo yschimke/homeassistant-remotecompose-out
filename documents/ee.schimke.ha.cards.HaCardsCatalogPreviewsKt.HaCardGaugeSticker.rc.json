@@ -6,12 +6,12 @@
         "contentDescription": "",
         "profiles": 513,
         "densityAtGeneration": 2.625,
-        "byteLength": 1415
+        "byteLength": 1353
     },
     "operations": [
         {
             "$unserialized": "Header",
-            "text": "HEADER v1.1.0\n  DOC_WIDTH 945\n  DOC_HEIGHT 525\n  DOC_DENSITY_AT_GENERATION 2.625\n  DOC_CONTENT_DESCRIPTION \n  DOC_PROFILES 513\n  DENSITY_BEHAVIOR 0"
+            "text": "HEADER v1.1.0\n  DOC_WIDTH 945\n  DOC_HEIGHT 525\n  DOC_DENSITY_AT_GENERATION 2.625\n  DOC_CONTENT_DESCRIPTION \n  DOC_PROFILES 513\n  MEASURE_VERSION 5\n  DENSITY_BEHAVIOR 0"
         },
         {
             "type": "NamedVariable",
@@ -59,25 +59,25 @@
         },
         {
             "type": "NamedVariable",
-            "varId": 64,
+            "varId": 62,
             "varName": "USER:WearM3.onSurface",
             "varType": "COLOR_TYPE"
         },
         {
             "type": "ColorConstant",
             "color": "0xff141414",
-            "colorId": 64
+            "colorId": 62
         },
         {
             "type": "NamedVariable",
-            "varId": 68,
+            "varId": 66,
             "varName": "USER:WearM3.onSurfaceVariant",
             "varType": "COLOR_TYPE"
         },
         {
             "type": "ColorConstant",
             "color": "0xff8f8f8f",
-            "colorId": 68
+            "colorId": 66
         },
         {
             "$tags": [
@@ -334,25 +334,25 @@
                                     "list": [
                                         {
                                             "type": "TextData",
-                                            "textId": 63,
+                                            "textId": 61,
                                             "text": "46"
                                         },
                                         {
                                             "type": "ColorConstant",
                                             "color": "0xffe6e6e6",
-                                            "colorId": 65
+                                            "colorId": 63
                                         },
                                         {
                                             "type": "ColorExpression",
-                                            "id": 66,
+                                            "id": 64,
                                             "mode": "TWEEN",
                                             "startColor": [
-                                                64.0,
-                                                64.0
+                                                62.0,
+                                                62.0
                                             ],
                                             "endColor": [
-                                                65.0,
-                                                65.0
+                                                63.0,
+                                                63.0
                                             ],
                                             "tween": [
                                                 "@44",
@@ -361,25 +361,25 @@
                                         },
                                         {
                                             "type": "TextData",
-                                            "textId": 67,
+                                            "textId": 65,
                                             "text": "Humidity"
                                         },
                                         {
                                             "type": "ColorConstant",
                                             "color": "0xffa0a0a0",
-                                            "colorId": 69
+                                            "colorId": 67
                                         },
                                         {
                                             "type": "ColorExpression",
-                                            "id": 70,
+                                            "id": 68,
                                             "mode": "TWEEN",
                                             "startColor": [
-                                                68.0,
-                                                68.0
+                                                66.0,
+                                                66.0
                                             ],
                                             "endColor": [
-                                                69.0,
-                                                69.0
+                                                67.0,
+                                                67.0
                                             ],
                                             "tween": [
                                                 "@44",
@@ -388,7 +388,7 @@
                                         },
                                         {
                                             "type": "TextData",
-                                            "textId": 71,
+                                            "textId": 69,
                                             "text": "0 – 100 %"
                                         },
                                         {
@@ -523,23 +523,6 @@
                                                     "animation": null
                                                 },
                                                 {
-                                                    "$tags": [
-                                                        "EXPRESSION"
-                                                    ],
-                                                    "type": "FloatExpression",
-                                                    "id": 61,
-                                                    "srcValues": [
-                                                        0.46
-                                                    ],
-                                                    "animation": {
-                                                        "type": "FloatAnimation",
-                                                        "initialValue": "NaN",
-                                                        "targetValue": "NaN",
-                                                        "duration": 0.45,
-                                                        "easing": "CUBIC_STANDARD"
-                                                    }
-                                                },
-                                                {
                                                     "type": "PaintData",
                                                     "paintBundle": {
                                                         "type": "PaintBundle",
@@ -597,27 +580,6 @@
                                                     }
                                                 },
                                                 {
-                                                    "$tags": [
-                                                        "EXPRESSION"
-                                                    ],
-                                                    "type": "FloatExpression",
-                                                    "id": 62,
-                                                    "srcValues": [
-                                                        "@61",
-                                                        "@61",
-                                                        -1.0,
-                                                        "@3211267",
-                                                        0.46,
-                                                        "@3211265",
-                                                        "@44",
-                                                        "@3211267",
-                                                        "@3211265",
-                                                        180.0,
-                                                        "@3211267"
-                                                    ],
-                                                    "animation": null
-                                                },
-                                                {
                                                     "left": [
                                                         "@56",
                                                         "@56"
@@ -639,8 +601,8 @@
                                                         180.0
                                                     ],
                                                     "sweepAngle": [
-                                                        "@62",
-                                                        "@62"
+                                                        82.8,
+                                                        82.8
                                                     ],
                                                     "type": "DrawArc"
                                                 },
@@ -706,7 +668,7 @@
                                             "paddingRight": 0.0,
                                             "paddingTop": 0.0,
                                             "paddingBottom": 0.0,
-                                            "textId": 63,
+                                            "textId": 61,
                                             "flags": 0,
                                             "color": [
                                                 -1.6777216E7,
@@ -745,7 +707,7 @@
                                             "paddingRight": 0.0,
                                             "paddingTop": 0.0,
                                             "paddingBottom": 0.0,
-                                            "textId": 67,
+                                            "textId": 65,
                                             "flags": 0,
                                             "color": [
                                                 -1.6777216E7,
@@ -784,7 +746,7 @@
                                             "paddingRight": 0.0,
                                             "paddingTop": 0.0,
                                             "paddingBottom": 0.0,
-                                            "textId": 71,
+                                            "textId": 69,
                                             "flags": 0,
                                             "color": [
                                                 -1.6777216E7,

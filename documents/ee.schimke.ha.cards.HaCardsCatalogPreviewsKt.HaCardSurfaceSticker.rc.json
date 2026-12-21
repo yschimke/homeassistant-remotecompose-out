@@ -6,12 +6,12 @@
         "contentDescription": "",
         "profiles": 513,
         "densityAtGeneration": 2.625,
-        "byteLength": 1783
+        "byteLength": 1800
     },
     "operations": [
         {
             "$unserialized": "Header",
-            "text": "HEADER v1.1.0\n  DOC_WIDTH 945\n  DOC_HEIGHT 367\n  DOC_DENSITY_AT_GENERATION 2.625\n  DOC_CONTENT_DESCRIPTION \n  DOC_PROFILES 513\n  DENSITY_BEHAVIOR 0"
+            "text": "HEADER v1.1.0\n  DOC_WIDTH 945\n  DOC_HEIGHT 367\n  DOC_DENSITY_AT_GENERATION 2.625\n  DOC_CONTENT_DESCRIPTION \n  DOC_PROFILES 513\n  MEASURE_VERSION 5\n  DENSITY_BEHAVIOR 0"
         },
         {
             "type": "NamedVariable",
@@ -558,6 +558,27 @@
                                                                             "componentId": -1000014
                                                                         },
                                                                         {
+                                                                            "type": "PaintData",
+                                                                            "paintBundle": {
+                                                                                "type": "PaintBundle",
+                                                                                "operations": [
+                                                                                    "{type=Color, color=0xff000000}",
+                                                                                    "{type=StrokeWidth, width={type=Value, value=0.0}}",
+                                                                                    "{type=StrokeCap, cap=0}",
+                                                                                    "{type=StrokeJoin, strokeJoin=0}",
+                                                                                    "{type=Style, style=0}",
+                                                                                    "{type=TextSize, size={type=Value, value=12.0}}",
+                                                                                    "{type=FontFamily, fontFamily=0}",
+                                                                                    "{type=FontWeight, weight=400.0}",
+                                                                                    "{type=TypeFace, italic=false}",
+                                                                                    "{type=ClearColorFilter}",
+                                                                                    "{type=BlendMode, mode=SRC_OVER}",
+                                                                                    "{type=FilterBitmap, enabled=true}",
+                                                                                    "{type=Shader, id=0}"
+                                                                                ]
+                                                                            }
+                                                                        },
+                                                                        {
                                                                             "type": "MatrixSave"
                                                                         },
                                                                         {
@@ -610,19 +631,7 @@
                                                                             "paintBundle": {
                                                                                 "type": "PaintBundle",
                                                                                 "operations": [
-                                                                                    "{type=Color, color=0xff000000}",
-                                                                                    "{type=StrokeWidth, width={type=Value, value=0.0}}",
-                                                                                    "{type=StrokeCap, cap=0}",
-                                                                                    "{type=StrokeJoin, strokeJoin=0}",
-                                                                                    "{type=Style, style=0}",
-                                                                                    "{type=TextSize, size={type=Value, value=12.0}}",
-                                                                                    "{type=FontFamily, fontFamily=0}",
-                                                                                    "{type=FontWeight, weight=400.0}",
-                                                                                    "{type=TypeFace, italic=false}",
-                                                                                    "{type=ColorFilter, color=0xffffc107, mode=SRC_IN}",
-                                                                                    "{type=BlendMode, mode=SRC_OVER}",
-                                                                                    "{type=FilterBitmap, enabled=true}",
-                                                                                    "{type=Shader, id=0}"
+                                                                                    "{type=ColorFilter, color=0xffffc107, mode=SRC_IN}"
                                                                                 ]
                                                                             }
                                                                         },
