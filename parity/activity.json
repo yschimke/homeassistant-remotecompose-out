@@ -1,11 +1,139 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-21T13:14:30.539Z",
+  "generatedAt": "2026-12-21T19:52:40.899Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "beb32c79a0e11b18415b424516ab1a46d9a796e4",
+        "subject": "fix(widget): flatten static graphics layers for launcher widgets (#2038)",
+        "at": "2026-12-21T19:45:00Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "49d870d86ebedddc9e171e4824614b9ef0599cef",
+        "subject": "fix: declare the Wasm dashboard runtime dependency on js-joda directly (#2037)",
+        "at": "2026-12-21T18:36:37Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "7b376a660df431974cc90177eb99add7e38010ab",
+        "subject": "feat: surface live UI Builder design publish refusals to users and agents (#2035)",
+        "at": "2026-12-21T17:36:45Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "ec410a76b7dc0c86c5c3aa5cc0db4f22ab30c854",
+        "subject": "chore(main): release 1.4.0 (#2026)",
+        "at": "2026-12-21T16:46:31Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "c658020ef234b2504d640c7dd6fd1e726dc69a53",
+        "subject": "feat: guide desktop agent setup and suggest frequently used controls on Android (#2033)",
+        "at": "2026-12-21T16:44:33Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "09ec71f02c29b063c41e1f4338b4e892ccab882e",
+        "subject": "fix(design-server): allow HaCellSize bindings in user templates (#2034)",
+        "at": "2026-12-21T16:43:21Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "3aa9e0f0b2a984fd3db27ec80714bd3abc68cc40",
+        "subject": "feat(app): add Refresh designs now button in Settings (#2031)",
+        "at": "2026-12-21T16:09:20Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "7cc1c890b1dccbadc6ff90337188420753ebfa7a",
+        "subject": "feat: default new Terrazzo MCP connections to dashboard drafts (#2032)",
+        "at": "2026-12-21T15:58:29Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "df3d6a7a63f2d59e3fbd8a8b607a7f2382e5135e",
+        "subject": "feat: try dashboard improvements locally and connect external agents (#2028)",
+        "at": "2026-12-21T15:42:33Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2ff44cf6b0a1427886bc37eba033a072334bb55c",
+        "subject": "fix(design-server): ignore untouched theme copies in compiler version check (#2030)",
+        "at": "2026-12-21T15:40:36Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "1b78dd1d84f272ece8a3a947c7d76eab21b31d8e",
+        "subject": "fix(design-server): recompile unpinned UI Builder designs on compiler upgrade (#2029)",
+        "at": "2026-12-21T15:28:28Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "cfc70d990c5ed78e4af015498afed918a9d48e40",
+        "subject": "ci: skip macOS and Windows desktop installer runners on pull requests (#2027)",
+        "at": "2026-12-21T14:55:24Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "bf04252ac2b1fbe2d8cc026b9198be55fe0808e3",
+        "subject": "ci: shard unit tests, gate lanes by changed paths, and drop duplicate PR work (#2025)",
+        "at": "2026-12-21T14:34:43Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "82f98c4dd0c713a1f991ed33365dbd2e7501adee",
+        "subject": "fix: keep history and more-info accessible on full-image cards (#2024)",
+        "at": "2026-12-21T14:08:37Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "1e657209f9f8cdba78ee9b37ffcfda5393889288",
+        "subject": "chore(main): release 1.3.0 (#2012)",
+        "at": "2026-12-21T13:37:16Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "c867c39a4a4b69ae998833019a1a091ea8188ebd",
+        "subject": "fix: preserve control effects and aligned scene bounds in overlay compiler (#2023)",
+        "at": "2026-12-21T13:22:45Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "7dbe3b5ba204da1ca2332f993576153ce2f1fdc1",
         "subject": "feat: compile photo-with-controls UI Builder designs for the phone, responsive and live (#2022)",
@@ -354,134 +482,6 @@
         "sha": "18412d022665b62f2208fc0c8d023569fb58ffe3",
         "subject": "feat: keep the Card Designs add-on current and point setup at our MCP server (#1977)",
         "at": "2026-12-20T00:47:39Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f79f1e42eddf0b9be5e4e48e634406bb81e22424",
-        "subject": "fix: read full multi-chunk response body in wall picture proxy (#1976)",
-        "at": "2026-12-20T00:03:53Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "829b981e4475375227917467110add63d435ef25",
-        "subject": "ci: capture nonzero compose-preview exit without aborting release diff (#1975)",
-        "at": "2026-12-20T00:02:15Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "10d59e91788f93355b0a32fcb84ce6de00059d77",
-        "subject": "docs: log the hosted ui.coo.ee garage publish friction (#1978)",
-        "at": "2026-12-20T00:01:31Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "67346b421150fe7ef95bd8ab66f78ccfb327d1b1",
-        "subject": "fix: publish a design its owner made on ui.coo.ee (#1974)",
-        "at": "2026-12-19T23:54:21Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a632a0aa55d891d69099a0370bd5fcdb0caed194",
-        "subject": "fix: send the token when fetching a design by key, and link UI Builder from the add-on (#1969)",
-        "at": "2026-12-19T23:41:06Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "bff9b7a89fdd0890a7e34fa021aba5343aa2fc83",
-        "subject": "feat: guided setup for the Card Designs add-on and AI assistants (#1968)",
-        "at": "2026-12-19T23:26:11Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "724cf4503ca9bf82b22593ab55e5277d462199ba",
-        "subject": "fix: load the add-on editor's Wasm from ui.coo.ee, since ingress cuts it short (#1972)",
-        "at": "2026-12-19T23:24:01Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0f2cdc86c583e4142fb7e8e8085c812069c285bb",
-        "subject": "fix: harden OAuth CSRF, LAN token policy, admin API gate, and CI workflows (#1966)",
-        "at": "2026-12-19T23:14:26Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "17be90cf40f1e0e0784a849beffb8efabe70ea40",
-        "subject": "fix: send the Card Designs add-on's nginx errors to its log (#1970)",
-        "at": "2026-12-19T23:08:59Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "d69f915793fc34727368f7800bc188f46a2a9c5a",
-        "subject": "chore(deps): update ghcr.io/home-assistant/home-assistant docker tag to v2026.12.3 (#1971)",
-        "at": "2026-12-19T23:06:14Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "64a2cc5e04e7b171e4599114a32f527002f8ca02",
-        "subject": "perf: refresh phone and Wear baseline profiles (#1967)",
-        "at": "2026-12-19T22:35:56Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "edc51e73ed02e24e1f09aade4a50c04ff3b37862",
-        "subject": "build: cut 1.0.0 next and bump minor on each release (#1965)",
-        "at": "2026-12-19T21:29:18Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a5d40b9e47ba4d98c2a9fb3db62ceb3304c3878f",
-        "subject": "chore(main): release 0.1.111 (#1956)",
-        "at": "2026-12-19T19:54:32Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "eee3be420a4659bcd6dfc858fe3cfc90867977f1",
-        "subject": "feat: offer thermostat pack designs to find_designs and wrap thermostat cards (#1964)",
-        "at": "2026-12-19T19:46:07Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "1e83efc1b478eb8be426b8c0e08839932d413d08",
-        "subject": "feat: round thermostat dial with heating glow, eco leaf and humidity (#1963)",
-        "at": "2026-12-19T19:35:39Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "8b4a039527bd892598af188e32520a8d5766a7f2",
-        "subject": "fix: open UI Builder under the add-on ingress root, not its panel entry (#1958)",
-        "at": "2026-12-19T17:47:39Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
