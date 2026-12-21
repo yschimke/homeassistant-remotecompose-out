@@ -1,11 +1,27 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-21T17:23:06.099Z",
+  "generatedAt": "2026-12-21T19:11:16.787Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "49d870d86ebedddc9e171e4824614b9ef0599cef",
+        "subject": "fix: declare the Wasm dashboard runtime dependency on js-joda directly (#2037)",
+        "at": "2026-12-21T18:36:37Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "7b376a660df431974cc90177eb99add7e38010ab",
+        "subject": "feat: surface live UI Builder design publish refusals to users and agents (#2035)",
+        "at": "2026-12-21T17:36:45Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "ec410a76b7dc0c86c5c3aa5cc0db4f22ab30c854",
         "subject": "chore(main): release 1.4.0 (#2026)",
@@ -466,22 +482,6 @@
         "sha": "f79f1e42eddf0b9be5e4e48e634406bb81e22424",
         "subject": "fix: read full multi-chunk response body in wall picture proxy (#1976)",
         "at": "2026-12-20T00:03:53Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "829b981e4475375227917467110add63d435ef25",
-        "subject": "ci: capture nonzero compose-preview exit without aborting release diff (#1975)",
-        "at": "2026-12-20T00:02:15Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "10d59e91788f93355b0a32fcb84ce6de00059d77",
-        "subject": "docs: log the hosted ui.coo.ee garage publish friction (#1978)",
-        "at": "2026-12-20T00:01:31Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
