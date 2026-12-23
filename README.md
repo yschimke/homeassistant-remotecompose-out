@@ -38,15 +38,15 @@ customising the live render are two ends of one workflow.
 
 | | |
 | --- | --- |
-| Components | **36** |
-| Rendered images (PNG) | **36** |
-| Editable wireframes (SVG) | **36** |
-| Editable design vectors (figma-svg) | **36** |
-| Components with a11y greenlines | **11** |
+| Components | **37** |
+| Rendered images (PNG) | **37** |
+| Editable wireframes (SVG) | **37** |
+| Editable design vectors (figma-svg) | **37** |
+| Components with a11y greenlines | **12** |
 | Library | `androidx.compose.remote:remote-creation-compose`<br>`androidx.wear.compose.remote:remote-material3`<br>`ee.schimke.ha:rc-components (RemoteHa* cards)` |
 | Renderer | compose-preview 2.113.4 |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-12-22 |
+| Generated | 2026-12-23 |
 
 ## Components by group
 
@@ -55,7 +55,7 @@ customising the live render are two ends of one workflow.
 | Home Assistant | 12 |
 | Containment | 9 |
 | Measurements | 8 |
-| Devices | 3 |
+| Devices | 4 |
 | Iconography | 1 |
 | Buttons | 1 |
 | Selection buttons | 1 |
