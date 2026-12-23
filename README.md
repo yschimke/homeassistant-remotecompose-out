@@ -1,6 +1,6 @@
 # Accessibility Report
 
-_Auto-generated from `compose-preview/a11y/pr`. 33 preview(s) across 1 module(s) · 0 error(s) · 0 warning(s) · 3 info._
+_Auto-generated from `compose-preview/a11y/pr`. 34 preview(s) across 1 module(s) · 0 error(s) · 0 warning(s) · 3 info._
 
 Browse inline; image URLs are pinned to the commit SHA on the baseline branch so links keep resolving after merge.
 
@@ -102,6 +102,12 @@ _No findings._
 ### `HaCardMetricSticker`
 
 <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardMetricSticker-5f00defd.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardRoundThermostatCardSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardRoundThermostatCardSticker-f7db6851.a11y.png" width="400" />
 
 _No findings._
 
