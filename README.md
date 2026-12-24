@@ -1,216 +1,29 @@
 # Accessibility Report
 
-_Auto-generated from `compose-preview/a11y/pr`. 34 preview(s) across 1 module(s) · 0 error(s) · 0 warning(s) · 3 info._
+_Auto-generated from `compose-preview/a11y/pr`. 3 preview(s) across 2 module(s) · 0 error(s) · 0 warning(s) · 1 info._
 
 Browse inline; image URLs are pinned to the commit SHA on the baseline branch so links keep resolving after merge.
 
-## ha-cards-catalog
+## previews
 
-### `HaCardArcMeterSticker`
+### `ImageUrl_Probe_Frame0`
 
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardArcMeterSticker-298ae715.png" width="400" />
-
-_No findings._
-
-### `HaCardBarMeterSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardBarMeterSticker-932e0172.png" width="400" />
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/previews/ImageUrl_Probe_Frame0_image_url_probe_frame_0-1464413f.png" width="400" />
 
 _No findings._
 
-### `HaCardBatterySticker`
+## tv
 
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardBatterySticker-14ccc73a.a11y.png" width="400" />
+### `TvKioskPreview_Demo`
 
-_No findings._
-
-### `HaCardButtonSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardButtonSticker-53b6e3a7.a11y.png" width="400" />
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/tv/TvKioskPreview_Demo_TV_kiosk_demo-711d5c5d.a11y.png" width="400" />
 
 _No findings._
 
-### `HaCardConsoleControlsSticker`
+### `TvKioskPreview_Live`
 
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardConsoleControlsSticker-cf871c96.a11y.png" width="400" />
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/tv/TvKioskPreview_Live_TV_kiosk_live-7c5c8e30.a11y.png" width="400" />
 
 | # | Level | Rule | Element | Message |
 |--:|---|---|---|---|
-| 1 | INFO | DuplicateSpeakableTextCheck | android.view.View  desc="Pause" | This non-clickable item's speakable text: "Pause" is identical to that of 1 other item(s). |
-| 2 | INFO | DuplicateSpeakableTextCheck | android.view.View  desc="Stop" | This non-clickable item's speakable text: "Stop" is identical to that of 1 other item(s). |
-
-### `HaCardConsoleServiceLabelsSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardConsoleServiceLabelsSticker-536b4d98.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardEntitiesSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardEntitiesSticker-f747a925.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardEntityRowSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardEntityRowSticker-e753861e.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardEntityTileSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardEntityTileSticker-16277c1c.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardGarageDoorSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardGarageDoorSticker-a6212895.png" width="400" />
-
-_No findings._
-
-### `HaCardGaugeSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardGaugeSticker-f985b7e9.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardGlanceSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardGlanceSticker-ed578dc9.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardHeadingSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardHeadingSticker-ead292c1.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardIconSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardIconSticker-abac8ae5.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardMeasurementSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardMeasurementSticker-96d0258f.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardMetricSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardMetricSticker-5f00defd.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardRoundThermostatCardSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardRoundThermostatCardSticker-f7db6851.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardRoundThermostatEcoSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardRoundThermostatEcoSticker-de7e8576.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardRoundThermostatSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardRoundThermostatSticker-05e4e4c5.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardStatusChipSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardStatusChipSticker-491fda3b.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardSurfaceSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardSurfaceSticker-8638109c.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardTemplateSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardTemplateSticker-748c3333.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardThermometerChipSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardThermometerChipSticker-d042f2cf.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardThermometerShortSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardThermometerShortSticker-bfd4e8b6.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardThermometerSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardThermometerSticker-f4bb4f74.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardThermometerTallSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardThermometerTallSticker-d37ae034.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardThermostatSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardThermostatSticker-a73181b7.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardTileSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardTileSticker-91a245fb.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardToggleSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardToggleSticker-07b8d001.png" width="400" />
-
-_No findings._
-
-### `HaCardUberThemeConsoleSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardUberThemeConsoleSticker-60e251cd.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardUberThemeIkeaSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardUberThemeIkeaSticker-46628208.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardUberThemeSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardUberThemeSticker-7f4ced60.a11y.png" width="400" />
-
-_No findings._
-
-### `HaCardWallThermostatSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardWallThermostatSticker-a938a2eb.a11y.png" width="400" />
-
-_No findings._
-
-### `HaDashboardSectionSticker`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaDashboardSectionSticker-30b748ce.a11y.png" width="400" />
-
-| # | Level | Rule | Element | Message |
-|--:|---|---|---|---|
-| 1 | INFO | DuplicateSpeakableTextCheck | android.widget.TextView | This non-clickable item's speakable text: "Kitchen" is identical to that of 1 other item(s). |
+| 1 | INFO | DuplicateSpeakableTextCheck | android.widget.TextView | This non-clickable item's speakable text: "Unavailable" is identical to that of 2 other item(s). |
