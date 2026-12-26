@@ -860,6 +860,13 @@ Auto-generated from `main`. Browse inline or compare against PR branches.
 | `QuestRoomPanelPreview` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/quest/QuestRoomPanelPreview_Quest_room_panel-09d404b8.png" width="150" /> |
 | `QuestRoomScenePreview` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/quest/QuestRoomScenePreview_Quest_room_scene-bf69eb27.png" width="150" /> |
 
+## samples:android
+
+| Preview | Image |
+|---------|-------|
+| `SampleActivity` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/samples:android/activity__SampleActivity.png" width="150" /> |
+| `SignInRedirectActivity` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/samples:android/activity__SignInRedirectActivity.png" width="150" /> |
+
 ## tv
 
 | Preview | Image |
