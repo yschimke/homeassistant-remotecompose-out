@@ -1,11 +1,27 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-26T10:51:37.298Z",
+  "generatedAt": "2026-12-26T11:43:08.555Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "077a9cc3d38b966fa3d0345d0025708682465437",
+        "subject": "fix: draw around a dashboard value of an unexpected kind (#2088)",
+        "at": "2026-12-26T10:14:24Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "fa5264d55926f2ec749f8d8ab60654b7a2d323ad",
+        "subject": "ci: plan releases with fewer requests, and report each upload on the release PR (#2089)",
+        "at": "2026-12-26T09:49:52Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "6fe19048ffd7cece37e1185b2ca594ecab7628a9",
         "subject": "test: move the Robolectric tests to TestBalloon 1.2.2-Beta1 (#2087)",
@@ -466,22 +482,6 @@
         "sha": "1b78dd1d84f272ece8a3a947c7d76eab21b31d8e",
         "subject": "fix(design-server): recompile unpinned UI Builder designs on compiler upgrade (#2029)",
         "at": "2026-12-21T15:28:28Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "cfc70d990c5ed78e4af015498afed918a9d48e40",
-        "subject": "ci: skip macOS and Windows desktop installer runners on pull requests (#2027)",
-        "at": "2026-12-21T14:55:24Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "bf04252ac2b1fbe2d8cc026b9198be55fe0808e3",
-        "subject": "ci: shard unit tests, gate lanes by changed paths, and drop duplicate PR work (#2025)",
-        "at": "2026-12-21T14:34:43Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
