@@ -1,11 +1,43 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-26T14:39:16.938Z",
+  "generatedAt": "2026-12-26T15:16:51.111Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "039f5ca71e43ce8fb8cb52ec8b29382cabe4bdb8",
+        "subject": "fix: keep a tile's icon tap on its icon beside an inline feature (#2108)",
+        "at": "2026-12-26T15:01:25Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "9c4e9332d2dd02c435fa015602fc703b6c5bd4fd",
+        "subject": "fix: finish the demo server's Terrazzo restart while GitHub is unreachable (#2110)",
+        "at": "2026-12-26T14:36:40Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "53bb2356886b23c6bfe6e95588480be433de2323",
+        "subject": "ci: let main's CI run finish when another merge lands (#2109)",
+        "at": "2026-12-26T14:12:18Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "bb6bf048542749c6c0f9c769533a6199cd419a8d",
+        "subject": "feat: install Terrazzo on the demo server and keep it updated (#2107)",
+        "at": "2026-12-26T13:29:45Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "a787f32c138f9ff2c0c9b53873d672e925de763e",
         "subject": "feat: match Home Assistant tile taps and tidy headings, thermostat, map and battery cards (#2106)",
@@ -450,38 +482,6 @@
         "sha": "cec57f588cc42148d6a5dc6ae6c4dfe0fbf6b7bb",
         "subject": "fix(play): correct the privacy text, watch promotion and weekly checks (#2048)",
         "at": "2026-12-22T17:59:26Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "4a3aa85dfae9bb89c61be9fd86db0429f6010968",
-        "subject": "fix(web): keep a tile's state_content and own icon (#2046)",
-        "at": "2026-12-22T17:27:55Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "8ed3ae60b44b97225d3d4e22483a3f86c6e76e07",
-        "subject": "fix(widget): draw a design's layers as still images on the launcher (#2042)",
-        "at": "2026-12-22T17:09:00Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "ba3cf1daa2e3113d42551dacb982b85dd5e8075f",
-        "subject": "feat(integration): let an agent apply a draft the person asked for unseen (#2045)",
-        "at": "2026-12-22T16:49:46Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3ef4685f0b9b3f31d0b54b143161353a92adf410",
-        "subject": "feat: draw dashboard drafts with the home's current values, for an agent to show in chat (#2044)",
-        "at": "2026-12-22T16:18:55Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
