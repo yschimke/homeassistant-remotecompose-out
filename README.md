@@ -6,10 +6,15 @@ Auto-generated from `main`. Browse inline or compare against PR branches.
 
 | Preview | Image |
 |---------|-------|
+| `BatteryCheckActivity` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/activity__BatteryCheckActivity.png" width="150" /> |
 | `ChatActivity` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/activity__ChatActivity.png" width="150" /> |
 | `ChatBubbleActivity` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/activity__ChatBubbleActivity.png" width="150" /> |
+| `FrontDoorActivity` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/activity__FrontDoorActivity.png" width="150" /> |
 | `InstallActivity` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/activity__InstallActivity.png" width="150" /> |
 | `MainActivity` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/activity__MainActivity.png" width="150" /> |
+| `NowPlayingActivity` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/activity__NowPlayingActivity.png" width="150" /> |
+| `PrintWatchActivity` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/activity__PrintWatchActivity.png" width="150" /> |
+| `WledActivity` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/activity__WledActivity.png" width="150" /> |
 | `CardFlashPreview` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/CardFlashPreview_Card_flash_on_data_change-44b71c2b.gif" width="150" /> |
 | `DataGridOverlayPreview` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/DataGridOverlayPreview_Data_grid_overlay-d5c0afe1.png" width="150" /> |
 | `ResizeWidgetPreview` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/ResizeWidgetPreview_Resize_widget_preview-0d70e6c5.gif" width="150" /> |
@@ -87,7 +92,6 @@ Auto-generated from `main`. Browse inline or compare against PR branches.
 | `Screen_DashboardView_ThemeStyle · TerrazzoMinimalist` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/Screen_DashboardView_ThemeStyle_dashboard_theme-307a8ffb_TerrazzoMinimalist.png" width="150" /> |
 | `Screen_DashboardView_ThemeStyle · TerrazzoMushroom` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/Screen_DashboardView_ThemeStyle_dashboard_theme-307a8ffb_TerrazzoMushroom.png" width="150" /> |
 | `Screen_DashboardView` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/Screen_DashboardView_dashboard_view-c60327e8.png" width="150" /> |
-| `Screen_Discovery_LiveDemo` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/Screen_Discovery_LiveDemo_discovery_live_demo-2b1e4406.png" width="150" /> |
 | `Screen_Discovery_SignInAgain` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/Screen_Discovery_SignInAgain_discovery_sign_in_again-55db6024.png" width="150" /> |
 | `Screen_Discovery_ThemeStyle · Material3` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/Screen_Discovery_ThemeStyle_discovery_theme-009f7ff9_Material3.png" width="150" /> |
 | `Screen_Discovery_ThemeStyle · TerrazzoHome` | <img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/main/renders/app/Screen_Discovery_ThemeStyle_discovery_theme-009f7ff9_TerrazzoHome.png" width="150" /> |
