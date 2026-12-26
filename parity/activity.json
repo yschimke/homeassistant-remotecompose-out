@@ -1,11 +1,83 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-26T13:42:22.868Z",
+  "generatedAt": "2026-12-26T14:39:16.938Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "a787f32c138f9ff2c0c9b53873d672e925de763e",
+        "subject": "feat: match Home Assistant tile taps and tidy headings, thermostat, map and battery cards (#2106)",
+        "at": "2026-12-26T13:25:06Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2ad6c383a2956b5039101aa6554096c558fde8dc",
+        "subject": "feat: remove the demos from the app, and let its sign-in reach the demo server (#2105)",
+        "at": "2026-12-26T13:23:34Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "a0b733bdff2cacf855765293fa4d6e0c837e40d9",
+        "subject": "feat: offer one-page apps for WLED, printers, doors, music and batteries (#2103)",
+        "at": "2026-12-26T13:23:23Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "37a5af830c1d3046d90068bf3f820051ccf8d6a1",
+        "subject": "docs: show the redesigned desktop app in the guide (#2104)",
+        "at": "2026-12-26T13:23:11Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "c49d0664586e9b98330aab4d46ee6dfeb188b1ea",
+        "subject": "ci: stop checks when a pull request closes and use fewer runners (#2101)",
+        "at": "2026-12-26T13:11:00Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "e911340d8ad90127199969036bee99fc849ddaec",
+        "subject": "feat: redesign the desktop window and show device details in the app (#2091)",
+        "at": "2026-12-26T13:10:42Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "dadabf5e389780240889534c567e6120d25bdec2",
+        "subject": "docs: explain the new agent settings, and stop offering the app's demo (#2100)",
+        "at": "2026-12-26T13:10:29Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "f6b974b27cee38b359139cb21f57cd2a3e818a37",
+        "subject": "feat: let Terrazzo's setup lift an AI agent's limits (#2099)",
+        "at": "2026-12-26T12:50:32Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "23eb7d3254c64c381c7d862a2ce523a16ab69b19",
+        "subject": "feat: let other apps show Home Assistant cards with ha-embed (#2096)",
+        "at": "2026-12-26T12:49:43Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "f5c7a5e695748c0235f03d9f58765ec7a34129dc",
         "subject": "fix: show what is on to-do lists and calendars, and a draft's forecast (#2093)",
@@ -410,78 +482,6 @@
         "sha": "3ef4685f0b9b3f31d0b54b143161353a92adf410",
         "subject": "feat: draw dashboard drafts with the home's current values, for an agent to show in chat (#2044)",
         "at": "2026-12-22T16:18:55Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "08fecde4efd025d590d3d4bf4796166bdf32f243",
-        "subject": "feat: record a phone session and replay it off the phone (#2043)",
-        "at": "2026-12-22T14:39:40Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "8d829e8097528d0e3911e82ad3061077ac572903",
-        "subject": "fix(widget): draw a moving garage door live, with its percentage (#2040)",
-        "at": "2026-12-22T11:34:17Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b1c8df4924f8509054d9ebd0a7e9024e4c0f60f2",
-        "subject": "chore(main): release 1.5.0 (#2036)",
-        "at": "2026-12-22T07:35:59Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0be51f2debeda0abe881584a1ab4021be97c2df8",
-        "subject": "chore(deps): bump rc-players to 4.20.0 and use upstream edit passes (#2039)",
-        "at": "2026-12-22T07:05:08Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "beb32c79a0e11b18415b424516ab1a46d9a796e4",
-        "subject": "fix(widget): flatten static graphics layers for launcher widgets (#2038)",
-        "at": "2026-12-21T19:45:00Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "49d870d86ebedddc9e171e4824614b9ef0599cef",
-        "subject": "fix: declare the Wasm dashboard runtime dependency on js-joda directly (#2037)",
-        "at": "2026-12-21T18:36:37Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "7b376a660df431974cc90177eb99add7e38010ab",
-        "subject": "feat: surface live UI Builder design publish refusals to users and agents (#2035)",
-        "at": "2026-12-21T17:36:45Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "ec410a76b7dc0c86c5c3aa5cc0db4f22ab30c854",
-        "subject": "chore(main): release 1.4.0 (#2026)",
-        "at": "2026-12-21T16:46:31Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "c658020ef234b2504d640c7dd6fd1e726dc69a53",
-        "subject": "feat: guide desktop agent setup and suggest frequently used controls on Android (#2033)",
-        "at": "2026-12-21T16:44:33Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []

@@ -147,25 +147,30 @@
             "width": 903,
             "height": 136
           }
-        }
-      ],
-      "redlines": [
+        },
         {
+          "kind": "a11y",
+          "severity": "info",
+          "message": "button \"Toggle Name\"",
+          "detail": {
+            "role": "button",
+            "label": "Toggle Name",
+            "bounds": {
+              "x": 21,
+              "y": 27,
+              "width": 147,
+              "height": 126
+            }
+          },
           "bounds": {
             "x": 21,
             "y": 27,
-            "width": 903,
-            "height": 136
-          },
-          "role": "Button",
-          "padding": {
-            "start": 12.190476,
-            "top": 8,
-            "end": 11.809524,
-            "bottom": 8
+            "width": 147,
+            "height": 126
           }
         }
       ],
+      "redlines": [],
       "group": "Home Assistant",
       "caption": "HA's tile card for one slot entity, drawn as the dashboard draws it: a light here. In a card design its properties come from the design key, so one design covers every tile.",
       "noReference": "No published design kit covers Home Assistant cards in Remote Compose.",
@@ -3073,7 +3078,7 @@
     "ee.schimke.ha:rc-components (RemoteHa* cards)"
   ],
   "renderer": "compose-preview 2.113.4",
-  "generatedAt": "2026-12-26T13:42:18.045Z",
+  "generatedAt": "2026-12-26T14:39:13.131Z",
   "display": {
     "surface": "light",
     "hero": "HaCard/Tile"
@@ -3180,7 +3185,7 @@
   "uiBuilderFile": "ui-builder.json",
   "source": {
     "repo": "yschimke/homeassistant-remotecompose",
-    "ref": "f5c7a5e695748c0235f03d9f58765ec7a34129dc",
+    "ref": "a787f32c138f9ff2c0c9b53873d672e925de763e",
     "module": ":ha-cards-catalog"
   }
 }
