@@ -1,11 +1,91 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-26T19:06:01.275Z",
+  "generatedAt": "2026-12-27T15:42:14.636Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "a841a945e538eba28ba4dca1e0af14e208eda28f",
+        "subject": "fix: keep the watch app's text from being cut off (#2136)",
+        "at": "2026-12-27T15:33:58Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "6f2191e5a8a71b25f96557486f7c4779484a14e9",
+        "subject": "perf: refresh phone and Wear baseline profiles (#2135)",
+        "at": "2026-12-27T08:27:08Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "3a5ac63cf3e0a0fbde5dd8c4cda8b9c004437902",
+        "subject": "test: record what became of a click the wall panel test lost (#2134)",
+        "at": "2026-12-27T00:37:26Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "47e8eae3f2f45ded9ddcdd3a22a24ce923ff3539",
+        "subject": "feat: tell the card-writing AI what looks wrong, and have it draw early (#2133)",
+        "at": "2026-12-27T00:24:25Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "3d17a5cf40aba9fd168f99be1c1faaf61a282f1b",
+        "subject": "ci: check the demo server after a scheduled merge changes it (#2132)",
+        "at": "2026-12-27T00:22:31Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "6062a46951ad3b2b22d8ac305a04cc516c468892",
+        "subject": "fix: restart the demo server only once Home Assistant has started (#2131)",
+        "at": "2026-12-26T23:34:14Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "60e66995ae051e65ab2a87feade8bbff6948f452",
+        "subject": "test: give the wall panel's idle test time to see the view it leaves (#2130)",
+        "at": "2026-12-26T20:32:49Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "149d408e8bdb90bad33d18bd1ea4700072f87ffd",
+        "subject": "docs: say where to edit a dashboard with the agent on a computer (#2129)",
+        "at": "2026-12-26T20:06:53Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "4fc325248805b577a4d04b3e2a4704442b02663e",
+        "subject": "test: evals of a real AI writing card adapters (#2128)",
+        "at": "2026-12-26T19:20:35Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "f57a568a78e069f2a9385b7b53f541ba0446276e",
+        "subject": "test: keep background work off the screen in app-ui's Compose tests (#2125)",
+        "at": "2026-12-26T19:05:55Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "44f1ec131828da3138235f6b5d8e5c7fbeecf5b3",
         "subject": "feat: have the home's AI draw custom cards Terrazzo doesn't know (#2126)",
@@ -402,86 +482,6 @@
         "sha": "d1688d8feb29139e7eed3c19ca82e897b20b6853",
         "subject": "fix: don't ask an agent that can't keep to the phone's controls lock (#2075)",
         "at": "2026-12-24T19:34:21Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "658914f980c850878fcd9ad81facc2365940c737",
-        "subject": "feat(car): dashboards, controls and asking the home on Android Auto and Android Automotive (#2067)",
-        "at": "2026-12-24T19:02:21Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "df86d41fe423c256a44d9d2f02cb1bec5d3df14d",
-        "subject": "fix(deps): update dependency com.google.zxing:core to v3.6.0 (#2074)",
-        "at": "2026-12-24T18:26:02Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "7025fd8ae0a94dc6d38753b716de39b2f71ac4d8",
-        "subject": "test: run the Android tests on JUnit 6 (#2073)",
-        "at": "2026-12-24T17:59:04Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "26b30be73b31bd0a49d2eef9472654ec3ff16e5b",
-        "subject": "feat: make the TV app show the home's dashboards and ask its agent (#2066)",
-        "at": "2026-12-24T17:09:11Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "ac904dbf0af63f6af18d971c0534bb3ba767bc25",
-        "subject": "feat: show a dashboard draft as a picture, with a link that needs no other server (#2070)",
-        "at": "2026-12-24T16:44:20Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b9221bcd76668d7bc8214a4bcd1f4704aa0b2655",
-        "subject": "test: run the plain JVM tests on JUnit 6 (#2072)",
-        "at": "2026-12-24T16:13:23Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "51f6de1b2adb4cb49cb10a54882b17f5bd32c2cc",
-        "subject": "fix: keep your place on the dashboard when a screen opens over it (#2071)",
-        "at": "2026-12-24T16:05:27Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "c83dcec99f527356cc9598fd03698ff79085f514",
-        "subject": "refactor: use Metro's implicit class keys and implied @Inject (#2069)",
-        "at": "2026-12-24T15:58:25Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "77f5b2a7a665bc48442383aac0bc7c8067b6f5db",
-        "subject": "fix: keep agent chats going past the first reply, and copy messages (#2068)",
-        "at": "2026-12-24T15:51:40Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "39ee4611ee4787102f9dfe6134e4b9ec478149bd",
-        "subject": "feat: quick prompts from the top of a dashboard, and a tidier agent chat (#2064)",
-        "at": "2026-12-23T16:34:15Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
