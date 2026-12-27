@@ -1,11 +1,43 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-27T15:42:14.636Z",
+  "generatedAt": "2026-12-27T18:35:10.493Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "26014bbbb3470f2910f0aa23ff5a42c6dde59f91",
+        "subject": "feat: play live WebRTC cameras in the desktop app (#2140)",
+        "at": "2026-12-27T18:25:00Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "5e60eb5a003c23145ed2eefc686940239312b77f",
+        "subject": "fix: open a card's link to a Home Assistant page on desktop (#2138)",
+        "at": "2026-12-27T18:08:36Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "7b9eb87af16af5ce05ac9aa2261d3fa0cce7ecf6",
+        "subject": "ci: let a release skip Maven Central with a label on its PR (#2137)",
+        "at": "2026-12-27T15:39:56Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "f4e009e31aeaace268195c2561011f362644af69",
+        "subject": "chore(main): release 1.12.0 (#2127)",
+        "at": "2026-12-27T15:39:35Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "a841a945e538eba28ba4dca1e0af14e208eda28f",
         "subject": "fix: keep the watch app's text from being cut off (#2136)",
@@ -450,38 +482,6 @@
         "sha": "d9b6ee81e3549f94b5968aafe169cc467247372b",
         "subject": "feat: show a live camera's latest frame on its widget, and refresh it on a tap (#2079)",
         "at": "2026-12-25T09:59:41Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "4428042c8ee40cb54dd75d0e24dfd74e125707ea",
-        "subject": "feat: play WebRTC cameras live in the app (#2078)",
-        "at": "2026-12-25T09:20:15Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "cb2510091560ff6b407cc7deb9b7c414cd86c070",
-        "subject": "ci: take Java from Azul in the release jobs (#2077)",
-        "at": "2026-12-25T07:43:38Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "144a2e9fb0442dda64b0381912b4203ae3858563",
-        "subject": "chore(deps): update eclipse-temurin docker tag to v25 (#2076)",
-        "at": "2026-12-25T07:34:36Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "d1688d8feb29139e7eed3c19ca82e897b20b6853",
-        "subject": "fix: don't ask an agent that can't keep to the phone's controls lock (#2075)",
-        "at": "2026-12-24T19:34:21Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
