@@ -1,11 +1,91 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-30T11:22:49.428Z",
+  "generatedAt": "2026-12-30T19:50:06.666Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "bf8fe0395672da261a0a971a27460f4e725e81c4",
+        "subject": "feat: give the LCD, Nixie, Console and LCARS icons a themed version (#2190)",
+        "at": "2026-12-30T19:10:38Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "7e16c0220b8839c9ec33bf70fdec270f91f92ba7",
+        "subject": "fix(wall): draw a printer's card, which names only its device (#2189)",
+        "at": "2026-12-30T19:06:57Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "b5bd59c3a874a1fec9e52abb91d26cacbab27941",
+        "subject": "feat(wall): open a card's details and history on a wall panel (#2185)",
+        "at": "2026-12-30T18:42:12Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "cf2e2cf14b35c57404f73acbca9f70d8df7b66a5",
+        "subject": "feat: show the printer's camera live on the Print Watch page (#2186)",
+        "at": "2026-12-30T18:30:41Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "bf1c0f23b8e54d25e17f8d15e1d7c65aa02d7387",
+        "subject": "feat(wall-panel): simulate the ESP32-S3 panel at the board's own pace (#2184)",
+        "at": "2026-12-30T14:08:42Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "0d505b6ae74598982404921c38a7d7380060d285",
+        "subject": "fix: draw a person's own design in every card style (#2181)",
+        "at": "2026-12-30T13:53:07Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "8a0c0238d08c3323cbcc3050d845a2c86ea4e7b7",
+        "subject": "feat: give each device app its own launcher and watch widget (#2180)",
+        "at": "2026-12-30T13:52:51Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "e6c7e25a46803c01d1789a33eca7b0de3ae8af06",
+        "subject": "fix: live camera video comes back as soon as Home Assistant does (#2183)",
+        "at": "2026-12-30T13:34:31Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "03d3b9efbaa051543d6df9a9575589fec8e9bf6a",
+        "subject": "fix: join the strongest access point on wall panels, and rejoin when nothing gets through (#2182)",
+        "at": "2026-12-30T13:10:50Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "6faf0e0c2ae60478473514f69f25c59c981e3485",
+        "subject": "fix: make a card's own controls work on wall panels and web cards (#2178)",
+        "at": "2026-12-30T12:37:18Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "ed8a9e69d59ef61bddb4c8c71163502982bde2e9",
         "subject": "chore(main): release 1.17.0 (#2156)",
@@ -402,86 +482,6 @@
         "sha": "c3251ce793143da4ae01234c2b44a3c9d60f204a",
         "subject": "feat: preview and use a home's own design of a custom card (#2119)",
         "at": "2026-12-26T17:45:28Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "2cee027b6ccfe046c34e3f7179cb9a1889a64792",
-        "subject": "chore(main): release 1.11.0 (#2082)",
-        "at": "2026-12-26T17:36:41Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "288ace4d31ce8c234fa6941b59eebeb16e53f4b0",
-        "subject": "fix: disable tile playback the media player doesn't support (#2123)",
-        "at": "2026-12-26T17:35:04Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5aa31e8793bbc6bb912b574deab6a0a0150c3b1f",
-        "subject": "docs: publish the results of the home agent evals (#2122)",
-        "at": "2026-12-26T17:33:51Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "1307464d00c5d635bda6712f8a502c5b5324ec59",
-        "subject": "fix: colour an alarm by its state as Home Assistant does (#2121)",
-        "at": "2026-12-26T17:14:30Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "847d416e73c5d0c40881bd4e5b386ffdf72057f9",
-        "subject": "feat: draw the missing Home Assistant tile controls (#2120)",
-        "at": "2026-12-26T17:13:04Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "41788568fa662e46c4f2b317907b9685df617d5f",
-        "subject": "feat: talk or type to your home beside the dashboard, on desktop and phone (#2114)",
-        "at": "2026-12-26T17:07:40Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "d0a02c06c4c72b6d7b1709c4b62e0da03e5ba870",
-        "subject": "docs: say which model to pick, what the chat can look up, and how a computer signs in at home (#2118)",
-        "at": "2026-12-26T17:07:37Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5caa182a9672b09f1c12b95f059415b05c5b5b87",
-        "subject": "feat: let Terrazzo's agent say what happened and what runs by itself (#2116)",
-        "at": "2026-12-26T16:34:21Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f7505384cb2dfe1b8fe1a052e7d3a631a4f13e59",
-        "subject": "feat: build custom cards' designs in the Card Designs add-on (#2117)",
-        "at": "2026-12-26T16:26:16Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "84720aed273d690cdca5c5f6d74534bb948e5aee",
-        "subject": "fix: let tile sliders drag on desktop and the web (#2113)",
-        "at": "2026-12-26T16:07:21Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
