@@ -1,11 +1,107 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-28T06:56:59.059Z",
+  "generatedAt": "2026-12-30T08:20:42.451Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "c3db4aaef32a07487cb849a45929a4deb5bb0afd",
+        "subject": "feat: a Rust wall panel for the ESP32 (#2151)",
+        "at": "2026-12-30T07:42:27Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "bee1144737349238c9703b62ccdc6477088ef652",
+        "subject": "chore(main): release 1.16.0 (#2153)",
+        "at": "2026-12-29T19:26:14Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "e103b068c5a904aadce82ca88b91c3b06601c283",
+        "subject": "fix(design-server): draw markdown and clock cards with their own words (#2155)",
+        "at": "2026-12-29T19:16:01Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "dd3fdeed38e274850b882df675984119bcd14827",
+        "subject": "feat: let wall panels use the public demo server (#2154)",
+        "at": "2026-12-29T13:36:24Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2c9d5911922d61f4220c8cc9535517ceb4e936eb",
+        "subject": "feat: optionally draw wall panels with ha.coo.ee's designs without the add-on (#2152)",
+        "at": "2026-12-29T13:15:33Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "b2427281a459a6c1b34d0e3d50ec5aa10cdb4f15",
+        "subject": "chore(main): release 1.15.0 (#2150)",
+        "at": "2026-12-29T10:58:50Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "f659e10703ddf026772c81f10d53147cdb75b4f6",
+        "subject": "ci: don't republish every library for a test logging import (#2149)",
+        "at": "2026-12-29T10:07:56Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "899adc5eea0622a435a34d33f2aa29d9fd4869dc",
+        "subject": "feat: save a picture from cameras that only stream live video (#2148)",
+        "at": "2026-12-29T09:47:00Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "d87403d74dc5804200145881f603901178531934",
+        "subject": "chore(deps): update ghcr.io/home-assistant/home-assistant docker tag to v2026.12.4 (#2147)",
+        "at": "2026-12-28T21:28:01Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "bf34b1f1a1a7e1ed8909507c80c2e5b4114beb65",
+        "subject": "docs: ask bug fixes to look for the same fault elsewhere (#2145)",
+        "at": "2026-12-28T13:27:34Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "fc65822d55f63c2107463c279c06514a6042b19f",
+        "subject": "chore(main): release 1.14.0 (#2143)",
+        "at": "2026-12-28T07:50:41Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "4c396ad9d4e75eea38a4f253bbb42faeb7c82c5b",
+        "subject": "chore(play): refresh Play Store graphics (#2144)",
+        "at": "2026-12-28T07:50:05Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "45a3889392b80c17f5ff9a7a8139f7fd549c177b",
         "subject": "fix: keep card text and icons readable in dark themes (#2142)",
@@ -386,102 +482,6 @@
         "sha": "f5c7a5e695748c0235f03d9f58765ec7a34129dc",
         "subject": "fix: show what is on to-do lists and calendars, and a draft's forecast (#2093)",
         "at": "2026-12-26T12:49:15Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "adca3bc546f7cd9241e14abc06e0462080f4e1ed",
-        "subject": "feat: make first-time setup work without an agent or the integration (#2095)",
-        "at": "2026-12-26T12:48:53Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "c0d3ec28ff24d4c17407a88a254306e8aad519f2",
-        "subject": "docs: add a guide led by what people do, and shorten the Home Assistant guide (#2097)",
-        "at": "2026-12-26T12:48:24Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "8c9f76202481766ca45f11118ce687bd5f878aac",
-        "subject": "feat: let agents send small edits to a dashboard (#2094)",
-        "at": "2026-12-26T12:43:40Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0b5c4904250791ef22483aa5cb30c625fb0579f6",
-        "subject": "docs: lead with the app in the README, and correct the website's privacy wording (#2090)",
-        "at": "2026-12-26T12:29:10Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "95e9d731b6d8a43b2da71d3683c6372171782e18",
-        "subject": "test: add evals for the agents that look after a home (#2092)",
-        "at": "2026-12-26T11:43:17Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "077a9cc3d38b966fa3d0345d0025708682465437",
-        "subject": "fix: draw around a dashboard value of an unexpected kind (#2088)",
-        "at": "2026-12-26T10:14:24Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "fa5264d55926f2ec749f8d8ab60654b7a2d323ad",
-        "subject": "ci: plan releases with fewer requests, and report each upload on the release PR (#2089)",
-        "at": "2026-12-26T09:49:52Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "6fe19048ffd7cece37e1185b2ca594ecab7628a9",
-        "subject": "test: move the Robolectric tests to TestBalloon 1.2.2-Beta1 (#2087)",
-        "at": "2026-12-26T09:46:28Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "48e637de36a29b611762e540753c9e758c1648ee",
-        "subject": "ci: leave test wiring out of the Maven publish plan (#2085)",
-        "at": "2026-12-26T08:48:50Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "ffead904fcf3ea3279ed4fb963d5ba3630b2f144",
-        "subject": "ci: fail when a test suite in the sources didn't run (#2086)",
-        "at": "2026-12-26T08:46:47Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "54670457159d9280d8be38fb677212340a2b7aab",
-        "subject": "feat(web): keep Terrazzo's Wasmo server code in this repository (#2084)",
-        "at": "2026-12-26T08:45:50Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5ec0db8386990ef8374c95ba01e9b7bb0749b2b0",
-        "subject": "feat(web): draw cards with no design from their converters (#2080)",
-        "at": "2026-12-25T16:55:18Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
