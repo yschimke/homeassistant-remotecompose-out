@@ -6,7 +6,7 @@
         "contentDescription": "",
         "profiles": 513,
         "densityAtGeneration": 2.625,
-        "byteLength": 3610
+        "byteLength": 3666
     },
     "operations": [
         {
@@ -70,14 +70,14 @@
         },
         {
             "type": "NamedVariable",
-            "varId": 64,
+            "varId": 65,
             "varName": "USER:WearM3.onSurfaceVariant",
             "varType": "COLOR_TYPE"
         },
         {
             "type": "ColorConstant",
             "color": "0xff8f8f8f",
-            "colorId": 64
+            "colorId": 65
         },
         {
             "$tags": [
@@ -360,6 +360,11 @@
                                             ]
                                         },
                                         {
+                                            "type": "TextData",
+                                            "textId": 57,
+                                            "text": "google:Inter"
+                                        },
+                                        {
                                             "$tags": [
                                                 "MODIFIER"
                                             ],
@@ -402,7 +407,7 @@
                                             ],
                                             "fontStyle": 0,
                                             "fontWeight": 500.0,
-                                            "fontFamilyId": -1,
+                                            "fontFamilyId": 57,
                                             "textAlign": 5
                                         },
                                         {
@@ -488,30 +493,30 @@
                                                     "list": [
                                                         {
                                                             "type": "TextData",
-                                                            "textId": 57,
+                                                            "textId": 58,
                                                             "text": "Hall"
                                                         },
                                                         {
                                                             "type": "TextData",
-                                                            "textId": 63,
+                                                            "textId": 64,
                                                             "text": "Off"
                                                         },
                                                         {
                                                             "type": "ColorConstant",
                                                             "color": "0xffa0a0a0",
-                                                            "colorId": 65
+                                                            "colorId": 66
                                                         },
                                                         {
                                                             "type": "ColorExpression",
-                                                            "id": 66,
+                                                            "id": 67,
                                                             "mode": "TWEEN",
                                                             "startColor": [
-                                                                64.0,
-                                                                64.0
-                                                            ],
-                                                            "endColor": [
                                                                 65.0,
                                                                 65.0
+                                                            ],
+                                                            "endColor": [
+                                                                66.0,
+                                                                66.0
                                                             ],
                                                             "tween": [
                                                                 "@44",
@@ -560,7 +565,7 @@
                                                             "paddingRight": 0.0,
                                                             "paddingTop": 0.0,
                                                             "paddingBottom": 0.0,
-                                                            "textId": 57,
+                                                            "textId": 58,
                                                             "flags": 0,
                                                             "color": [
                                                                 -1.6777216E7,
@@ -572,7 +577,7 @@
                                                             ],
                                                             "fontStyle": 0,
                                                             "fontWeight": 400.0,
-                                                            "fontFamilyId": -1,
+                                                            "fontFamilyId": 57,
                                                             "textAlign": 5
                                                         },
                                                         {
@@ -675,13 +680,13 @@
                                                                             "list": [
                                                                                 {
                                                                                     "type": "ComponentValue",
-                                                                                    "valueId": 58,
+                                                                                    "valueId": 59,
                                                                                     "componentValueType": "WIDTH",
                                                                                     "componentId": -1000020
                                                                                 },
                                                                                 {
                                                                                     "type": "ComponentValue",
-                                                                                    "valueId": 59,
+                                                                                    "valueId": 60,
                                                                                     "componentValueType": "HEIGHT",
                                                                                     "componentId": -1000020
                                                                                 },
@@ -714,9 +719,9 @@
                                                                                         "EXPRESSION"
                                                                                     ],
                                                                                     "type": "FloatExpression",
-                                                                                    "id": 60,
+                                                                                    "id": 61,
                                                                                     "srcValues": [
-                                                                                        "@58",
+                                                                                        "@59",
                                                                                         24.0,
                                                                                         "@3211268"
                                                                                     ],
@@ -727,9 +732,9 @@
                                                                                         "EXPRESSION"
                                                                                     ],
                                                                                     "type": "FloatExpression",
-                                                                                    "id": 61,
+                                                                                    "id": 62,
                                                                                     "srcValues": [
-                                                                                        "@59",
+                                                                                        "@60",
                                                                                         24.0,
                                                                                         "@3211268"
                                                                                     ],
@@ -737,12 +742,12 @@
                                                                                 },
                                                                                 {
                                                                                     "scaleX": [
-                                                                                        "@60",
-                                                                                        "@60"
-                                                                                    ],
-                                                                                    "scaleY": [
                                                                                         "@61",
                                                                                         "@61"
+                                                                                    ],
+                                                                                    "scaleY": [
+                                                                                        "@62",
+                                                                                        "@62"
                                                                                     ],
                                                                                     "pivotX": [
                                                                                         "NaN",
@@ -765,7 +770,7 @@
                                                                                 },
                                                                                 {
                                                                                     "type": "PathData",
-                                                                                    "id": 62,
+                                                                                    "id": 63,
                                                                                     "path": [
                                                                                         "@10",
                                                                                         9.0,
@@ -886,7 +891,7 @@
                                                                                 },
                                                                                 {
                                                                                     "type": "DrawPath",
-                                                                                    "id": 62,
+                                                                                    "id": 63,
                                                                                     "start": 0.0,
                                                                                     "end": 1.0
                                                                                 },
@@ -980,7 +985,7 @@
                                                             "paddingRight": 0.0,
                                                             "paddingTop": 0.0,
                                                             "paddingBottom": 0.0,
-                                                            "textId": 63,
+                                                            "textId": 64,
                                                             "flags": 0,
                                                             "color": [
                                                                 -1.6777216E7,
@@ -992,7 +997,7 @@
                                                             ],
                                                             "fontStyle": 0,
                                                             "fontWeight": 400.0,
-                                                            "fontFamilyId": -1,
+                                                            "fontFamilyId": 57,
                                                             "textAlign": 5
                                                         }
                                                     ],
@@ -1018,12 +1023,12 @@
                                                     "list": [
                                                         {
                                                             "type": "TextData",
-                                                            "textId": 67,
+                                                            "textId": 68,
                                                             "text": "Door"
                                                         },
                                                         {
                                                             "type": "TextData",
-                                                            "textId": 73,
+                                                            "textId": 74,
                                                             "text": "Closed"
                                                         },
                                                         {
@@ -1068,7 +1073,7 @@
                                                             "paddingRight": 0.0,
                                                             "paddingTop": 0.0,
                                                             "paddingBottom": 0.0,
-                                                            "textId": 67,
+                                                            "textId": 68,
                                                             "flags": 0,
                                                             "color": [
                                                                 -1.6777216E7,
@@ -1080,7 +1085,7 @@
                                                             ],
                                                             "fontStyle": 0,
                                                             "fontWeight": 400.0,
-                                                            "fontFamilyId": -1,
+                                                            "fontFamilyId": 57,
                                                             "textAlign": 5
                                                         },
                                                         {
@@ -1183,13 +1188,13 @@
                                                                             "list": [
                                                                                 {
                                                                                     "type": "ComponentValue",
-                                                                                    "valueId": 68,
+                                                                                    "valueId": 69,
                                                                                     "componentValueType": "WIDTH",
                                                                                     "componentId": -1000032
                                                                                 },
                                                                                 {
                                                                                     "type": "ComponentValue",
-                                                                                    "valueId": 69,
+                                                                                    "valueId": 70,
                                                                                     "componentValueType": "HEIGHT",
                                                                                     "componentId": -1000032
                                                                                 },
@@ -1222,9 +1227,9 @@
                                                                                         "EXPRESSION"
                                                                                     ],
                                                                                     "type": "FloatExpression",
-                                                                                    "id": 70,
+                                                                                    "id": 71,
                                                                                     "srcValues": [
-                                                                                        "@68",
+                                                                                        "@69",
                                                                                         24.0,
                                                                                         "@3211268"
                                                                                     ],
@@ -1235,9 +1240,9 @@
                                                                                         "EXPRESSION"
                                                                                     ],
                                                                                     "type": "FloatExpression",
-                                                                                    "id": 71,
+                                                                                    "id": 72,
                                                                                     "srcValues": [
-                                                                                        "@69",
+                                                                                        "@70",
                                                                                         24.0,
                                                                                         "@3211268"
                                                                                     ],
@@ -1245,12 +1250,12 @@
                                                                                 },
                                                                                 {
                                                                                     "scaleX": [
-                                                                                        "@70",
-                                                                                        "@70"
-                                                                                    ],
-                                                                                    "scaleY": [
                                                                                         "@71",
                                                                                         "@71"
+                                                                                    ],
+                                                                                    "scaleY": [
+                                                                                        "@72",
+                                                                                        "@72"
                                                                                     ],
                                                                                     "pivotX": [
                                                                                         "NaN",
@@ -1273,7 +1278,7 @@
                                                                                 },
                                                                                 {
                                                                                     "type": "PathData",
-                                                                                    "id": 72,
+                                                                                    "id": 73,
                                                                                     "path": [
                                                                                         "@10",
                                                                                         14.0,
@@ -1377,7 +1382,7 @@
                                                                                 },
                                                                                 {
                                                                                     "type": "DrawPath",
-                                                                                    "id": 72,
+                                                                                    "id": 73,
                                                                                     "start": 0.0,
                                                                                     "end": 1.0
                                                                                 },
@@ -1471,7 +1476,7 @@
                                                             "paddingRight": 0.0,
                                                             "paddingTop": 0.0,
                                                             "paddingBottom": 0.0,
-                                                            "textId": 73,
+                                                            "textId": 74,
                                                             "flags": 0,
                                                             "color": [
                                                                 -1.6777216E7,
@@ -1483,7 +1488,7 @@
                                                             ],
                                                             "fontStyle": 0,
                                                             "fontWeight": 400.0,
-                                                            "fontFamilyId": -1,
+                                                            "fontFamilyId": 57,
                                                             "textAlign": 5
                                                         }
                                                     ],
@@ -1509,12 +1514,12 @@
                                                     "list": [
                                                         {
                                                             "type": "TextData",
-                                                            "textId": 74,
+                                                            "textId": 75,
                                                             "text": "Power"
                                                         },
                                                         {
                                                             "type": "TextData",
-                                                            "textId": 80,
+                                                            "textId": 81,
                                                             "text": "320 W"
                                                         },
                                                         {
@@ -1559,7 +1564,7 @@
                                                             "paddingRight": 0.0,
                                                             "paddingTop": 0.0,
                                                             "paddingBottom": 0.0,
-                                                            "textId": 74,
+                                                            "textId": 75,
                                                             "flags": 0,
                                                             "color": [
                                                                 -1.6777216E7,
@@ -1571,7 +1576,7 @@
                                                             ],
                                                             "fontStyle": 0,
                                                             "fontWeight": 400.0,
-                                                            "fontFamilyId": -1,
+                                                            "fontFamilyId": 57,
                                                             "textAlign": 5
                                                         },
                                                         {
@@ -1674,13 +1679,13 @@
                                                                             "list": [
                                                                                 {
                                                                                     "type": "ComponentValue",
-                                                                                    "valueId": 75,
+                                                                                    "valueId": 76,
                                                                                     "componentValueType": "WIDTH",
                                                                                     "componentId": -1000044
                                                                                 },
                                                                                 {
                                                                                     "type": "ComponentValue",
-                                                                                    "valueId": 76,
+                                                                                    "valueId": 77,
                                                                                     "componentValueType": "HEIGHT",
                                                                                     "componentId": -1000044
                                                                                 },
@@ -1713,9 +1718,9 @@
                                                                                         "EXPRESSION"
                                                                                     ],
                                                                                     "type": "FloatExpression",
-                                                                                    "id": 77,
+                                                                                    "id": 78,
                                                                                     "srcValues": [
-                                                                                        "@75",
+                                                                                        "@76",
                                                                                         24.0,
                                                                                         "@3211268"
                                                                                     ],
@@ -1726,9 +1731,9 @@
                                                                                         "EXPRESSION"
                                                                                     ],
                                                                                     "type": "FloatExpression",
-                                                                                    "id": 78,
+                                                                                    "id": 79,
                                                                                     "srcValues": [
-                                                                                        "@76",
+                                                                                        "@77",
                                                                                         24.0,
                                                                                         "@3211268"
                                                                                     ],
@@ -1736,12 +1741,12 @@
                                                                                 },
                                                                                 {
                                                                                     "scaleX": [
-                                                                                        "@77",
-                                                                                        "@77"
-                                                                                    ],
-                                                                                    "scaleY": [
                                                                                         "@78",
                                                                                         "@78"
+                                                                                    ],
+                                                                                    "scaleY": [
+                                                                                        "@79",
+                                                                                        "@79"
                                                                                     ],
                                                                                     "pivotX": [
                                                                                         "NaN",
@@ -1764,7 +1769,7 @@
                                                                                 },
                                                                                 {
                                                                                     "type": "PathData",
-                                                                                    "id": 79,
+                                                                                    "id": 80,
                                                                                     "path": [
                                                                                         "@10",
                                                                                         11.0,
@@ -1854,7 +1859,7 @@
                                                                                 },
                                                                                 {
                                                                                     "type": "DrawPath",
-                                                                                    "id": 79,
+                                                                                    "id": 80,
                                                                                     "start": 0.0,
                                                                                     "end": 1.0
                                                                                 },
@@ -1948,7 +1953,7 @@
                                                             "paddingRight": 0.0,
                                                             "paddingTop": 0.0,
                                                             "paddingBottom": 0.0,
-                                                            "textId": 80,
+                                                            "textId": 81,
                                                             "flags": 0,
                                                             "color": [
                                                                 -1.6777216E7,
@@ -1960,7 +1965,7 @@
                                                             ],
                                                             "fontStyle": 0,
                                                             "fontWeight": 400.0,
-                                                            "fontFamilyId": -1,
+                                                            "fontFamilyId": 57,
                                                             "textAlign": 5
                                                         }
                                                     ],

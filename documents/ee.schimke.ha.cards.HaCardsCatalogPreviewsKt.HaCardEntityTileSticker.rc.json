@@ -6,7 +6,7 @@
         "contentDescription": "",
         "profiles": 513,
         "densityAtGeneration": 2.625,
-        "byteLength": 4122
+        "byteLength": 4153
     },
     "operations": [
         {
@@ -103,13 +103,13 @@
         },
         {
             "type": "NamedVariable",
-            "varId": 106,
+            "varId": 107,
             "varName": "USER:light.s0.state",
             "varType": "STRING_TYPE"
         },
         {
             "type": "TextData",
-            "textId": 106,
+            "textId": 107,
             "text": "Off"
         },
         {
@@ -1764,6 +1764,11 @@
                                                             ]
                                                         },
                                                         {
+                                                            "type": "TextData",
+                                                            "textId": 106,
+                                                            "text": "google:Inter"
+                                                        },
+                                                        {
                                                             "$tags": [
                                                                 "MODIFIER"
                                                             ],
@@ -1817,7 +1822,7 @@
                                                             ],
                                                             "fontStyle": 0,
                                                             "fontWeight": 500.0,
-                                                            "fontFamilyId": -1,
+                                                            "fontFamilyId": 106,
                                                             "textAlign": 5
                                                         },
                                                         {
@@ -1844,7 +1849,7 @@
                                                             "paddingRight": 0.0,
                                                             "paddingTop": 0.0,
                                                             "paddingBottom": 0.0,
-                                                            "textId": 106,
+                                                            "textId": 107,
                                                             "flags": 0,
                                                             "color": [
                                                                 -1.6777216E7,
@@ -1856,7 +1861,7 @@
                                                             ],
                                                             "fontStyle": 0,
                                                             "fontWeight": 400.0,
-                                                            "fontFamilyId": -1,
+                                                            "fontFamilyId": 106,
                                                             "textAlign": 5
                                                         }
                                                     ],
@@ -1899,12 +1904,12 @@
                                     "list": [
                                         {
                                             "type": "TextData",
-                                            "textId": 107,
+                                            "textId": 108,
                                             "text": "{\"type\":\"ee.schimke.ha.rc.components.HaAction.Toggle\",\"entityId\":\"light.s0\"}"
                                         },
                                         {
                                             "type": "TextData",
-                                            "textId": 108,
+                                            "textId": 109,
                                             "text": "Toggle Name"
                                         },
                                         {
@@ -1978,7 +1983,7 @@
                                                                 "A11Y"
                                                             ],
                                                             "type": "CoreSemantics",
-                                                            "contentDescriptionId": 108,
+                                                            "contentDescriptionId": 109,
                                                             "role": "BUTTON",
                                                             "textId": 0,
                                                             "stateDescriptionId": 0,

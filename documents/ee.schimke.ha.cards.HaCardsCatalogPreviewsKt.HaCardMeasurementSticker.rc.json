@@ -6,7 +6,7 @@
         "contentDescription": "",
         "profiles": 513,
         "densityAtGeneration": 2.625,
-        "byteLength": 1134
+        "byteLength": 1165
     },
     "operations": [
         {
@@ -59,14 +59,14 @@
         },
         {
             "type": "NamedVariable",
-            "varId": 62,
+            "varId": 63,
             "varName": "USER:WearM3.onSurfaceVariant",
             "varType": "COLOR_TYPE"
         },
         {
             "type": "ColorConstant",
             "color": "0xff8f8f8f",
-            "colorId": 62
+            "colorId": 63
         },
         {
             "$tags": [
@@ -512,6 +512,11 @@
                                                     ]
                                                 },
                                                 {
+                                                    "type": "TextData",
+                                                    "textId": 61,
+                                                    "text": "google:Inter"
+                                                },
+                                                {
                                                     "$tags": [
                                                         "MODIFIER"
                                                     ],
@@ -566,7 +571,7 @@
                                                     ],
                                                     "fontStyle": 0,
                                                     "fontWeight": 600.0,
-                                                    "fontFamilyId": -1,
+                                                    "fontFamilyId": 61,
                                                     "textAlign": 5
                                                 },
                                                 {
@@ -583,25 +588,25 @@
                                                     "list": [
                                                         {
                                                             "type": "TextData",
-                                                            "textId": 61,
+                                                            "textId": 62,
                                                             "text": "Bathroom"
                                                         },
                                                         {
                                                             "type": "ColorConstant",
                                                             "color": "0xffa0a0a0",
-                                                            "colorId": 63
+                                                            "colorId": 64
                                                         },
                                                         {
                                                             "type": "ColorExpression",
-                                                            "id": 64,
+                                                            "id": 65,
                                                             "mode": "TWEEN",
                                                             "startColor": [
-                                                                62.0,
-                                                                62.0
-                                                            ],
-                                                            "endColor": [
                                                                 63.0,
                                                                 63.0
+                                                            ],
+                                                            "endColor": [
+                                                                64.0,
+                                                                64.0
                                                             ],
                                                             "tween": [
                                                                 "@44",
@@ -639,7 +644,7 @@
                                                             "paddingRight": 0.0,
                                                             "paddingTop": 0.0,
                                                             "paddingBottom": 0.0,
-                                                            "textId": 61,
+                                                            "textId": 62,
                                                             "flags": 0,
                                                             "color": [
                                                                 -1.6777216E7,
@@ -651,7 +656,7 @@
                                                             ],
                                                             "fontStyle": 0,
                                                             "fontWeight": 400.0,
-                                                            "fontFamilyId": -1,
+                                                            "fontFamilyId": 61,
                                                             "textAlign": 5
                                                         }
                                                     ],

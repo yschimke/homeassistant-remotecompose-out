@@ -6,7 +6,7 @@
         "contentDescription": "",
         "profiles": 513,
         "densityAtGeneration": 2.625,
-        "byteLength": 2515
+        "byteLength": 2546
     },
     "operations": [
         {
@@ -92,14 +92,14 @@
         },
         {
             "type": "NamedVariable",
-            "varId": 101,
+            "varId": 102,
             "varName": "USER:WearM3.onSurfaceVariant",
             "varType": "COLOR_TYPE"
         },
         {
             "type": "ColorConstant",
             "color": "0xff8f8f8f",
-            "colorId": 101
+            "colorId": 102
         },
         {
             "$tags": [
@@ -1214,6 +1214,11 @@
                                                     ]
                                                 },
                                                 {
+                                                    "type": "TextData",
+                                                    "textId": 100,
+                                                    "text": "google:Inter"
+                                                },
+                                                {
                                                     "$tags": [
                                                         "MODIFIER"
                                                     ],
@@ -1268,7 +1273,7 @@
                                                     ],
                                                     "fontStyle": 0,
                                                     "fontWeight": 600.0,
-                                                    "fontFamilyId": -1,
+                                                    "fontFamilyId": 100,
                                                     "textAlign": 5
                                                 },
                                                 {
@@ -1285,25 +1290,25 @@
                                                     "list": [
                                                         {
                                                             "type": "TextData",
-                                                            "textId": 100,
+                                                            "textId": 101,
                                                             "text": "Front door lock"
                                                         },
                                                         {
                                                             "type": "ColorConstant",
                                                             "color": "0xffa0a0a0",
-                                                            "colorId": 102
+                                                            "colorId": 103
                                                         },
                                                         {
                                                             "type": "ColorExpression",
-                                                            "id": 103,
+                                                            "id": 104,
                                                             "mode": "TWEEN",
                                                             "startColor": [
-                                                                101.0,
-                                                                101.0
-                                                            ],
-                                                            "endColor": [
                                                                 102.0,
                                                                 102.0
+                                                            ],
+                                                            "endColor": [
+                                                                103.0,
+                                                                103.0
                                                             ],
                                                             "tween": [
                                                                 "@44",
@@ -1341,7 +1346,7 @@
                                                             "paddingRight": 0.0,
                                                             "paddingTop": 0.0,
                                                             "paddingBottom": 0.0,
-                                                            "textId": 100,
+                                                            "textId": 101,
                                                             "flags": 0,
                                                             "color": [
                                                                 -1.6777216E7,
@@ -1353,7 +1358,7 @@
                                                             ],
                                                             "fontStyle": 0,
                                                             "fontWeight": 400.0,
-                                                            "fontFamilyId": -1,
+                                                            "fontFamilyId": 100,
                                                             "textAlign": 5
                                                         }
                                                     ],

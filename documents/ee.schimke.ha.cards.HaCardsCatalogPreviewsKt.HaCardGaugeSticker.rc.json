@@ -6,7 +6,7 @@
         "contentDescription": "",
         "profiles": 513,
         "densityAtGeneration": 2.625,
-        "byteLength": 1353
+        "byteLength": 1389
     },
     "operations": [
         {
@@ -70,14 +70,14 @@
         },
         {
             "type": "NamedVariable",
-            "varId": 66,
+            "varId": 67,
             "varName": "USER:WearM3.onSurfaceVariant",
             "varType": "COLOR_TYPE"
         },
         {
             "type": "ColorConstant",
             "color": "0xff8f8f8f",
-            "colorId": 66
+            "colorId": 67
         },
         {
             "$tags": [
@@ -362,24 +362,29 @@
                                         {
                                             "type": "TextData",
                                             "textId": 65,
+                                            "text": "google:Inter"
+                                        },
+                                        {
+                                            "type": "TextData",
+                                            "textId": 66,
                                             "text": "Humidity"
                                         },
                                         {
                                             "type": "ColorConstant",
                                             "color": "0xffa0a0a0",
-                                            "colorId": 67
+                                            "colorId": 68
                                         },
                                         {
                                             "type": "ColorExpression",
-                                            "id": 68,
+                                            "id": 69,
                                             "mode": "TWEEN",
                                             "startColor": [
-                                                66.0,
-                                                66.0
-                                            ],
-                                            "endColor": [
                                                 67.0,
                                                 67.0
+                                            ],
+                                            "endColor": [
+                                                68.0,
+                                                68.0
                                             ],
                                             "tween": [
                                                 "@44",
@@ -388,7 +393,7 @@
                                         },
                                         {
                                             "type": "TextData",
-                                            "textId": 69,
+                                            "textId": 70,
                                             "text": "0 – 100 %"
                                         },
                                         {
@@ -680,7 +685,7 @@
                                             ],
                                             "fontStyle": 0,
                                             "fontWeight": 600.0,
-                                            "fontFamilyId": -1,
+                                            "fontFamilyId": 65,
                                             "textAlign": 5
                                         },
                                         {
@@ -707,7 +712,7 @@
                                             "paddingRight": 0.0,
                                             "paddingTop": 0.0,
                                             "paddingBottom": 0.0,
-                                            "textId": 65,
+                                            "textId": 66,
                                             "flags": 0,
                                             "color": [
                                                 -1.6777216E7,
@@ -719,7 +724,7 @@
                                             ],
                                             "fontStyle": 0,
                                             "fontWeight": 400.0,
-                                            "fontFamilyId": -1,
+                                            "fontFamilyId": 65,
                                             "textAlign": 5
                                         },
                                         {
@@ -746,7 +751,7 @@
                                             "paddingRight": 0.0,
                                             "paddingTop": 0.0,
                                             "paddingBottom": 0.0,
-                                            "textId": 69,
+                                            "textId": 70,
                                             "flags": 0,
                                             "color": [
                                                 -1.6777216E7,
@@ -758,7 +763,7 @@
                                             ],
                                             "fontStyle": 0,
                                             "fontWeight": 400.0,
-                                            "fontFamilyId": -1,
+                                            "fontFamilyId": 65,
                                             "textAlign": 5
                                         }
                                     ],

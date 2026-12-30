@@ -6,7 +6,7 @@
         "contentDescription": "",
         "profiles": 513,
         "densityAtGeneration": 2.625,
-        "byteLength": 698
+        "byteLength": 729
     },
     "operations": [
         {
@@ -48,25 +48,25 @@
         },
         {
             "type": "NamedVariable",
-            "varId": 50,
+            "varId": 51,
             "varName": "USER:sensor.living_room_temperature.state",
             "varType": "STRING_TYPE"
         },
         {
             "type": "TextData",
-            "textId": 50,
+            "textId": 51,
             "text": "21.5 °C"
         },
         {
             "type": "NamedVariable",
-            "varId": 51,
+            "varId": 52,
             "varName": "USER:WearM3.onSurface",
             "varType": "COLOR_TYPE"
         },
         {
             "type": "ColorConstant",
             "color": "0xff141414",
-            "colorId": 51
+            "colorId": 52
         },
         {
             "$tags": [
@@ -206,6 +206,11 @@
                                     ]
                                 },
                                 {
+                                    "type": "TextData",
+                                    "textId": 50,
+                                    "text": "google:Inter"
+                                },
+                                {
                                     "$tags": [
                                         "MODIFIER"
                                     ],
@@ -259,7 +264,7 @@
                                     ],
                                     "fontStyle": 0,
                                     "fontWeight": 400.0,
-                                    "fontFamilyId": -1,
+                                    "fontFamilyId": 50,
                                     "textAlign": 5
                                 },
                                 {
@@ -277,19 +282,19 @@
                                         {
                                             "type": "ColorConstant",
                                             "color": "0xffe6e6e6",
-                                            "colorId": 52
+                                            "colorId": 53
                                         },
                                         {
                                             "type": "ColorExpression",
-                                            "id": 53,
+                                            "id": 54,
                                             "mode": "TWEEN",
                                             "startColor": [
-                                                51.0,
-                                                51.0
-                                            ],
-                                            "endColor": [
                                                 52.0,
                                                 52.0
+                                            ],
+                                            "endColor": [
+                                                53.0,
+                                                53.0
                                             ],
                                             "tween": [
                                                 "@44",
@@ -327,7 +332,7 @@
                                             "paddingRight": 0.0,
                                             "paddingTop": 0.0,
                                             "paddingBottom": 0.0,
-                                            "textId": 50,
+                                            "textId": 51,
                                             "flags": 0,
                                             "color": [
                                                 -1.6777216E7,
@@ -339,7 +344,7 @@
                                             ],
                                             "fontStyle": 0,
                                             "fontWeight": 600.0,
-                                            "fontFamilyId": -1,
+                                            "fontFamilyId": 50,
                                             "textAlign": 5
                                         }
                                     ],
