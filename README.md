@@ -1,65 +1,174 @@
 # Accessibility Report
 
-_Auto-generated from `compose-preview/a11y/pr`. 7 preview(s) across 3 module(s) · 0 error(s) · 5 warning(s) · 2 info._
+_Auto-generated from `compose-preview/a11y/pr`. 27 preview(s) across 1 module(s) · 0 error(s) · 0 warning(s) · 3 info._
 
 Browse inline; image URLs are pinned to the commit SHA on the baseline branch so links keep resolving after merge.
 
-## app-ui
+## ha-cards-catalog
 
-### `DesktopConnectionPreview`
+### `HaCardBatterySticker`
 
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/app-ui/DesktopConnectionPreview-67822f4c.a11y.png" width="400" />
-
-_No findings._
-
-## previews
-
-### `PictureElements_Dark`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/previews/PictureElements_Dark_picture_elements_dark-5c619d18.a11y.png" width="400" />
-
-| # | Level | Rule | Element | Message |
-|--:|---|---|---|---|
-| 1 | WARNING | DuplicateSpeakableTextCheck | android.widget.Button  desc="element" | This clickable item's speakable text: "element" is identical to that of 1 other item(s). |
-
-### `PictureElements_Light`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/previews/PictureElements_Light_picture_elements_light-c5f77fdf.a11y.png" width="400" />
-
-| # | Level | Rule | Element | Message |
-|--:|---|---|---|---|
-| 1 | WARNING | DuplicateSpeakableTextCheck | android.widget.Button  desc="element" | This clickable item's speakable text: "element" is identical to that of 1 other item(s). |
-
-### `Tier2_PictureElements`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/previews/Tier2_PictureElements_tier2_picture_elements-323bdc5f.a11y.png" width="400" />
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardBatterySticker-14ccc73a.a11y.png" width="400" />
 
 _No findings._
 
-## wear
+### `HaCardButtonSticker`
 
-### `WearEntityFilterSmall`
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardButtonSticker-53b6e3a7.a11y.png" width="400" />
 
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/wear/WearEntityFilterSmall_wear_entity_filter_small-5401fd9e.a11y.png" width="400" />
+_No findings._
 
-| # | Level | Rule | Element | Message |
-|--:|---|---|---|---|
-| 1 | WARNING | DuplicateSpeakableTextCheck | android.widget.TextView | This clickable item's speakable text: "On, Kitchen, On" is identical to that of 1 other item(s). |
+### `HaCardConsoleControlsSticker`
 
-### `WearPictureElementsLarge`
-
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/wear/WearPictureElementsLarge_wear_picture_elements_large-320c94e7.a11y.png" width="400" />
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardConsoleControlsSticker-cf871c96.a11y.png" width="400" />
 
 | # | Level | Rule | Element | Message |
 |--:|---|---|---|---|
-| 1 | INFO | DuplicateSpeakableTextCheck | android.view.View  desc="elements" | This non-clickable item's speakable text: "elements" is identical to that of 1 other item(s). |
-| 2 | WARNING | DuplicateSpeakableTextCheck | android.widget.Button  desc="element" | This clickable item's speakable text: "element" is identical to that of 5 other item(s). |
+| 1 | INFO | DuplicateSpeakableTextCheck | android.view.View  desc="Pause" | This non-clickable item's speakable text: "Pause" is identical to that of 1 other item(s). |
+| 2 | INFO | DuplicateSpeakableTextCheck | android.view.View  desc="Stop" | This non-clickable item's speakable text: "Stop" is identical to that of 1 other item(s). |
 
-### `WearPictureElementsSmall`
+### `HaCardConsoleServiceLabelsSticker`
 
-<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/wear/WearPictureElementsSmall_wear_picture_elements_small-d1312c2d.a11y.png" width="400" />
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardConsoleServiceLabelsSticker-536b4d98.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardEntitiesSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardEntitiesSticker-f747a925.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardEntityRowSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardEntityRowSticker-e753861e.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardEntityTileSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardEntityTileSticker-16277c1c.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardGaugeSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardGaugeSticker-f985b7e9.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardGlanceSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardGlanceSticker-ed578dc9.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardHeadingSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardHeadingSticker-ead292c1.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardMeasurementSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardMeasurementSticker-96d0258f.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardMetricSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardMetricSticker-5f00defd.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardRoundThermostatCardSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardRoundThermostatCardSticker-f7db6851.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardRoundThermostatEcoSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardRoundThermostatEcoSticker-de7e8576.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardRoundThermostatSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardRoundThermostatSticker-05e4e4c5.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardSurfaceSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardSurfaceSticker-8638109c.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardTemplateSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardTemplateSticker-748c3333.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardThermometerChipSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardThermometerChipSticker-d042f2cf.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardThermometerShortSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardThermometerShortSticker-bfd4e8b6.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardThermometerSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardThermometerSticker-f4bb4f74.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardThermometerTallSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardThermometerTallSticker-d37ae034.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardThermostatSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardThermostatSticker-a73181b7.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardTileSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardTileSticker-91a245fb.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardUberThemeConsoleSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardUberThemeConsoleSticker-60e251cd.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardUberThemeIkeaSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardUberThemeIkeaSticker-46628208.a11y.png" width="400" />
+
+_No findings._
+
+### `HaCardUberThemeSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaCardUberThemeSticker-7f4ced60.a11y.png" width="400" />
+
+_No findings._
+
+### `HaDashboardSectionSticker`
+
+<img src="https://raw.githubusercontent.com/yschimke/homeassistant-remotecompose-out/compose-preview/a11y/pr/renders/ha-cards-catalog/HaDashboardSectionSticker-30b748ce.a11y.png" width="400" />
 
 | # | Level | Rule | Element | Message |
 |--:|---|---|---|---|
-| 1 | INFO | DuplicateSpeakableTextCheck | android.view.View  desc="elements" | This non-clickable item's speakable text: "elements" is identical to that of 1 other item(s). |
-| 2 | WARNING | DuplicateSpeakableTextCheck | android.widget.Button  desc="element" | This clickable item's speakable text: "element" is identical to that of 1 other item(s). |
+| 1 | INFO | DuplicateSpeakableTextCheck | android.widget.TextView | This non-clickable item's speakable text: "Kitchen" is identical to that of 1 other item(s). |
