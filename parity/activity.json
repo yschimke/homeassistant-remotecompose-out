@@ -1,11 +1,155 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-30T08:20:26.384Z",
+  "generatedAt": "2026-12-30T11:22:49.428Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "ed8a9e69d59ef61bddb4c8c71163502982bde2e9",
+        "subject": "chore(main): release 1.17.0 (#2156)",
+        "at": "2026-12-30T10:45:13Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "0d43f048b50984aba87ee8a371614515d16ca058",
+        "subject": "feat(widget): say when a home screen widget can't show its design (#2176)",
+        "at": "2026-12-30T10:44:57Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "a7e85507a58b4c4e06d4ca8173fe247483a4470c",
+        "subject": "ci: update the release PR's Maven comment when skip-maven changes (#2175)",
+        "at": "2026-12-30T10:34:26Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "5097cfb86842879bd4745112586c5007c4f8b72b",
+        "subject": "feat: buttons to change page and dashboard in the terminal client (#2174)",
+        "at": "2026-12-30T09:57:15Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "26d13f401c1a958df3c1ba774d0624600d7c94bd",
+        "subject": "build(wall-panel): move to the current esp crates as one set (#2173)",
+        "at": "2026-12-30T09:56:50Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "e1a1bbceff44b80b6813c6ca8bb307d1e88ee2c4",
+        "subject": "fix(wall-panel): build again after two crate updates merged alone (#2172)",
+        "at": "2026-12-30T09:08:14Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "a59b6122dfdece5c90e9ee7d8282013247dcf5d8",
+        "subject": "fix(deps): update rust crate miniz_oxide to 0.9 (#2171)",
+        "at": "2026-12-30T08:54:00Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "a7f09141e3c4c16aaeac0b891156322a144fc497",
+        "subject": "fix(deps): update rust crate esp-bootloader-esp-idf to 0.7.0 (#2163)",
+        "at": "2026-12-30T08:37:20Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "487a5bd9effebb056389cee2931acd38293a46f5",
+        "subject": "feat: show dashboards live in a terminal (#2161)",
+        "at": "2026-12-30T08:34:42Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "3cc469c7889d7888fde00d3663b4f1564040e46f",
+        "subject": "fix: stop live camera video crashing the released app (#2166)",
+        "at": "2026-12-30T08:34:37Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "bfe1330ccadc696f659488a55d19b0550c411271",
+        "subject": "fix(wall-panel): keep unbuilt dependency bumps out of the firmware (#2167)",
+        "at": "2026-12-30T08:25:02Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "33f1a4c9cca4a540c38d6c38bca61ff4c38e62c1",
+        "subject": "fix(deps): update rust crate esp-hal to ~1.3.0 (#2164)",
+        "at": "2026-12-30T08:15:55Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "b51c9bed12cedfa0943f6e72ed6c9267046d1f07",
+        "subject": "fix(deps): update rust crate esp-println to 0.19.0 (#2165)",
+        "at": "2026-12-30T08:14:52Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "4e457bcccb65a3952c14082496cdf6d164519abc",
+        "subject": "fix(deps): update rust crate esp-backtrace to v0.21.0 (#2162)",
+        "at": "2026-12-30T08:13:23Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "c2e87df8018192cac5de92fc4438725aef9f570e",
+        "subject": "fix(deps): update rust crate esp-alloc to 0.12.0 (#2160)",
+        "at": "2026-12-30T07:59:31Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "30d61e5b043c68deb96e50df2d147c6005934c3b",
+        "subject": "fix(deps): update rust crate allocator-api2 to 0.4.0 (#2158)",
+        "at": "2026-12-30T07:58:13Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "3c4e3e6d2e9e19878ce38886802556730eb6a09f",
+        "subject": "fix(deps): update rust crate esp-radio to v1.0.0-rc.0 (#2157)",
+        "at": "2026-12-30T07:58:01Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "ad728b73c342955877ea872d3ba4202e4ef55e3f",
+        "subject": "fix(deps): update rust crate embassy-sync to 0.9.0 (#2159)",
+        "at": "2026-12-30T07:57:04Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "c3db4aaef32a07487cb849a45929a4deb5bb0afd",
         "subject": "feat: a Rust wall panel for the ESP32 (#2151)",
@@ -338,150 +482,6 @@
         "sha": "84720aed273d690cdca5c5f6d74534bb948e5aee",
         "subject": "fix: let tile sliders drag on desktop and the web (#2113)",
         "at": "2026-12-26T16:07:21Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "6b78a73a42d9f79992df3f6280a5d67a058f4158",
-        "subject": "feat: draw custom cards from data-only adapters, House Plan first (#2115)",
-        "at": "2026-12-26T16:02:00Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "2b9deafebba85d44eae44086eed11074968d9a37",
-        "subject": "fix(widget): show the device's own state after a tap (#2112)",
-        "at": "2026-12-26T15:32:49Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5971414f6d1efc7928b5fa5ae6200a522f036831",
-        "subject": "feat: guide the chat's agent past its limits (#2111)",
-        "at": "2026-12-26T15:32:32Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3f000b94cb756899503a3eb62fdbe06796cc845c",
-        "subject": "fix: sign in over http on desktop, and draw cards the same on phone, desktop and web (#2102)",
-        "at": "2026-12-26T15:32:18Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "039f5ca71e43ce8fb8cb52ec8b29382cabe4bdb8",
-        "subject": "fix: keep a tile's icon tap on its icon beside an inline feature (#2108)",
-        "at": "2026-12-26T15:01:25Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "9c4e9332d2dd02c435fa015602fc703b6c5bd4fd",
-        "subject": "fix: finish the demo server's Terrazzo restart while GitHub is unreachable (#2110)",
-        "at": "2026-12-26T14:36:40Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "53bb2356886b23c6bfe6e95588480be433de2323",
-        "subject": "ci: let main's CI run finish when another merge lands (#2109)",
-        "at": "2026-12-26T14:12:18Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "bb6bf048542749c6c0f9c769533a6199cd419a8d",
-        "subject": "feat: install Terrazzo on the demo server and keep it updated (#2107)",
-        "at": "2026-12-26T13:29:45Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a787f32c138f9ff2c0c9b53873d672e925de763e",
-        "subject": "feat: match Home Assistant tile taps and tidy headings, thermostat, map and battery cards (#2106)",
-        "at": "2026-12-26T13:25:06Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "2ad6c383a2956b5039101aa6554096c558fde8dc",
-        "subject": "feat: remove the demos from the app, and let its sign-in reach the demo server (#2105)",
-        "at": "2026-12-26T13:23:34Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a0b733bdff2cacf855765293fa4d6e0c837e40d9",
-        "subject": "feat: offer one-page apps for WLED, printers, doors, music and batteries (#2103)",
-        "at": "2026-12-26T13:23:23Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "37a5af830c1d3046d90068bf3f820051ccf8d6a1",
-        "subject": "docs: show the redesigned desktop app in the guide (#2104)",
-        "at": "2026-12-26T13:23:11Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "c49d0664586e9b98330aab4d46ee6dfeb188b1ea",
-        "subject": "ci: stop checks when a pull request closes and use fewer runners (#2101)",
-        "at": "2026-12-26T13:11:00Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "e911340d8ad90127199969036bee99fc849ddaec",
-        "subject": "feat: redesign the desktop window and show device details in the app (#2091)",
-        "at": "2026-12-26T13:10:42Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "dadabf5e389780240889534c567e6120d25bdec2",
-        "subject": "docs: explain the new agent settings, and stop offering the app's demo (#2100)",
-        "at": "2026-12-26T13:10:29Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f6b974b27cee38b359139cb21f57cd2a3e818a37",
-        "subject": "feat: let Terrazzo's setup lift an AI agent's limits (#2099)",
-        "at": "2026-12-26T12:50:32Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "23eb7d3254c64c381c7d862a2ce523a16ab69b19",
-        "subject": "feat: let other apps show Home Assistant cards with ha-embed (#2096)",
-        "at": "2026-12-26T12:49:43Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f5c7a5e695748c0235f03d9f58765ec7a34129dc",
-        "subject": "fix: show what is on to-do lists and calendars, and a draft's forecast (#2093)",
-        "at": "2026-12-26T12:49:15Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
