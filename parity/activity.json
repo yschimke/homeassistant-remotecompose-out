@@ -1,11 +1,83 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-31T09:10:24.434Z",
+  "generatedAt": "2026-12-31T10:49:29.106Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "70e989e2c790f835299097482c428eabb0d0ab35",
+        "subject": "feat(wall): draw a card's own design on a wall panel's shared screen (#2201)",
+        "at": "2026-12-31T10:42:02Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "42a1c8ecd380a0e4d8d7d6ca3fd52e47636ba461",
+        "subject": "chore(deps): update dependency firebase-tools to v16 (#2195)",
+        "at": "2026-12-31T10:41:39Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "eef9ef394fab6b4f754da91453bc02932a14ea22",
+        "subject": "feat(wall-panel): show what a frame needs of the code cache, and simulate other boards (#2206)",
+        "at": "2026-12-31T10:40:17Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "24f11121f0b2c3df7959fb4aa044f0dff2e3aec4",
+        "subject": "fix(wall): draw missing backgrounds and keep pages beside a large design (#2205)",
+        "at": "2026-12-31T10:20:08Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "93340c517b0c61c3ea898098129a22ddb387e9f0",
+        "subject": "feat(wall): offer the card styles that suit a wall panel first (#2202)",
+        "at": "2026-12-31T10:07:58Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "68a492dba96eafa8a0f42f4986de015ac866fc7a",
+        "subject": "feat(wall): take designs of up to 512 KB on a wall panel (#2204)",
+        "at": "2026-12-31T10:07:54Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "28a43018c4699279723b28c9fdee324bb93e476d",
+        "subject": "feat(wall): see-through colours, tilted layers and cards that fit on the panel (#2203)",
+        "at": "2026-12-31T10:06:39Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "c790978ce289a46ebbaf1cd812cb27792cd326fc",
+        "subject": "feat(wall): photos and saved pages on a wall panel (#2198)",
+        "at": "2026-12-31T09:42:45Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "8f0a60ed58124e6ece4814d96c94373d27408ef2",
+        "subject": "fix: keep the LCARS and demo launcher icons whole in a circle (#2199)",
+        "at": "2026-12-31T09:34:13Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "1208d81f451e0a92854c3e84ea14433ac1ca0743",
         "subject": "feat(wall): open the weather's details with a tap, and chart its readings (#2196)",
@@ -411,78 +483,6 @@
         "subject": "chore(main): release 1.13.0 (#2141)",
         "at": "2026-12-27T19:04:31Z",
         "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "191cc017ecd87d362a2d263edf86a450fd167d36",
-        "subject": "fix: keep brief reconnects quiet and explain them in bug reports (#2139)",
-        "at": "2026-12-27T18:35:48Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "26014bbbb3470f2910f0aa23ff5a42c6dde59f91",
-        "subject": "feat: play live WebRTC cameras in the desktop app (#2140)",
-        "at": "2026-12-27T18:25:00Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5e60eb5a003c23145ed2eefc686940239312b77f",
-        "subject": "fix: open a card's link to a Home Assistant page on desktop (#2138)",
-        "at": "2026-12-27T18:08:36Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "7b9eb87af16af5ce05ac9aa2261d3fa0cce7ecf6",
-        "subject": "ci: let a release skip Maven Central with a label on its PR (#2137)",
-        "at": "2026-12-27T15:39:56Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "f4e009e31aeaace268195c2561011f362644af69",
-        "subject": "chore(main): release 1.12.0 (#2127)",
-        "at": "2026-12-27T15:39:35Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a841a945e538eba28ba4dca1e0af14e208eda28f",
-        "subject": "fix: keep the watch app's text from being cut off (#2136)",
-        "at": "2026-12-27T15:33:58Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "6f2191e5a8a71b25f96557486f7c4779484a14e9",
-        "subject": "perf: refresh phone and Wear baseline profiles (#2135)",
-        "at": "2026-12-27T08:27:08Z",
-        "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3a5ac63cf3e0a0fbde5dd8c4cda8b9c004437902",
-        "subject": "test: record what became of a click the wall panel test lost (#2134)",
-        "at": "2026-12-27T00:37:26Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "47e8eae3f2f45ded9ddcdd3a22a24ce923ff3539",
-        "subject": "feat: tell the card-writing AI what looks wrong, and have it draw early (#2133)",
-        "at": "2026-12-27T00:24:25Z",
-        "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       }
