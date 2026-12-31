@@ -1,11 +1,35 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-30T20:21:48.045Z",
+  "generatedAt": "2026-12-31T09:10:24.434Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "1208d81f451e0a92854c3e84ea14433ac1ca0743",
+        "subject": "feat(wall): open the weather's details with a tap, and chart its readings (#2196)",
+        "at": "2026-12-31T09:02:23Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "43c6b27bbaa5cd51f38534d8a8402e90895cec59",
+        "subject": "feat(wall): show where a wall panel can go after a tap on nothing (#2197)",
+        "at": "2026-12-31T08:57:23Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "00457eb284c74ddbbff1e5e413b881661be3ca46",
+        "subject": "chore(main): release 1.18.0 (#2179)",
+        "at": "2026-12-31T00:43:15Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "7c7d6f894afe973941913a0e8c8b9d63343388b2",
         "subject": "feat(wall): fill a low screen, with a dial's buttons beside it (#2193)",
@@ -458,30 +482,6 @@
         "sha": "47e8eae3f2f45ded9ddcdd3a22a24ce923ff3539",
         "subject": "feat: tell the card-writing AI what looks wrong, and have it draw early (#2133)",
         "at": "2026-12-27T00:24:25Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3d17a5cf40aba9fd168f99be1c1faaf61a282f1b",
-        "subject": "ci: check the demo server after a scheduled merge changes it (#2132)",
-        "at": "2026-12-27T00:22:31Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "6062a46951ad3b2b22d8ac305a04cc516c468892",
-        "subject": "fix: restart the demo server only once Home Assistant has started (#2131)",
-        "at": "2026-12-26T23:34:14Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "60e66995ae051e65ab2a87feade8bbff6948f452",
-        "subject": "test: give the wall panel's idle test time to see the view it leaves (#2130)",
-        "at": "2026-12-26T20:32:49Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
