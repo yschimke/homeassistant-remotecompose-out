@@ -1,204 +1,27 @@
 {
   "entries": [
     {
-      "annotatedBasename": "HaCardUberThemeIkeaSticker-46628208.a11y.png",
-      "cleanBasename": "HaCardUberThemeIkeaSticker-46628208.png",
-      "findings": [],
-      "functionName": "HaCardUberThemeIkeaSticker",
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardUberThemeIkeaSticker",
-      "rendersDir": "ha-cards-catalog",
-      "sourceFile": "src/androidMain/kotlin/ee/schimke/ha/cards/HaCardsCatalogPreviews.kt",
-      "variant": ""
-    },
-    {
-      "annotatedBasename": "HaCardUberThemeSticker-7f4ced60.a11y.png",
-      "cleanBasename": "HaCardUberThemeSticker-7f4ced60.png",
-      "findings": [],
-      "functionName": "HaCardUberThemeSticker",
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardUberThemeSticker",
-      "rendersDir": "ha-cards-catalog",
-      "sourceFile": "src/androidMain/kotlin/ee/schimke/ha/cards/HaCardsCatalogPreviews.kt",
-      "variant": ""
-    },
-    {
-      "annotatedBasename": "",
-      "cleanBasename": "ImageUrl_Probe_Frame0_image_url_probe_frame_0-1464413f.png",
-      "findings": [],
-      "functionName": "ImageUrl_Probe_Frame0",
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.ImagePreviewsKt.ImageUrl_Probe_Frame0_image-url probe frame=0",
-      "rendersDir": "previews",
-      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ImagePreviews.kt",
-      "variant": ""
-    },
-    {
-      "annotatedBasename": "UberCommon_uber_common_cards-69d5ccb6.a11y.png",
-      "cleanBasename": "UberCommon_uber_common_cards-69d5ccb6.png",
+      "annotatedBasename": "Uber_Lcd_Light_uber_LCD_reflective-cb2651a0.a11y.png",
+      "cleanBasename": "Uber_Lcd_Light_uber_LCD_reflective-cb2651a0.png",
       "findings": [
         {
-          "boundsInScreen": "368,337,605,384",
-          "level": "INFO",
-          "message": "This non-clickable item's speakable text: \"Temperature\" is identical to that of 1 other item(s).",
+          "boundsInScreen": "21,1015,924,1209",
+          "level": "WARNING",
+          "message": "This clickable item's speakable text: \"On, Kitchen\" is identical to that of 1 other item(s).",
           "type": "DuplicateSpeakableTextCheck",
-          "viewDescription": "android.widget.TextView"
+          "viewDescription": "android.view.View"
         }
       ],
-      "functionName": "UberCommon",
+      "functionName": "Uber_Lcd_Light",
       "module": "previews",
-      "previewId": "ee.schimke.ha.previews.UberCommonCardPreviewsKt.UberCommon_uber common cards",
+      "previewId": "ee.schimke.ha.previews.UberThemePreviewsKt.Uber_Lcd_Light_uber_ LCD (reflective)",
       "rendersDir": "previews",
-      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/UberCommonCardPreviews.kt",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/UberThemePreviews.kt",
       "variant": ""
     }
   ],
   "scope": "changed-previews",
   "uncheckedPreviews": [
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardArcMeterSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardBarMeterSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardBatterySticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardButtonSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardConsoleControlsSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardConsoleServiceLabelsSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardEntitiesSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardEntityRowSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardEntityTileSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardGarageDoorSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardGaugeSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardGlanceSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardHeadingSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardIconSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardMeasurementSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardMetricSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardRoundThermostatCardSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardRoundThermostatEcoSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardRoundThermostatSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardStatusChipSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardSurfaceSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardTemplateSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardThermometerChipSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardThermometerShortSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardThermometerSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardThermometerTallSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardThermostatSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardTileSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardToggleSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardUberThemeConsoleSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardWallThermostatSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaDashboardSectionSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.RemoteMaterial3StickersKt.RemoteButtonSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.RemoteMaterial3StickersKt.RemoteCardSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.RemoteMaterial3StickersKt.RemoteSwitchButtonSticker"
-    },
-    {
-      "module": "ha-cards-catalog",
-      "previewId": "ee.schimke.ha.cards.RemoteMaterial3StickersKt.RemoteTextSticker"
-    },
     {
       "module": "previews",
       "previewId": "ee.schimke.ha.previews.AmbientCardPreviewsKt.Ambient_Entities_ClassicLight_ambient \u2014 entities, classic light"
@@ -1357,6 +1180,10 @@
     },
     {
       "module": "previews",
+      "previewId": "ee.schimke.ha.previews.ImagePreviewsKt.ImageUrl_Probe_Frame0_image-url probe frame=0"
+    },
+    {
+      "module": "previews",
       "previewId": "ee.schimke.ha.previews.ImagePreviewsKt.ImageUrl_Probe_Frame1_image-url probe frame=1"
     },
     {
@@ -1845,6 +1672,10 @@
     },
     {
       "module": "previews",
+      "previewId": "ee.schimke.ha.previews.UberCommonCardPreviewsKt.UberCommon_uber common cards"
+    },
+    {
+      "module": "previews",
       "previewId": "ee.schimke.ha.previews.UberEverydayTextPreviewsKt.UberEverydayText_uber text cards"
     },
     {
@@ -1894,10 +1725,6 @@
     {
       "module": "previews",
       "previewId": "ee.schimke.ha.previews.UberThemePreviewsKt.Uber_Lcd_Dark_uber_ LCD (Indiglo backlight)"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.UberThemePreviewsKt.Uber_Lcd_Light_uber_ LCD (reflective)"
     },
     {
       "module": "previews",
