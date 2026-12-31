@@ -1,20 +1,523 @@
 {
   "entries": [
     {
-      "annotatedBasename": "Uber_Lcd_Light_uber_LCD_reflective-cb2651a0.a11y.png",
-      "cleanBasename": "Uber_Lcd_Light_uber_LCD_reflective-cb2651a0.png",
+      "annotatedBasename": "Screen_Settings_CardStyles_settings_card_styles-f2e3d1b3.a11y.png",
+      "cleanBasename": "Screen_Settings_CardStyles_settings_card_styles-f2e3d1b3.png",
+      "findings": [],
+      "functionName": "Screen_Settings_CardStyles",
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Settings_CardStyles_settings \u00b7 card styles",
+      "rendersDir": "app",
+      "sourceFile": "src/main/kotlin/ee/schimke/terrazzo/previews/ScreenPreviews.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "HaCardUberThemeIkeaSticker-46628208.a11y.png",
+      "cleanBasename": "HaCardUberThemeIkeaSticker-46628208.png",
+      "findings": [],
+      "functionName": "HaCardUberThemeIkeaSticker",
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardUberThemeIkeaSticker",
+      "rendersDir": "ha-cards-catalog",
+      "sourceFile": "src/androidMain/kotlin/ee/schimke/ha/cards/HaCardsCatalogPreviews.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "Ambient_Tile_Expressive_ambient_tile_brightness_expressive-057c7cf7.a11y.png",
+      "cleanBasename": "Ambient_Tile_Expressive_ambient_tile_brightness_expressive-057c7cf7.png",
+      "findings": [],
+      "functionName": "Ambient_Tile_Expressive",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.AmbientCardPreviewsKt.Ambient_Tile_Expressive_ambient \u2014 tile brightness, expressive",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/AmbientCardPreviews.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "BambuPrintStatus_Expressive_bambu_print_status_expressive-2277916c.a11y.png",
+      "cleanBasename": "BambuPrintStatus_Expressive_bambu_print_status_expressive-2277916c.png",
+      "findings": [],
+      "functionName": "BambuPrintStatus_Expressive",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.CardPreviewsKt.BambuPrintStatus_Expressive_bambu print-status (expressive)",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CardPreviews.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "CommunityDials_Minimalist_community_dials_Minimalist-2a953f64.a11y.png",
+      "cleanBasename": "CommunityDials_Minimalist_community_dials_Minimalist-2a953f64.png",
       "findings": [
         {
-          "boundsInScreen": "21,1015,924,1209",
+          "boundsInScreen": "331,603,457,729",
+          "level": "WARNING",
+          "message": "This clickable item's speakable text: \"Decrease\" is identical to that of 1 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.view.View"
+        },
+        {
+          "boundsInScreen": "489,603,615,729",
+          "level": "WARNING",
+          "message": "This clickable item's speakable text: \"Increase\" is identical to that of 1 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.view.View"
+        }
+      ],
+      "functionName": "CommunityDials_Minimalist",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.CommunityDials_Minimalist_community dials_ Minimalist",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CommunityFamilyPreviews.kt",
+      "variant": "spec:width=360dp,height=600dp,dpi=160"
+    },
+    {
+      "annotatedBasename": "CommunityDials_Mushroom_community_dials_Mushroom-f991c13c.a11y.png",
+      "cleanBasename": "CommunityDials_Mushroom_community_dials_Mushroom-f991c13c.png",
+      "findings": [
+        {
+          "boundsInScreen": "331,599,457,725",
+          "level": "WARNING",
+          "message": "This clickable item's speakable text: \"Decrease\" is identical to that of 1 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.view.View"
+        },
+        {
+          "boundsInScreen": "489,599,615,725",
+          "level": "WARNING",
+          "message": "This clickable item's speakable text: \"Increase\" is identical to that of 1 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.view.View"
+        }
+      ],
+      "functionName": "CommunityDials_Mushroom",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.CommunityDials_Mushroom_community dials_ Mushroom",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CommunityFamilyPreviews.kt",
+      "variant": "spec:width=360dp,height=600dp,dpi=160"
+    },
+    {
+      "annotatedBasename": "CommunityDials_Noctis_community_dials_Noctis-44b48204.a11y.png",
+      "cleanBasename": "CommunityDials_Noctis_community_dials_Noctis-44b48204.png",
+      "findings": [
+        {
+          "boundsInScreen": "331,601,457,727",
+          "level": "WARNING",
+          "message": "This clickable item's speakable text: \"Decrease\" is identical to that of 1 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.view.View"
+        },
+        {
+          "boundsInScreen": "489,601,615,727",
+          "level": "WARNING",
+          "message": "This clickable item's speakable text: \"Increase\" is identical to that of 1 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.view.View"
+        }
+      ],
+      "functionName": "CommunityDials_Noctis",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.CommunityDials_Noctis_community dials_ Noctis",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CommunityFamilyPreviews.kt",
+      "variant": "spec:width=360dp,height=600dp,dpi=160"
+    },
+    {
+      "annotatedBasename": "CommunityLight_Minimalist_community_light_Minimalist-cb7ff56d.a11y.png",
+      "cleanBasename": "CommunityLight_Minimalist_community_light_Minimalist-cb7ff56d.png",
+      "findings": [],
+      "functionName": "CommunityLight_Minimalist",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.CommunityLight_Minimalist_community light_ Minimalist",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CommunityFamilyPreviews.kt",
+      "variant": "spec:width=360dp,height=320dp,dpi=160"
+    },
+    {
+      "annotatedBasename": "CommunityLight_Mushroom_community_light_Mushroom-1696d5f2.a11y.png",
+      "cleanBasename": "CommunityLight_Mushroom_community_light_Mushroom-1696d5f2.png",
+      "findings": [],
+      "functionName": "CommunityLight_Mushroom",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.CommunityLight_Mushroom_community light_ Mushroom",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CommunityFamilyPreviews.kt",
+      "variant": "spec:width=360dp,height=320dp,dpi=160"
+    },
+    {
+      "annotatedBasename": "CommunityLight_Noctis_community_light_Noctis-54c58b65.a11y.png",
+      "cleanBasename": "CommunityLight_Noctis_community_light_Noctis-54c58b65.png",
+      "findings": [],
+      "functionName": "CommunityLight_Noctis",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.CommunityLight_Noctis_community light_ Noctis",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CommunityFamilyPreviews.kt",
+      "variant": "spec:width=360dp,height=320dp,dpi=160"
+    },
+    {
+      "annotatedBasename": "Community_Minimalist_Dark_community_Minimalist_dark-c805b28a.a11y.png",
+      "cleanBasename": "Community_Minimalist_Dark_community_Minimalist_dark-c805b28a.png",
+      "findings": [
+        {
+          "boundsInScreen": "21,1019,924,1167",
           "level": "WARNING",
           "message": "This clickable item's speakable text: \"On, Kitchen\" is identical to that of 1 other item(s).",
           "type": "DuplicateSpeakableTextCheck",
           "viewDescription": "android.view.View"
         }
       ],
-      "functionName": "Uber_Lcd_Light",
+      "functionName": "Community_Minimalist_Dark",
       "module": "previews",
-      "previewId": "ee.schimke.ha.previews.UberThemePreviewsKt.Uber_Lcd_Light_uber_ LCD (reflective)",
+      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.Community_Minimalist_Dark_community_ Minimalist (dark)",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CommunityFamilyPreviews.kt",
+      "variant": "spec:width=360dp,height=680dp,dpi=160"
+    },
+    {
+      "annotatedBasename": "Community_Minimalist_Light_community_Minimalist_light-69dcff69.a11y.png",
+      "cleanBasename": "Community_Minimalist_Light_community_Minimalist_light-69dcff69.png",
+      "findings": [
+        {
+          "boundsInScreen": "21,1019,924,1167",
+          "level": "WARNING",
+          "message": "This clickable item's speakable text: \"On, Kitchen\" is identical to that of 1 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.view.View"
+        }
+      ],
+      "functionName": "Community_Minimalist_Light",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.Community_Minimalist_Light_community_ Minimalist (light)",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CommunityFamilyPreviews.kt",
+      "variant": "spec:width=360dp,height=680dp,dpi=160"
+    },
+    {
+      "annotatedBasename": "Community_Mushroom_Dark_community_Mushroom_dark-f93689c4.a11y.png",
+      "cleanBasename": "Community_Mushroom_Dark_community_Mushroom_dark-f93689c4.png",
+      "findings": [],
+      "functionName": "Community_Mushroom_Dark",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.Community_Mushroom_Dark_community_ Mushroom (dark)",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CommunityFamilyPreviews.kt",
+      "variant": "spec:width=360dp,height=680dp,dpi=160"
+    },
+    {
+      "annotatedBasename": "Community_Mushroom_Light_community_Mushroom_light-c68b159f.a11y.png",
+      "cleanBasename": "Community_Mushroom_Light_community_Mushroom_light-c68b159f.png",
+      "findings": [],
+      "functionName": "Community_Mushroom_Light",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.Community_Mushroom_Light_community_ Mushroom (light)",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CommunityFamilyPreviews.kt",
+      "variant": "spec:width=360dp,height=680dp,dpi=160"
+    },
+    {
+      "annotatedBasename": "Community_Noctis_Dark_community_Noctis_dark-33afff48.a11y.png",
+      "cleanBasename": "Community_Noctis_Dark_community_Noctis_dark-33afff48.png",
+      "findings": [],
+      "functionName": "Community_Noctis_Dark",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.Community_Noctis_Dark_community_ Noctis (dark)",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CommunityFamilyPreviews.kt",
+      "variant": "spec:width=360dp,height=680dp,dpi=160"
+    },
+    {
+      "annotatedBasename": "Community_Noctis_Light_community_Noctis_light-f9d1851e.a11y.png",
+      "cleanBasename": "Community_Noctis_Light_community_Noctis_light-f9d1851e.png",
+      "findings": [],
+      "functionName": "Community_Noctis_Light",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.Community_Noctis_Light_community_ Noctis (light)",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/CommunityFamilyPreviews.kt",
+      "variant": "spec:width=360dp,height=680dp,dpi=160"
+    },
+    {
+      "annotatedBasename": "GarageDoorControlsMaterial3Preview_Garage_door_Material_3-5690c225.a11y.png",
+      "cleanBasename": "GarageDoorControlsMaterial3Preview_Garage_door_Material_3-5690c225.png",
+      "findings": [
+        {
+          "boundsInScreen": "313,86,417,126",
+          "level": "INFO",
+          "message": "This non-clickable item's speakable text: \"Closed\" is identical to that of 1 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.widget.TextView"
+        }
+      ],
+      "functionName": "GarageDoorControlsMaterial3Preview",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.GarageDoorControlsMaterial3Preview_Garage door \u00b7 Material 3",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/DevicePackPreviews.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "Kit_DialsSoft_kit_dials_across_themes_soft-57083dfd.a11y.png",
+      "cleanBasename": "Kit_DialsSoft_kit_dials_across_themes_soft-57083dfd.png",
+      "findings": [
+        {
+          "boundsInScreen": "129,303,344,395",
+          "level": "INFO",
+          "message": "This non-clickable item's speakable text: \"21.4\u00b0C\" is identical to that of 3 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.widget.TextView"
+        },
+        {
+          "boundsInScreen": "152,400,322,443",
+          "level": "INFO",
+          "message": "This non-clickable item's speakable text: \"Set to 22\u00b0C\" is identical to that of 3 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.widget.TextView"
+        },
+        {
+          "boundsInScreen": "94,596,220,722",
+          "level": "WARNING",
+          "message": "This clickable item's speakable text: \"Decrease\" is identical to that of 3 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.view.View"
+        },
+        {
+          "boundsInScreen": "175,255,299,298",
+          "level": "INFO",
+          "message": "This non-clickable item's speakable text: \"Heating\" is identical to that of 3 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.widget.TextView"
+        },
+        {
+          "boundsInScreen": "118,48,355,101",
+          "level": "INFO",
+          "message": "This non-clickable item's speakable text: \"Living Room\" is identical to that of 3 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.widget.TextView"
+        },
+        {
+          "boundsInScreen": "252,596,378,722",
+          "level": "WARNING",
+          "message": "This clickable item's speakable text: \"Increase\" is identical to that of 3 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.view.View"
+        }
+      ],
+      "functionName": "Kit_DialsSoft",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_DialsSoft_kit_ dials across themes (soft)",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ThemeKitPreviews.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "Kit_EvDash_Dark_kit_EV_Dash_dark-6ccd7c2a.a11y.png",
+      "cleanBasename": "Kit_EvDash_Dark_kit_EV_Dash_dark-6ccd7c2a.png",
+      "findings": [
+        {
+          "boundsInScreen": "137,163,247,204",
+          "level": "INFO",
+          "message": "This non-clickable item's speakable text: \"Locked\" is identical to that of 1 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.widget.TextView"
+        }
+      ],
+      "functionName": "Kit_EvDash_Dark",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_EvDash_Dark_kit_ EV Dash (dark)",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ThemeKitPreviews.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "Kit_EvDash_Light_kit_EV_Dash_light-6a3f93a1.a11y.png",
+      "cleanBasename": "Kit_EvDash_Light_kit_EV_Dash_light-6a3f93a1.png",
+      "findings": [
+        {
+          "boundsInScreen": "137,163,247,204",
+          "level": "INFO",
+          "message": "This non-clickable item's speakable text: \"Locked\" is identical to that of 1 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.widget.TextView"
+        }
+      ],
+      "functionName": "Kit_EvDash_Light",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_EvDash_Light_kit_ EV Dash (light)",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ThemeKitPreviews.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "Kit_RuggedDigital_Dark_kit_Rugged_Digital_dark-475e61b1.a11y.png",
+      "cleanBasename": "Kit_RuggedDigital_Dark_kit_Rugged_Digital_dark-475e61b1.png",
+      "findings": [
+        {
+          "boundsInScreen": "53,699,893,825",
+          "level": "WARNING",
+          "message": "This clickable item's speakable text: \"On, Kitchen\" is identical to that of 1 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.widget.TextView"
+        },
+        {
+          "boundsInScreen": "137,167,248,212",
+          "level": "INFO",
+          "message": "This non-clickable item's speakable text: \"Locked\" is identical to that of 1 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.widget.TextView"
+        }
+      ],
+      "functionName": "Kit_RuggedDigital_Dark",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_RuggedDigital_Dark_kit_ Rugged Digital (dark)",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ThemeKitPreviews.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "Kit_RuggedDigital_Light_kit_Rugged_Digital_light-96c04b1e.a11y.png",
+      "cleanBasename": "Kit_RuggedDigital_Light_kit_Rugged_Digital_light-96c04b1e.png",
+      "findings": [
+        {
+          "boundsInScreen": "53,699,893,825",
+          "level": "WARNING",
+          "message": "This clickable item's speakable text: \"On, Kitchen\" is identical to that of 1 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.widget.TextView"
+        },
+        {
+          "boundsInScreen": "137,167,248,212",
+          "level": "INFO",
+          "message": "This non-clickable item's speakable text: \"Locked\" is identical to that of 1 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.widget.TextView"
+        }
+      ],
+      "functionName": "Kit_RuggedDigital_Light",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_RuggedDigital_Light_kit_ Rugged Digital (light)",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ThemeKitPreviews.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "Kit_RuggedDigital_Watch_Dark_kit_Rugged_Digital_watch_dark-ade14a60.a11y.png",
+      "cleanBasename": "Kit_RuggedDigital_Watch_Dark_kit_Rugged_Digital_watch_dark-ade14a60.png",
+      "findings": [],
+      "functionName": "Kit_RuggedDigital_Watch_Dark",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_RuggedDigital_Watch_Dark_kit_ Rugged Digital watch (dark)",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ThemeKitPreviews.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "Kit_RuggedDigital_Watch_Light_kit_Rugged_Digital_watch_light-23b21c87.a11y.png",
+      "cleanBasename": "Kit_RuggedDigital_Watch_Light_kit_Rugged_Digital_watch_light-23b21c87.png",
+      "findings": [],
+      "functionName": "Kit_RuggedDigital_Watch_Light",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_RuggedDigital_Watch_Light_kit_ Rugged Digital watch (light)",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/ThemeKitPreviews.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "ThermostatControlsMaterial3Preview_Thermostat_Material_3-983a02a3.a11y.png",
+      "cleanBasename": "ThermostatControlsMaterial3Preview_Thermostat_Material_3-983a02a3.png",
+      "findings": [],
+      "functionName": "ThermostatControlsMaterial3Preview",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.ThermostatControlsMaterial3Preview_Thermostat \u00b7 Material 3",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/DevicePackPreviews.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "Tile_LightBrightness_Expressive_tile_light_brightness_expressive-bc895493.a11y.png",
+      "cleanBasename": "Tile_LightBrightness_Expressive_tile_light_brightness_expressive-bc895493.png",
+      "findings": [],
+      "functionName": "Tile_LightBrightness_Expressive",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.TileCardPreviewsKt.Tile_LightBrightness_Expressive_tile \u2014 light brightness (expressive)",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/TileCardPreviews.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "UberCommon_uber_common_cards-69d5ccb6.a11y.png",
+      "cleanBasename": "UberCommon_uber_common_cards-69d5ccb6.png",
+      "findings": [
+        {
+          "boundsInScreen": "368,337,605,384",
+          "level": "INFO",
+          "message": "This non-clickable item's speakable text: \"Temperature\" is identical to that of 1 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.widget.TextView"
+        }
+      ],
+      "functionName": "UberCommon",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.UberCommonCardPreviewsKt.UberCommon_uber common cards",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/UberCommonCardPreviews.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "UberDials_Expressive_uber_dials_Expressive-bd1608ff.a11y.png",
+      "cleanBasename": "UberDials_Expressive_uber_dials_Expressive-bd1608ff.png",
+      "findings": [
+        {
+          "boundsInScreen": "331,601,457,727",
+          "level": "WARNING",
+          "message": "This clickable item's speakable text: \"Decrease\" is identical to that of 2 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.view.View"
+        },
+        {
+          "boundsInScreen": "489,601,615,727",
+          "level": "WARNING",
+          "message": "This clickable item's speakable text: \"Increase\" is identical to that of 2 other item(s).",
+          "type": "DuplicateSpeakableTextCheck",
+          "viewDescription": "android.view.View"
+        }
+      ],
+      "functionName": "UberDials_Expressive",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.UberThemeSheetsKt.UberDials_Expressive_uber dials_ Expressive",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/UberThemeSheets.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "UberEverydayText_uber_text_cards-1a7faf6d.a11y.png",
+      "cleanBasename": "UberEverydayText_uber_text_cards-1a7faf6d.png",
+      "findings": [],
+      "functionName": "UberEverydayText",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.UberEverydayTextPreviewsKt.UberEverydayText_uber text cards",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/UberEverydayTextPreviews.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "Uber_Expressive_Dark_uber_Material_3_Expressive_dark-c2119956.a11y.png",
+      "cleanBasename": "Uber_Expressive_Dark_uber_Material_3_Expressive_dark-c2119956.png",
+      "findings": [],
+      "functionName": "Uber_Expressive_Dark",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.UberThemePreviewsKt.Uber_Expressive_Dark_uber_ Material 3 Expressive (dark)",
+      "rendersDir": "previews",
+      "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/UberThemePreviews.kt",
+      "variant": ""
+    },
+    {
+      "annotatedBasename": "Uber_Expressive_Light_uber_Material_3_Expressive_light-900b0841.a11y.png",
+      "cleanBasename": "Uber_Expressive_Light_uber_Material_3_Expressive_light-900b0841.png",
+      "findings": [],
+      "functionName": "Uber_Expressive_Light",
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.UberThemePreviewsKt.Uber_Expressive_Light_uber_ Material 3 Expressive (light)",
       "rendersDir": "previews",
       "sourceFile": "src/main/kotlin/ee/schimke/ha/previews/UberThemePreviews.kt",
       "variant": ""
@@ -23,16 +526,444 @@
   "scope": "changed-previews",
   "uncheckedPreviews": [
     {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.CardDebugPreviewsKt.DataGridOverlayPreview_Data grid overlay"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Play_Phone_01_HomeLight_play \u00b7 phone \u00b7 home (light)"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Play_Phone_02_HomeDark_play \u00b7 phone \u00b7 home (dark)"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Play_Phone_03_Discovery_play \u00b7 phone \u00b7 discovery"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Play_Phone_04_Picker_play \u00b7 phone \u00b7 picker"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Play_Phone_05_WatchCards_play \u00b7 phone \u00b7 watch cards"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Play_Tablet10_01_Home_play \u00b7 10-inch \u00b7 home"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Play_Tablet7_01_Home_play \u00b7 7-inch \u00b7 home"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_CardActions_CardStyle_card actions \u00b7 card style"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_CardActions_Placed_card actions \u00b7 placed"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_CardActions_card actions"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_CardDisabled_card disabled"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_CardHistory_ThemeStyle_card history \u00b7 theme"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_CardHistory_Thermostat_card history \u00b7 thermostat"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_CardHistory_card history"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_CardStyle_Skins_card style \u00b7 skins"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_CardStyle_card style"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardEditor_Selected_dashboard editor \u00b7 card selected"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardEditor_dashboard editor"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardPicker_ThemeStyle_dashboard picker \u00b7 theme"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardPicker_dashboard picker"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardSelection_Settings_dashboard selection \u00b7 settings"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardSelection_Signin_dashboard selection \u00b7 signin"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardSelection_ThemeStyle_dashboard selection \u00b7 theme"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardTopBar_Agent_top bar \u00b7 360dp \u00b7 chat agent"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardTopBar_Connecting_top bar \u00b7 360dp \u00b7 connecting"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardTopBar_Failed_top bar \u00b7 360dp \u00b7 failed"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardTopBar_LongTitle_top bar \u00b7 360dp \u00b7 long title"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardTopBar_Narrow_top bar \u00b7 360dp \u00b7 switcher"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardTopBar_Phone_top bar \u00b7 412dp \u00b7 switcher"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardTopBar_SingleReadOnly_top bar \u00b7 360dp \u00b7 single dashboard, read only"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardTopBar_WidgetWithoutDesign_top bar \u00b7 360dp \u00b7 widget without its design"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardView_PhoneLandscapeMedium_dashboard view \u00b7 phone landscape medium"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardView_SectionTabs_dashboard view \u00b7 section tabs"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardView_ThemeStyle_dashboard \u00b7 theme"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_DashboardView_dashboard view"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Discovery_SignInAgain_discovery \u00b7 sign in again"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Discovery_ThemeStyle_discovery \u00b7 theme"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Discovery_discovery"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Logs_Dark_logs \u00b7 dark"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Logs_Empty_logs \u00b7 empty"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Logs_logs"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_ManagePinned_Empty_manage pinned \u00b7 empty"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_ManagePinned_manage pinned"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_MoreInfo_LightControls_more info \u00b7 light controls"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_MoreInfo_Light_more info \u00b7 light history"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_MoreInfo_Numeric_CardStyle_more info \u00b7 numeric \u00b7 card style"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_MoreInfo_Numeric_ThemeStyle_more info \u00b7 numeric \u00b7 theme"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_MoreInfo_Numeric_more info \u00b7 numeric"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_MoreInfo_OnOff_CardStyle_more info \u00b7 on_off \u00b7 card style"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_MoreInfo_OnOff_Dark_more info \u00b7 on_off \u00b7 dark"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_MoreInfo_OnOff_more info \u00b7 on_off"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_MoreInfo_ThermostatControls_more info \u00b7 thermostat controls"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_MoreInfo_Thermostat_CardStyle_more info \u00b7 thermostat history \u00b7 card style"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_MoreInfo_Thermostat_more info \u00b7 thermostat history"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_OfflineBanner_offline banner \u00b7 360dp"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Settings_AppTheme_settings \u00b7 app theme"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Settings_Assistants_settings \u00b7 assistants"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Settings_CardStylesToInstall_settings \u00b7 card styles to install"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Settings_ClassicPalettes_settings \u00b7 classic palettes"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Settings_PublicAddress_settings \u00b7 public address"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Settings_ThemeStyle_settings \u00b7 theme"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Settings_UsageSharing_settings \u00b7 usage sharing"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Settings_settings"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_SyncDiagnostics_sync diagnostics"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_WidgetDesignNotice_widget editor \u00b7 design not showing"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Widgets_DesignNotShowing_widgets \u00b7 design not showing"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Widgets_Installed_widgets \u00b7 installed"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Widgets_ThemeStyle_widgets \u00b7 theme"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Widgets_Watch_widgets \u00b7 watch"
+    },
+    {
+      "module": "app",
+      "previewId": "ee.schimke.terrazzo.previews.ScreenPreviewsKt.Screen_Widgets_widgets"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardArcMeterSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardBarMeterSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardBatterySticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardButtonSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardConsoleControlsSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardConsoleServiceLabelsSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardEntitiesSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardEntityRowSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardEntityTileSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardGarageDoorSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardGaugeSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardGlanceSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardHeadingSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardIconSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardMeasurementSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardMetricSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardRoundThermostatCardSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardRoundThermostatEcoSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardRoundThermostatSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardStatusChipSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardSurfaceSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardTemplateSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardThermometerChipSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardThermometerShortSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardThermometerSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardThermometerTallSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardThermostatSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardTileSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardToggleSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardUberThemeConsoleSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardUberThemeSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardWallThermostatSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaDashboardSectionSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.RemoteMaterial3StickersKt.RemoteButtonSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.RemoteMaterial3StickersKt.RemoteCardSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.RemoteMaterial3StickersKt.RemoteSwitchButtonSticker"
+    },
+    {
+      "module": "ha-cards-catalog",
+      "previewId": "ee.schimke.ha.cards.RemoteMaterial3StickersKt.RemoteTextSticker"
+    },
+    {
       "module": "previews",
       "previewId": "ee.schimke.ha.previews.AmbientCardPreviewsKt.Ambient_Entities_ClassicLight_ambient \u2014 entities, classic light"
     },
     {
       "module": "previews",
       "previewId": "ee.schimke.ha.previews.AmbientCardPreviewsKt.Ambient_Tile_ClassicLight_ambient \u2014 tile, classic light"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.AmbientCardPreviewsKt.Ambient_Tile_Expressive_ambient \u2014 tile brightness, expressive"
     },
     {
       "module": "previews",
@@ -233,10 +1164,6 @@
     {
       "module": "previews",
       "previewId": "ee.schimke.ha.previews.CardPreviewsKt.BambuPrintStatus_Dark_bambu print-status (dark)"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.CardPreviewsKt.BambuPrintStatus_Expressive_bambu print-status (expressive)"
     },
     {
       "module": "previews",
@@ -708,18 +1635,6 @@
     },
     {
       "module": "previews",
-      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.CommunityDials_Minimalist_community dials_ Minimalist"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.CommunityDials_Mushroom_community dials_ Mushroom"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.CommunityDials_Noctis_community dials_ Noctis"
-    },
-    {
-      "module": "previews",
       "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.CommunityDials_Obsidian_community dials_ Obsidian"
     },
     {
@@ -745,18 +1660,6 @@
     {
       "module": "previews",
       "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.CommunityLight_Lcars_community light_ Lcars"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.CommunityLight_Minimalist_community light_ Minimalist"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.CommunityLight_Mushroom_community light_ Mushroom"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.CommunityLight_Noctis_community light_ Noctis"
     },
     {
       "module": "previews",
@@ -849,30 +1752,6 @@
     {
       "module": "previews",
       "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.Community_Lcars_Light_community_ Lcars (light)"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.Community_Minimalist_Dark_community_ Minimalist (dark)"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.Community_Minimalist_Light_community_ Minimalist (light)"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.Community_Mushroom_Dark_community_ Mushroom (dark)"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.Community_Mushroom_Light_community_ Mushroom (light)"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.Community_Noctis_Dark_community_ Noctis (dark)"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.CommunityFamilyPreviewsKt.Community_Noctis_Light_community_ Noctis (light)"
     },
     {
       "module": "previews",
@@ -1016,10 +1895,6 @@
     },
     {
       "module": "previews",
-      "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.GarageDoorControlsMaterial3Preview_Garage door \u00b7 Material 3"
-    },
-    {
-      "module": "previews",
       "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.GarageDoorControlsOverlayPreview_Garage door \u00b7 Overlay"
     },
     {
@@ -1041,10 +1916,6 @@
     {
       "module": "previews",
       "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.ThermostatAlertPreview_Thermostat \u00b7 Alert"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.DevicePackPreviewsKt.ThermostatControlsMaterial3Preview_Thermostat \u00b7 Material 3"
     },
     {
       "module": "previews",
@@ -1356,10 +2227,6 @@
     },
     {
       "module": "previews",
-      "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_DialsSoft_kit_ dials across themes (soft)"
-    },
-    {
-      "module": "previews",
       "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_Dials_kit_ dials across themes"
     },
     {
@@ -1369,14 +2236,6 @@
     {
       "module": "previews",
       "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_Engineered_Light_kit_ Engineered (light)"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_EvDash_Dark_kit_ EV Dash (dark)"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_EvDash_Light_kit_ EV Dash (light)"
     },
     {
       "module": "previews",
@@ -1393,22 +2252,6 @@
     {
       "module": "previews",
       "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_MediaKeys_kit_ media keys across themes"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_RuggedDigital_Dark_kit_ Rugged Digital (dark)"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_RuggedDigital_Light_kit_ Rugged Digital (light)"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_RuggedDigital_Watch_Dark_kit_ Rugged Digital watch (dark)"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.ThemeKitPreviewsKt.Kit_RuggedDigital_Watch_Light_kit_ Rugged Digital watch (light)"
     },
     {
       "module": "previews",
@@ -1612,10 +2455,6 @@
     },
     {
       "module": "previews",
-      "previewId": "ee.schimke.ha.previews.TileCardPreviewsKt.Tile_LightBrightness_Expressive_tile \u2014 light brightness (expressive)"
-    },
-    {
-      "module": "previews",
       "previewId": "ee.schimke.ha.previews.TileCardPreviewsKt.Tile_LightOn_Dark_tile \u2014 light on (dark)"
     },
     {
@@ -1672,14 +2511,6 @@
     },
     {
       "module": "previews",
-      "previewId": "ee.schimke.ha.previews.UberCommonCardPreviewsKt.UberCommon_uber common cards"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.UberEverydayTextPreviewsKt.UberEverydayText_uber text cards"
-    },
-    {
-      "module": "previews",
       "previewId": "ee.schimke.ha.previews.UberThemePreviewsKt.Uber_Braun_Dark_uber_ Braun (dark)"
     },
     {
@@ -1700,14 +2531,6 @@
     },
     {
       "module": "previews",
-      "previewId": "ee.schimke.ha.previews.UberThemePreviewsKt.Uber_Expressive_Dark_uber_ Material 3 Expressive (dark)"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.UberThemePreviewsKt.Uber_Expressive_Light_uber_ Material 3 Expressive (light)"
-    },
-    {
-      "module": "previews",
       "previewId": "ee.schimke.ha.previews.UberThemePreviewsKt.Uber_HomeAssistant_Dark_uber_ Home Assistant (dark)"
     },
     {
@@ -1725,6 +2548,10 @@
     {
       "module": "previews",
       "previewId": "ee.schimke.ha.previews.UberThemePreviewsKt.Uber_Lcd_Dark_uber_ LCD (Indiglo backlight)"
+    },
+    {
+      "module": "previews",
+      "previewId": "ee.schimke.ha.previews.UberThemePreviewsKt.Uber_Lcd_Light_uber_ LCD (reflective)"
     },
     {
       "module": "previews",
@@ -1789,10 +2616,6 @@
     {
       "module": "previews",
       "previewId": "ee.schimke.ha.previews.UberThemeSheetsKt.UberDials_Console_uber dials_ Console"
-    },
-    {
-      "module": "previews",
-      "previewId": "ee.schimke.ha.previews.UberThemeSheetsKt.UberDials_Expressive_uber dials_ Expressive"
     },
     {
       "module": "previews",
