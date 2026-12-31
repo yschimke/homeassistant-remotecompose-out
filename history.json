@@ -1,6 +1,6 @@
 {
     "formatVersion": "compose-preview-history/v1",
-    "generatedFrom": "22753c986d17d103630739188a40373e1e540780",
+    "generatedFrom": "0bbccc25f70a17b360c30900304f51f2a37ad418",
     "previews": {
         "app-ui/ee.schimke.terrazzo.desktop.DesktopConnectionPreviewKt.DesktopConnectionPreview": {
             "path": "renders/app-ui/DesktopConnectionPreview-67822f4c.png",
@@ -6424,6 +6424,13 @@
             "path": "renders/ha-cards-catalog/HaCardUberThemeIkeaSticker-46628208.png",
             "versions": [
                 {
+                    "blob": "6441a1754ff31f6095e37da399da0ca7a06eba0e",
+                    "commit": "0bbccc25f70a17b360c30900304f51f2a37ad418",
+                    "date": "2026-12-31T09:50:28Z",
+                    "sourceSha": "c790978c",
+                    "commits": 1
+                },
+                {
                     "blob": "491ca12d4b41925cde3fe774b1c3006d57531d3c",
                     "commit": "22753c986d17d103630739188a40373e1e540780",
                     "date": "2026-12-31T09:42:36Z",
@@ -6466,33 +6473,30 @@
                     "commits": 1
                 }
             ],
-            "observations": 6,
+            "observations": 7,
             "unstable": false,
-            "flapCount": 0
+            "flapCount": 1
         },
         "ha-cards-catalog/ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardUberThemeSticker": {
             "path": "renders/ha-cards-catalog/HaCardUberThemeSticker-7f4ced60.png",
             "versions": [
                 {
+                    "blob": "74057b30528a02fa1a5d65b68282b6daf8c789dd",
+                    "commit": "0bbccc25f70a17b360c30900304f51f2a37ad418",
+                    "date": "2026-12-31T09:50:28Z",
+                    "sourceSha": "c790978c",
+                    "sinceCommit": "3e3cc299c69a612217206fb2779efbf8a04b459a",
+                    "commits": 2,
+                    "occurrences": 2
+                },
+                {
                     "blob": "0acb7585b380176cd3b120e3f92a32179eff680c",
                     "commit": "22753c986d17d103630739188a40373e1e540780",
                     "date": "2026-12-31T09:42:36Z",
                     "sourceSha": "8f0a60ed",
-                    "commits": 1
-                },
-                {
-                    "blob": "74057b30528a02fa1a5d65b68282b6daf8c789dd",
-                    "commit": "3e3cc299c69a612217206fb2779efbf8a04b459a",
-                    "date": "2026-12-30T20:33:30Z",
-                    "sourceSha": "7c7d6f89",
-                    "commits": 1
-                },
-                {
-                    "blob": "0acb7585b380176cd3b120e3f92a32179eff680c",
-                    "commit": "cbeeb3b954a60fe8e85b20d27709097851e3d194",
-                    "date": "2026-12-30T19:55:54Z",
-                    "sourceSha": "45b2a6b4",
-                    "commits": 1
+                    "sinceCommit": "cbeeb3b954a60fe8e85b20d27709097851e3d194",
+                    "commits": 2,
+                    "occurrences": 2
                 },
                 {
                     "blob": "685ef39cf9573d220c90d8738352885426e7812d",
@@ -6502,9 +6506,9 @@
                     "commits": 1
                 }
             ],
-            "observations": 4,
-            "unstable": false,
-            "flapCount": 1
+            "observations": 5,
+            "unstable": true,
+            "flapCount": 2
         },
         "ha-cards-catalog/ee.schimke.ha.cards.HaCardsCatalogPreviewsKt.HaCardWallThermostatSticker": {
             "path": "renders/ha-cards-catalog/HaCardWallThermostatSticker-a938a2eb.png",
@@ -14706,6 +14710,15 @@
             "path": "renders/previews/ImageUrl_Probe_Frame0_image_url_probe_frame_0-1464413f.png",
             "versions": [
                 {
+                    "blob": "1213b875b15516a04b357abaef934f0cb682cb86",
+                    "commit": "0bbccc25f70a17b360c30900304f51f2a37ad418",
+                    "date": "2026-12-31T09:50:28Z",
+                    "sourceSha": "c790978c",
+                    "sinceCommit": "6ac8107c5a2627d0431c4de7ec7b5e17db92730c",
+                    "commits": 14,
+                    "occurrences": 14
+                },
+                {
                     "blob": "56eecb826be5007572fac897aaf9baba24b9b31f",
                     "commit": "693ab73488d217564673fa2cc0ae9f6b01b304d0",
                     "date": "2026-12-24T17:24:09Z",
@@ -14713,20 +14726,11 @@
                     "sinceCommit": "cd26e3f47f349ca9685d3b6eb431e7d866f6aa70",
                     "commits": 14,
                     "occurrences": 14
-                },
-                {
-                    "blob": "1213b875b15516a04b357abaef934f0cb682cb86",
-                    "commit": "b5d0a55ff24debc81b5a1555e6d2235e607d9fc8",
-                    "date": "2026-12-23T15:19:25Z",
-                    "sourceSha": "a0c7a132",
-                    "sinceCommit": "6ac8107c5a2627d0431c4de7ec7b5e17db92730c",
-                    "commits": 13,
-                    "occurrences": 13
                 }
             ],
-            "observations": 27,
+            "observations": 28,
             "unstable": true,
-            "flapCount": 25
+            "flapCount": 26
         },
         "previews/ee.schimke.ha.previews.ImagePreviewsKt.ImageUrl_Probe_Frame1_image-url probe frame=1": {
             "path": "renders/previews/ImageUrl_Probe_Frame1_image_url_probe_frame_1-97608c2e.png",
