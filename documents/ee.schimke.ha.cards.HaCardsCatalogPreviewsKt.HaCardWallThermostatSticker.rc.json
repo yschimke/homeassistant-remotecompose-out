@@ -48,35 +48,35 @@
         },
         {
             "type": "NamedVariable",
-            "varId": 64,
+            "varId": 62,
             "varName": "USER:climate.hallway.target_temperature",
             "varType": "FLOAT_TYPE"
         },
         {
             "type": "FloatConstant",
-            "id": 64,
+            "id": 62,
             "value": 21.0
         },
         {
             "type": "NamedVariable",
-            "varId": 76,
+            "varId": 72,
             "varName": "USER:climate.hallway.state",
             "varType": "STRING_TYPE"
         },
         {
             "type": "TextData",
-            "textId": 76,
+            "textId": 72,
             "text": "Heat"
         },
         {
             "type": "NamedVariable",
-            "varId": 86,
+            "varId": 82,
             "varName": "USER:climate.hallway.is_on",
             "varType": "INT_TYPE"
         },
         {
             "type": "IntegerConstant",
-            "id": 86,
+            "id": 82,
             "value": 1
         },
         {
@@ -374,7 +374,7 @@
                                                 },
                                                 {
                                                     "type": "IdListData",
-                                                    "id": 55,
+                                                    "id": 2097194,
                                                     "ids": [
                                                         "[I@3246fb96"
                                                     ]
@@ -384,7 +384,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 56,
+                                                    "id": 55,
                                                     "srcValues": [
                                                         0.05,
                                                         "@51",
@@ -397,27 +397,27 @@
                                                 },
                                                 {
                                                     "type": "TextLookupInt",
-                                                    "textId": 57,
-                                                    "dataSetId": 55,
+                                                    "textId": 56,
+                                                    "dataSetId": 2097194,
                                                     "indexId": [
-                                                        56.0,
-                                                        56.0
+                                                        55.0,
+                                                        55.0
                                                     ]
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 58,
+                                                    "textId": 57,
                                                     "text": "°C"
                                                 },
                                                 {
                                                     "type": "TextMerge",
-                                                    "id": 59,
-                                                    "leftId": 57,
-                                                    "rightId": 58
+                                                    "id": 58,
+                                                    "leftId": 56,
+                                                    "rightId": 57
                                                 },
                                                 {
                                                     "type": "IdListData",
-                                                    "id": 60,
+                                                    "id": 2097195,
                                                     "ids": [
                                                         "[I@2e222612"
                                                     ]
@@ -427,7 +427,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 61,
+                                                    "id": 59,
                                                     "srcValues": [
                                                         "@51",
                                                         -1000.0,
@@ -437,11 +437,11 @@
                                                 },
                                                 {
                                                     "type": "TextLookupInt",
-                                                    "textId": 62,
-                                                    "dataSetId": 60,
+                                                    "textId": 60,
+                                                    "dataSetId": 2097195,
                                                     "indexId": [
-                                                        61.0,
-                                                        61.0
+                                                        59.0,
+                                                        59.0
                                                     ]
                                                 },
                                                 {
@@ -550,7 +550,7 @@
                                                     "paddingRight": 0.0,
                                                     "paddingTop": 0.0,
                                                     "paddingBottom": 0.0,
-                                                    "textId": 62,
+                                                    "textId": 60,
                                                     "flags": 0,
                                                     "color": "0xff1e2a1e",
                                                     "fontSize": [
@@ -576,15 +576,15 @@
                                                     "list": [
                                                         {
                                                             "type": "TextData",
-                                                            "textId": 63,
+                                                            "textId": 61,
                                                             "text": "Set "
                                                         },
                                                         {
                                                             "type": "TextFromFloat",
-                                                            "textId": 65,
+                                                            "textId": 63,
                                                             "value": [
-                                                                "@64",
-                                                                "@64"
+                                                                "@62",
+                                                                "@62"
                                                             ],
                                                             "digitsBefore": 255,
                                                             "digitsAfter": 1,
@@ -595,19 +595,19 @@
                                                                 "EXPRESSION"
                                                             ],
                                                             "type": "FloatExpression",
-                                                            "id": 66,
+                                                            "id": 64,
                                                             "srcValues": [
-                                                                "@64",
+                                                                "@62",
                                                                 "@3211281"
                                                             ],
                                                             "animation": null
                                                         },
                                                         {
                                                             "type": "TextFromFloat",
-                                                            "textId": 67,
+                                                            "textId": 65,
                                                             "value": [
-                                                                "@66",
-                                                                "@66"
+                                                                "@64",
+                                                                "@64"
                                                             ],
                                                             "digitsBefore": 255,
                                                             "digitsAfter": 0,
@@ -615,7 +615,7 @@
                                                         },
                                                         {
                                                             "type": "IdListData",
-                                                            "id": 68,
+                                                            "id": 2097196,
                                                             "ids": [
                                                                 "[I@61386958"
                                                             ]
@@ -625,11 +625,11 @@
                                                                 "EXPRESSION"
                                                             ],
                                                             "type": "FloatExpression",
-                                                            "id": 69,
+                                                            "id": 66,
                                                             "srcValues": [
                                                                 0.05,
+                                                                "@62",
                                                                 "@64",
-                                                                "@66",
                                                                 "@3211266",
                                                                 "@3211274",
                                                                 "@3211308"
@@ -638,28 +638,28 @@
                                                         },
                                                         {
                                                             "type": "TextLookupInt",
-                                                            "textId": 70,
-                                                            "dataSetId": 68,
+                                                            "textId": 67,
+                                                            "dataSetId": 2097196,
                                                             "indexId": [
-                                                                69.0,
-                                                                69.0
+                                                                66.0,
+                                                                66.0
                                                             ]
                                                         },
                                                         {
                                                             "type": "TextMerge",
-                                                            "id": 71,
-                                                            "leftId": 63,
-                                                            "rightId": 70
+                                                            "id": 68,
+                                                            "leftId": 61,
+                                                            "rightId": 67
                                                         },
                                                         {
                                                             "type": "TextMerge",
-                                                            "id": 72,
-                                                            "leftId": 71,
-                                                            "rightId": 58
+                                                            "id": 69,
+                                                            "leftId": 68,
+                                                            "rightId": 57
                                                         },
                                                         {
                                                             "type": "IdListData",
-                                                            "id": 73,
+                                                            "id": 2097197,
                                                             "ids": [
                                                                 "[I@73ee04c8"
                                                             ]
@@ -669,9 +669,9 @@
                                                                 "EXPRESSION"
                                                             ],
                                                             "type": "FloatExpression",
-                                                            "id": 74,
+                                                            "id": 70,
                                                             "srcValues": [
-                                                                "@64",
+                                                                "@62",
                                                                 -1000.0,
                                                                 "@3211308"
                                                             ],
@@ -679,11 +679,11 @@
                                                         },
                                                         {
                                                             "type": "TextLookupInt",
-                                                            "textId": 75,
-                                                            "dataSetId": 73,
+                                                            "textId": 71,
+                                                            "dataSetId": 2097197,
                                                             "indexId": [
-                                                                74.0,
-                                                                74.0
+                                                                70.0,
+                                                                70.0
                                                             ]
                                                         },
                                                         {
@@ -717,7 +717,7 @@
                                                             "paddingRight": 0.0,
                                                             "paddingTop": 0.0,
                                                             "paddingBottom": 0.0,
-                                                            "textId": 75,
+                                                            "textId": 71,
                                                             "flags": 0,
                                                             "color": "0xff1e2a1e",
                                                             "fontSize": [
@@ -753,7 +753,7 @@
                                                             "paddingRight": 0.0,
                                                             "paddingTop": 0.0,
                                                             "paddingBottom": 0.0,
-                                                            "textId": 76,
+                                                            "textId": 72,
                                                             "flags": 0,
                                                             "color": "0xff1e2a1e",
                                                             "fontSize": [
@@ -797,13 +797,28 @@
                                             "list": [
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 77,
+                                                    "textId": 73,
                                                     "text": "{\"entityId\":\"climate.hallway\",\"action\":\"temperature_down\"}"
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 78,
+                                                    "textId": 74,
                                                     "text": "▼"
+                                                },
+                                                {
+                                                    "$tags": [
+                                                        "EXPRESSION"
+                                                    ],
+                                                    "type": "FloatExpression",
+                                                    "id": 77,
+                                                    "srcValues": [
+                                                        "@75",
+                                                        "@76",
+                                                        "@3211270",
+                                                        2.0,
+                                                        "@3211268"
+                                                    ],
+                                                    "animation": null
                                                 },
                                                 {
                                                     "$tags": [
@@ -821,23 +836,8 @@
                                                     "animation": null
                                                 },
                                                 {
-                                                    "$tags": [
-                                                        "EXPRESSION"
-                                                    ],
-                                                    "type": "FloatExpression",
-                                                    "id": 85,
-                                                    "srcValues": [
-                                                        "@83",
-                                                        "@84",
-                                                        "@3211270",
-                                                        2.0,
-                                                        "@3211268"
-                                                    ],
-                                                    "animation": null
-                                                },
-                                                {
                                                     "type": "ColorExpression",
-                                                    "id": 87,
+                                                    "id": 83,
                                                     "mode": "TWEEN",
                                                     "startColor": [
                                                         -4342339.0,
@@ -848,18 +848,18 @@
                                                         -1683200.0
                                                     ],
                                                     "tween": [
-                                                        "@86",
-                                                        "@86"
+                                                        "@82",
+                                                        "@82"
                                                     ]
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 88,
+                                                    "textId": 84,
                                                     "text": "{\"entityId\":\"climate.hallway\",\"action\":\"temperature_up\"}"
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 89,
+                                                    "textId": 85,
                                                     "text": "▲"
                                                 },
                                                 {
@@ -867,10 +867,10 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 92,
+                                                    "id": 88,
                                                     "srcValues": [
-                                                        "@90",
-                                                        "@91",
+                                                        "@86",
+                                                        "@87",
                                                         "@3211270",
                                                         2.0,
                                                         "@3211268"
@@ -898,13 +898,13 @@
                                                     "list": [
                                                         {
                                                             "type": "ComponentValue",
-                                                            "valueId": 79,
+                                                            "valueId": 75,
                                                             "componentValueType": "WIDTH",
                                                             "componentId": -1000018
                                                         },
                                                         {
                                                             "type": "ComponentValue",
-                                                            "valueId": 80,
+                                                            "valueId": 76,
                                                             "componentValueType": "HEIGHT",
                                                             "componentId": -1000018
                                                         },
@@ -926,7 +926,7 @@
                                                                         "A11Y"
                                                                     ],
                                                                     "type": "CoreSemantics",
-                                                                    "contentDescriptionId": 78,
+                                                                    "contentDescriptionId": 74,
                                                                     "role": "BUTTON",
                                                                     "textId": 0,
                                                                     "stateDescriptionId": 0,
@@ -958,20 +958,20 @@
                                                                 },
                                                                 {
                                                                     "topStart": [
-                                                                        "@81",
-                                                                        "@81"
+                                                                        "@77",
+                                                                        "@77"
                                                                     ],
                                                                     "topEnd": [
-                                                                        "@81",
-                                                                        "@81"
+                                                                        "@77",
+                                                                        "@77"
                                                                     ],
                                                                     "bottomStart": [
-                                                                        "@81",
-                                                                        "@81"
+                                                                        "@77",
+                                                                        "@77"
                                                                     ],
                                                                     "bottomEnd": [
-                                                                        "@81",
-                                                                        "@81"
+                                                                        "@77",
+                                                                        "@77"
                                                                     ],
                                                                     "$tags": [
                                                                         "MODIFIER"
@@ -1043,7 +1043,7 @@
                                                             "paddingRight": 0.0,
                                                             "paddingTop": 0.0,
                                                             "paddingBottom": 0.0,
-                                                            "textId": 78,
+                                                            "textId": 74,
                                                             "flags": 0,
                                                             "color": "0xff4a4a48",
                                                             "fontSize": [
@@ -1077,13 +1077,13 @@
                                                     "list": [
                                                         {
                                                             "type": "ComponentValue",
-                                                            "valueId": 83,
+                                                            "valueId": 79,
                                                             "componentValueType": "WIDTH",
                                                             "componentId": -1000022
                                                         },
                                                         {
                                                             "type": "ComponentValue",
-                                                            "valueId": 84,
+                                                            "valueId": 80,
                                                             "componentValueType": "HEIGHT",
                                                             "componentId": -1000022
                                                         },
@@ -1117,20 +1117,20 @@
                                                                 },
                                                                 {
                                                                     "topStart": [
-                                                                        "@85",
-                                                                        "@85"
+                                                                        "@81",
+                                                                        "@81"
                                                                     ],
                                                                     "topEnd": [
-                                                                        "@85",
-                                                                        "@85"
+                                                                        "@81",
+                                                                        "@81"
                                                                     ],
                                                                     "bottomStart": [
-                                                                        "@85",
-                                                                        "@85"
+                                                                        "@81",
+                                                                        "@81"
                                                                     ],
                                                                     "bottomEnd": [
-                                                                        "@85",
-                                                                        "@85"
+                                                                        "@81",
+                                                                        "@81"
                                                                     ],
                                                                     "$tags": [
                                                                         "MODIFIER"
@@ -1148,7 +1148,7 @@
                                                                     "y": 0.0,
                                                                     "width": 0.0,
                                                                     "height": 0.0,
-                                                                    "colorId": 87,
+                                                                    "colorId": 83,
                                                                     "shapeType": "RECTANGLE"
                                                                 }
                                                             ]
@@ -1175,13 +1175,13 @@
                                                     "list": [
                                                         {
                                                             "type": "ComponentValue",
-                                                            "valueId": 90,
+                                                            "valueId": 86,
                                                             "componentValueType": "WIDTH",
                                                             "componentId": -1000024
                                                         },
                                                         {
                                                             "type": "ComponentValue",
-                                                            "valueId": 91,
+                                                            "valueId": 87,
                                                             "componentValueType": "HEIGHT",
                                                             "componentId": -1000024
                                                         },
@@ -1203,7 +1203,7 @@
                                                                         "A11Y"
                                                                     ],
                                                                     "type": "CoreSemantics",
-                                                                    "contentDescriptionId": 89,
+                                                                    "contentDescriptionId": 85,
                                                                     "role": "BUTTON",
                                                                     "textId": 0,
                                                                     "stateDescriptionId": 0,
@@ -1235,20 +1235,20 @@
                                                                 },
                                                                 {
                                                                     "topStart": [
-                                                                        "@92",
-                                                                        "@92"
+                                                                        "@88",
+                                                                        "@88"
                                                                     ],
                                                                     "topEnd": [
-                                                                        "@92",
-                                                                        "@92"
+                                                                        "@88",
+                                                                        "@88"
                                                                     ],
                                                                     "bottomStart": [
-                                                                        "@92",
-                                                                        "@92"
+                                                                        "@88",
+                                                                        "@88"
                                                                     ],
                                                                     "bottomEnd": [
-                                                                        "@92",
-                                                                        "@92"
+                                                                        "@88",
+                                                                        "@88"
                                                                     ],
                                                                     "$tags": [
                                                                         "MODIFIER"
@@ -1320,7 +1320,7 @@
                                                             "paddingRight": 0.0,
                                                             "paddingTop": 0.0,
                                                             "paddingBottom": 0.0,
-                                                            "textId": 89,
+                                                            "textId": 85,
                                                             "flags": 0,
                                                             "color": "0xff4a4a48",
                                                             "fontSize": [

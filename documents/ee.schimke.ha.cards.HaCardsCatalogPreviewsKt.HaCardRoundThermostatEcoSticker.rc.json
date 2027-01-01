@@ -70,42 +70,42 @@
         },
         {
             "type": "NamedVariable",
-            "varId": 648,
+            "varId": 647,
             "varName": "USER:climate.upstairs.preset_code",
             "varType": "FLOAT_TYPE"
         },
         {
             "type": "FloatConstant",
-            "id": 648,
+            "id": 647,
             "value": 1.0
         },
         {
             "type": "NamedVariable",
-            "varId": 667,
+            "varId": 664,
             "varName": "USER:climate.upstairs.state",
             "varType": "STRING_TYPE"
         },
         {
             "type": "TextData",
-            "textId": 667,
+            "textId": 664,
             "text": "Heat"
         },
         {
             "type": "TextTransform",
-            "id": 668,
-            "source": 667,
+            "id": 665,
+            "source": 664,
             "start": 0.0,
             "end": -1.0
         },
         {
             "type": "NamedVariable",
-            "varId": 680,
+            "varId": 675,
             "varName": "USER:climate.upstairs.current_humidity",
             "varType": "FLOAT_TYPE"
         },
         {
             "type": "FloatConstant",
-            "id": 680,
+            "id": 675,
             "value": 50.0
         },
         {
@@ -11269,7 +11269,7 @@
                                                 },
                                                 {
                                                     "type": "IdListData",
-                                                    "id": 645,
+                                                    "id": 2097194,
                                                     "ids": [
                                                         "[I@865dd6"
                                                     ]
@@ -11279,7 +11279,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 646,
+                                                    "id": 645,
                                                     "srcValues": [
                                                         0.05,
                                                         "@66",
@@ -11292,16 +11292,16 @@
                                                 },
                                                 {
                                                     "type": "TextLookupInt",
-                                                    "textId": 647,
-                                                    "dataSetId": 645,
+                                                    "textId": 646,
+                                                    "dataSetId": 2097194,
                                                     "indexId": [
-                                                        646.0,
-                                                        646.0
+                                                        645.0,
+                                                        645.0
                                                     ]
                                                 },
                                                 {
                                                     "type": "DrawTextAnchored",
-                                                    "textId": 647,
+                                                    "textId": 646,
                                                     "x": [
                                                         "@62",
                                                         "@62"
@@ -11349,12 +11349,12 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 649,
+                                                    "id": 648,
                                                     "srcValues": [
                                                         1.0,
                                                         0.0,
                                                         1.0,
-                                                        "@648",
+                                                        "@647",
                                                         "@3211266",
                                                         "@3211274",
                                                         "@3211290"
@@ -11363,7 +11363,7 @@
                                                 },
                                                 {
                                                     "type": "ColorExpression",
-                                                    "id": 650,
+                                                    "id": 649,
                                                     "mode": "TWEEN",
                                                     "startColor": [
                                                         1.6777215E7,
@@ -11374,8 +11374,8 @@
                                                         -9647265.0
                                                     ],
                                                     "tween": [
-                                                        "@649",
-                                                        "@649"
+                                                        "@648",
+                                                        "@648"
                                                     ]
                                                 },
                                                 {
@@ -11383,7 +11383,7 @@
                                                     "paintBundle": {
                                                         "type": "PaintBundle",
                                                         "operations": [
-                                                            "{type=ColorId, id=650}",
+                                                            "{type=ColorId, id=649}",
                                                             "{type=TextSize, size={type=Value, value=12.0}}"
                                                         ]
                                                     }
@@ -11393,7 +11393,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 651,
+                                                    "id": 650,
                                                     "srcValues": [
                                                         "@334",
                                                         "@46",
@@ -11408,7 +11408,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 652,
+                                                    "id": 651,
                                                     "srcValues": [
                                                         "@335",
                                                         "@333",
@@ -11426,18 +11426,18 @@
                                                         "@335"
                                                     ],
                                                     "right": [
-                                                        "@651",
-                                                        "@651"
+                                                        "@650",
+                                                        "@650"
                                                     ],
                                                     "bottom": [
-                                                        "@652",
-                                                        "@652"
+                                                        "@651",
+                                                        "@651"
                                                     ],
                                                     "type": "DrawOval"
                                                 },
                                                 {
                                                     "type": "ColorExpression",
-                                                    "id": 653,
+                                                    "id": 652,
                                                     "mode": "TWEEN",
                                                     "startColor": [
                                                         1.6777215E7,
@@ -11448,8 +11448,8 @@
                                                         -1.3664974E7
                                                     ],
                                                     "tween": [
-                                                        "@649",
-                                                        "@649"
+                                                        "@648",
+                                                        "@648"
                                                     ]
                                                 },
                                                 {
@@ -11457,7 +11457,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 654,
+                                                    "id": 653,
                                                     "srcValues": [
                                                         "@46",
                                                         153.33333,
@@ -11470,8 +11470,8 @@
                                                     "paintBundle": {
                                                         "type": "PaintBundle",
                                                         "operations": [
-                                                            "{type=ColorId, id=653}",
-                                                            "{type=StrokeWidth, width={type=Variable, id=654}}",
+                                                            "{type=ColorId, id=652}",
+                                                            "{type=StrokeWidth, width={type=Variable, id=653}}",
                                                             "{type=StrokeCap, cap=1}",
                                                             "{type=Style, style=1}"
                                                         ]
@@ -11482,7 +11482,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 655,
+                                                    "id": 654,
                                                     "srcValues": [
                                                         "@48",
                                                         "@46",
@@ -11497,7 +11497,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 656,
+                                                    "id": 655,
                                                     "srcValues": [
                                                         "@48",
                                                         "@46",
@@ -11509,16 +11509,16 @@
                                                 },
                                                 {
                                                     "startX": [
-                                                        "@655",
-                                                        "@655"
+                                                        "@654",
+                                                        "@654"
                                                     ],
                                                     "startY": [
                                                         "@64",
                                                         "@64"
                                                     ],
                                                     "endX": [
-                                                        "@656",
-                                                        "@656"
+                                                        "@655",
+                                                        "@655"
                                                     ],
                                                     "endY": [
                                                         "@64",
@@ -11581,17 +11581,17 @@
                                             "list": [
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 657,
+                                                    "textId": 656,
                                                     "text": ""
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 658,
+                                                    "textId": 657,
                                                     "text": "COOLING"
                                                 },
                                                 {
                                                     "type": "IdListData",
-                                                    "id": 659,
+                                                    "id": 2097195,
                                                     "ids": [
                                                         "[I@4da4253"
                                                     ]
@@ -11601,7 +11601,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 660,
+                                                    "id": 658,
                                                     "srcValues": [
                                                         1.0,
                                                         0.0,
@@ -11615,21 +11615,21 @@
                                                 },
                                                 {
                                                     "type": "TextLookupInt",
-                                                    "textId": 661,
-                                                    "dataSetId": 659,
+                                                    "textId": 659,
+                                                    "dataSetId": 2097195,
                                                     "indexId": [
-                                                        660.0,
-                                                        660.0
+                                                        658.0,
+                                                        658.0
                                                     ]
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 662,
+                                                    "textId": 660,
                                                     "text": "HEATING"
                                                 },
                                                 {
                                                     "type": "IdListData",
-                                                    "id": 663,
+                                                    "id": 2097196,
                                                     "ids": [
                                                         "[I@3972a855"
                                                     ]
@@ -11639,7 +11639,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 664,
+                                                    "id": 661,
                                                     "srcValues": [
                                                         1.0,
                                                         0.0,
@@ -11653,21 +11653,21 @@
                                                 },
                                                 {
                                                     "type": "TextLookupInt",
-                                                    "textId": 665,
-                                                    "dataSetId": 663,
+                                                    "textId": 662,
+                                                    "dataSetId": 2097196,
                                                     "indexId": [
-                                                        664.0,
-                                                        664.0
+                                                        661.0,
+                                                        661.0
                                                     ]
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 666,
+                                                    "textId": 663,
                                                     "text": "google:Inter"
                                                 },
                                                 {
                                                     "type": "TextFromFloat",
-                                                    "textId": 669,
+                                                    "textId": 666,
                                                     "value": [
                                                         "@69",
                                                         "@69"
@@ -11681,7 +11681,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 670,
+                                                    "id": 667,
                                                     "srcValues": [
                                                         "@69",
                                                         "@3211281"
@@ -11690,10 +11690,10 @@
                                                 },
                                                 {
                                                     "type": "TextFromFloat",
-                                                    "textId": 671,
+                                                    "textId": 668,
                                                     "value": [
-                                                        "@670",
-                                                        "@670"
+                                                        "@667",
+                                                        "@667"
                                                     ],
                                                     "digitsBefore": 255,
                                                     "digitsAfter": 0,
@@ -11701,7 +11701,7 @@
                                                 },
                                                 {
                                                     "type": "IdListData",
-                                                    "id": 672,
+                                                    "id": 2097197,
                                                     "ids": [
                                                         "[I@62e7f11d"
                                                     ]
@@ -11711,11 +11711,11 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 673,
+                                                    "id": 669,
                                                     "srcValues": [
                                                         0.05,
                                                         "@69",
-                                                        "@670",
+                                                        "@667",
                                                         "@3211266",
                                                         "@3211274",
                                                         "@3211308"
@@ -11724,16 +11724,16 @@
                                                 },
                                                 {
                                                     "type": "TextLookupInt",
-                                                    "textId": 674,
-                                                    "dataSetId": 672,
+                                                    "textId": 670,
+                                                    "dataSetId": 2097197,
                                                     "indexId": [
-                                                        673.0,
-                                                        673.0
+                                                        669.0,
+                                                        669.0
                                                     ]
                                                 },
                                                 {
                                                     "type": "IdListData",
-                                                    "id": 675,
+                                                    "id": 2097198,
                                                     "ids": [
                                                         "[I@503d687a"
                                                     ]
@@ -11743,7 +11743,7 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 676,
+                                                    "id": 671,
                                                     "srcValues": [
                                                         "@69",
                                                         -1000.0,
@@ -11753,29 +11753,29 @@
                                                 },
                                                 {
                                                     "type": "TextLookupInt",
-                                                    "textId": 677,
-                                                    "dataSetId": 675,
+                                                    "textId": 672,
+                                                    "dataSetId": 2097198,
                                                     "indexId": [
-                                                        676.0,
-                                                        676.0
+                                                        671.0,
+                                                        671.0
                                                     ]
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 678,
+                                                    "textId": 673,
                                                     "text": "°C"
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 679,
+                                                    "textId": 674,
                                                     "text": "Humidity "
                                                 },
                                                 {
                                                     "type": "TextFromFloat",
-                                                    "textId": 681,
+                                                    "textId": 676,
                                                     "value": [
-                                                        "@680",
-                                                        "@680"
+                                                        "@675",
+                                                        "@675"
                                                     ],
                                                     "digitsBefore": 255,
                                                     "digitsAfter": 0,
@@ -11783,24 +11783,24 @@
                                                 },
                                                 {
                                                     "type": "TextMerge",
-                                                    "id": 682,
-                                                    "leftId": 679,
-                                                    "rightId": 681
+                                                    "id": 677,
+                                                    "leftId": 674,
+                                                    "rightId": 676
                                                 },
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 683,
+                                                    "textId": 678,
                                                     "text": "%"
                                                 },
                                                 {
                                                     "type": "TextMerge",
-                                                    "id": 684,
-                                                    "leftId": 682,
-                                                    "rightId": 683
+                                                    "id": 679,
+                                                    "leftId": 677,
+                                                    "rightId": 678
                                                 },
                                                 {
                                                     "type": "IdListData",
-                                                    "id": 685,
+                                                    "id": 2097199,
                                                     "ids": [
                                                         "[I@6a370f4"
                                                     ]
@@ -11810,12 +11810,12 @@
                                                         "EXPRESSION"
                                                     ],
                                                     "type": "FloatExpression",
-                                                    "id": 686,
+                                                    "id": 680,
                                                     "srcValues": [
                                                         1.0,
                                                         0.0,
                                                         0.0,
-                                                        "@680",
+                                                        "@675",
                                                         "@3211266",
                                                         "@3211290"
                                                     ],
@@ -11823,11 +11823,11 @@
                                                 },
                                                 {
                                                     "type": "TextLookupInt",
-                                                    "textId": 687,
-                                                    "dataSetId": 685,
+                                                    "textId": 681,
+                                                    "dataSetId": 2097199,
                                                     "indexId": [
-                                                        686.0,
-                                                        686.0
+                                                        680.0,
+                                                        680.0
                                                     ]
                                                 },
                                                 {
@@ -11861,7 +11861,7 @@
                                                     "paddingRight": 0.0,
                                                     "paddingTop": 0.0,
                                                     "paddingBottom": 0.0,
-                                                    "textId": 665,
+                                                    "textId": 662,
                                                     "flags": 0,
                                                     "color": "0xffffffff",
                                                     "fontSize": [
@@ -11870,7 +11870,7 @@
                                                     ],
                                                     "fontStyle": 0,
                                                     "fontWeight": 500.0,
-                                                    "fontFamilyId": 666,
+                                                    "fontFamilyId": 663,
                                                     "textAlign": 5
                                                 },
                                                 {
@@ -11897,7 +11897,7 @@
                                                     "paddingRight": 0.0,
                                                     "paddingTop": 0.0,
                                                     "paddingBottom": 0.0,
-                                                    "textId": 677,
+                                                    "textId": 672,
                                                     "flags": 0,
                                                     "color": "0xffffffff",
                                                     "fontSize": [
@@ -11906,7 +11906,7 @@
                                                     ],
                                                     "fontStyle": 0,
                                                     "fontWeight": 600.0,
-                                                    "fontFamilyId": 666,
+                                                    "fontFamilyId": 663,
                                                     "textAlign": 5
                                                 },
                                                 {
@@ -11933,7 +11933,7 @@
                                                     "paddingRight": 0.0,
                                                     "paddingTop": 0.0,
                                                     "paddingBottom": 0.0,
-                                                    "textId": 687,
+                                                    "textId": 681,
                                                     "flags": 0,
                                                     "color": "0xb8ffffff",
                                                     "fontSize": [
@@ -11942,7 +11942,7 @@
                                                     ],
                                                     "fontStyle": 0,
                                                     "fontWeight": 400.0,
-                                                    "fontFamilyId": 666,
+                                                    "fontFamilyId": 663,
                                                     "textAlign": 5
                                                 }
                                             ],
@@ -11976,12 +11976,12 @@
                                     "list": [
                                         {
                                             "type": "TextData",
-                                            "textId": 688,
+                                            "textId": 682,
                                             "text": "{\"entityId\":\"climate.upstairs\",\"action\":\"temperature_down\"}"
                                         },
                                         {
                                             "type": "TextData",
-                                            "textId": 689,
+                                            "textId": 683,
                                             "text": "Lower set point"
                                         },
                                         {
@@ -11989,10 +11989,10 @@
                                                 "EXPRESSION"
                                             ],
                                             "type": "FloatExpression",
-                                            "id": 692,
+                                            "id": 686,
                                             "srcValues": [
-                                                "@690",
-                                                "@691",
+                                                "@684",
+                                                "@685",
                                                 "@3211270",
                                                 2.0,
                                                 "@3211268"
@@ -12001,12 +12001,12 @@
                                         },
                                         {
                                             "type": "TextData",
-                                            "textId": 695,
+                                            "textId": 689,
                                             "text": "{\"entityId\":\"climate.upstairs\",\"action\":\"temperature_up\"}"
                                         },
                                         {
                                             "type": "TextData",
-                                            "textId": 696,
+                                            "textId": 690,
                                             "text": "Raise set point"
                                         },
                                         {
@@ -12014,10 +12014,10 @@
                                                 "EXPRESSION"
                                             ],
                                             "type": "FloatExpression",
-                                            "id": 699,
+                                            "id": 693,
                                             "srcValues": [
-                                                "@697",
-                                                "@698",
+                                                "@691",
+                                                "@692",
                                                 "@3211270",
                                                 2.0,
                                                 "@3211268"
@@ -12045,18 +12045,18 @@
                                             "list": [
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 694,
+                                                    "textId": 688,
                                                     "text": "−"
                                                 },
                                                 {
                                                     "type": "ComponentValue",
-                                                    "valueId": 690,
+                                                    "valueId": 684,
                                                     "componentValueType": "WIDTH",
                                                     "componentId": -1000018
                                                 },
                                                 {
                                                     "type": "ComponentValue",
-                                                    "valueId": 691,
+                                                    "valueId": 685,
                                                     "componentValueType": "HEIGHT",
                                                     "componentId": -1000018
                                                 },
@@ -12078,7 +12078,7 @@
                                                                 "A11Y"
                                                             ],
                                                             "type": "CoreSemantics",
-                                                            "contentDescriptionId": 689,
+                                                            "contentDescriptionId": 683,
                                                             "role": "BUTTON",
                                                             "textId": 0,
                                                             "stateDescriptionId": 0,
@@ -12110,20 +12110,20 @@
                                                         },
                                                         {
                                                             "topStart": [
-                                                                "@692",
-                                                                "@692"
+                                                                "@686",
+                                                                "@686"
                                                             ],
                                                             "topEnd": [
-                                                                "@692",
-                                                                "@692"
+                                                                "@686",
+                                                                "@686"
                                                             ],
                                                             "bottomStart": [
-                                                                "@692",
-                                                                "@692"
+                                                                "@686",
+                                                                "@686"
                                                             ],
                                                             "bottomEnd": [
-                                                                "@692",
-                                                                "@692"
+                                                                "@686",
+                                                                "@686"
                                                             ],
                                                             "$tags": [
                                                                 "MODIFIER"
@@ -12195,7 +12195,7 @@
                                                     "paddingRight": 0.0,
                                                     "paddingTop": 0.0,
                                                     "paddingBottom": 0.0,
-                                                    "textId": 694,
+                                                    "textId": 688,
                                                     "flags": 0,
                                                     "color": "0xff4a4a48",
                                                     "fontSize": [
@@ -12204,7 +12204,7 @@
                                                     ],
                                                     "fontStyle": 0,
                                                     "fontWeight": 400.0,
-                                                    "fontFamilyId": 666,
+                                                    "fontFamilyId": 663,
                                                     "textAlign": 5
                                                 }
                                             ],
@@ -12229,18 +12229,18 @@
                                             "list": [
                                                 {
                                                     "type": "TextData",
-                                                    "textId": 700,
+                                                    "textId": 694,
                                                     "text": "+"
                                                 },
                                                 {
                                                     "type": "ComponentValue",
-                                                    "valueId": 697,
+                                                    "valueId": 691,
                                                     "componentValueType": "WIDTH",
                                                     "componentId": -1000022
                                                 },
                                                 {
                                                     "type": "ComponentValue",
-                                                    "valueId": 698,
+                                                    "valueId": 692,
                                                     "componentValueType": "HEIGHT",
                                                     "componentId": -1000022
                                                 },
@@ -12262,7 +12262,7 @@
                                                                 "A11Y"
                                                             ],
                                                             "type": "CoreSemantics",
-                                                            "contentDescriptionId": 696,
+                                                            "contentDescriptionId": 690,
                                                             "role": "BUTTON",
                                                             "textId": 0,
                                                             "stateDescriptionId": 0,
@@ -12294,20 +12294,20 @@
                                                         },
                                                         {
                                                             "topStart": [
-                                                                "@699",
-                                                                "@699"
+                                                                "@693",
+                                                                "@693"
                                                             ],
                                                             "topEnd": [
-                                                                "@699",
-                                                                "@699"
+                                                                "@693",
+                                                                "@693"
                                                             ],
                                                             "bottomStart": [
-                                                                "@699",
-                                                                "@699"
+                                                                "@693",
+                                                                "@693"
                                                             ],
                                                             "bottomEnd": [
-                                                                "@699",
-                                                                "@699"
+                                                                "@693",
+                                                                "@693"
                                                             ],
                                                             "$tags": [
                                                                 "MODIFIER"
@@ -12379,7 +12379,7 @@
                                                     "paddingRight": 0.0,
                                                     "paddingTop": 0.0,
                                                     "paddingBottom": 0.0,
-                                                    "textId": 700,
+                                                    "textId": 694,
                                                     "flags": 0,
                                                     "color": "0xff4a4a48",
                                                     "fontSize": [
@@ -12388,7 +12388,7 @@
                                                     ],
                                                     "fontStyle": 0,
                                                     "fontWeight": 400.0,
-                                                    "fontFamilyId": 666,
+                                                    "fontFamilyId": 663,
                                                     "textAlign": 5
                                                 }
                                             ],
