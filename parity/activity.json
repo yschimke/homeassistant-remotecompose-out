@@ -1,11 +1,83 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2027-01-01T11:11:15.802Z",
+  "generatedAt": "2027-01-01T16:00:12.896Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "34c50c665f01df37f49d3fd2e46f7ba5add7ac56",
+        "subject": "fix(cards): keep a card's needle on its dial in the web player (#2236)",
+        "at": "2027-01-01T15:52:24Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "fe19e64b5afe15d836b7f7a1c92662068dba810c",
+        "subject": "fix(wall): show the pictures inside a design together (#2238)",
+        "at": "2027-01-01T15:50:59Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "fb2590eba73aadcdf6104ba24750f39414e3547c",
+        "subject": "fix(wall): write a log line a few bytes at a time, and say what made the rows slip (#2237)",
+        "at": "2027-01-01T15:43:38Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "dcf1fead33344b4a01a299232f72816d6affa002",
+        "subject": "fix(wall): draw pages that nest deeper, and list one that doesn't load (#2235)",
+        "at": "2027-01-01T14:42:27Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "c12261bc08a67a1408e42d4ac4277116168b4285",
+        "subject": "fix(wall): know a touch from where and when it began, however long a frame takes (#2233)",
+        "at": "2027-01-01T13:53:22Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "32365d00644dde1c2c98dc9e37021e190a27c98b",
+        "subject": "chore(main): release 1.21.0 (#2229)",
+        "at": "2027-01-01T12:41:50Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2d924aeb059d11a994c5e26e9f850619ecb3ec17",
+        "subject": "feat(app): manage wall panels from the phone, web and desktop (#2230)",
+        "at": "2027-01-01T12:40:46Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "abc74332e37e05b00ed17bb7764189babe089585",
+        "subject": "fix(wall): wait longer after each failure, also when the panel's report is answered (#2232)",
+        "at": "2027-01-01T11:49:45Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "d10ae80b5168365753465356bea741b85af871d1",
+        "subject": "feat(wall): make each wall panel a device that automations can control (#2225)",
+        "at": "2027-01-01T11:35:08Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "4831ff2586fb3771092dfa330450bfac1c2e7bf3",
         "subject": "fix(cards): keep a note's edge mark clear of its text on low-density screens (#2228)",
@@ -411,78 +483,6 @@
         "subject": "chore(main): release 1.17.0 (#2156)",
         "at": "2026-12-30T10:45:13Z",
         "author": "github-actions[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0d43f048b50984aba87ee8a371614515d16ca058",
-        "subject": "feat(widget): say when a home screen widget can't show its design (#2176)",
-        "at": "2026-12-30T10:44:57Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a7e85507a58b4c4e06d4ca8173fe247483a4470c",
-        "subject": "ci: update the release PR's Maven comment when skip-maven changes (#2175)",
-        "at": "2026-12-30T10:34:26Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "5097cfb86842879bd4745112586c5007c4f8b72b",
-        "subject": "feat: buttons to change page and dashboard in the terminal client (#2174)",
-        "at": "2026-12-30T09:57:15Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "26d13f401c1a958df3c1ba774d0624600d7c94bd",
-        "subject": "build(wall-panel): move to the current esp crates as one set (#2173)",
-        "at": "2026-12-30T09:56:50Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "e1a1bbceff44b80b6813c6ca8bb307d1e88ee2c4",
-        "subject": "fix(wall-panel): build again after two crate updates merged alone (#2172)",
-        "at": "2026-12-30T09:08:14Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a59b6122dfdece5c90e9ee7d8282013247dcf5d8",
-        "subject": "fix(deps): update rust crate miniz_oxide to 0.9 (#2171)",
-        "at": "2026-12-30T08:54:00Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a7f09141e3c4c16aaeac0b891156322a144fc497",
-        "subject": "fix(deps): update rust crate esp-bootloader-esp-idf to 0.7.0 (#2163)",
-        "at": "2026-12-30T08:37:20Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "487a5bd9effebb056389cee2931acd38293a46f5",
-        "subject": "feat: show dashboards live in a terminal (#2161)",
-        "at": "2026-12-30T08:34:42Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3cc469c7889d7888fde00d3663b4f1564040e46f",
-        "subject": "fix: stop live camera video crashing the released app (#2166)",
-        "at": "2026-12-30T08:34:37Z",
-        "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
       }
