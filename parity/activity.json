@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2027-01-01T10:59:55.497Z",
+  "generatedAt": "2027-01-01T11:11:15.802Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "4831ff2586fb3771092dfa330450bfac1c2e7bf3",
+        "subject": "fix(cards): keep a note's edge mark clear of its text on low-density screens (#2228)",
+        "at": "2027-01-01T10:51:44Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "0914d41a3639b76352b2ad29c02c9de2c849d7fa",
         "subject": "feat(wall): fill a wall panel's screens with rich cards (#2227)",
@@ -474,14 +482,6 @@
         "sha": "3cc469c7889d7888fde00d3663b4f1564040e46f",
         "subject": "fix: stop live camera video crashing the released app (#2166)",
         "at": "2026-12-30T08:34:37Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "bfe1330ccadc696f659488a55d19b0550c411271",
-        "subject": "fix(wall-panel): keep unbuilt dependency bumps out of the firmware (#2167)",
-        "at": "2026-12-30T08:25:02Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
