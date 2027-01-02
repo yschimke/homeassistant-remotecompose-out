@@ -1,11 +1,91 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2027-01-01T21:39:26.944Z",
+  "generatedAt": "2027-01-02T09:59:14.068Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/homeassistant-remotecompose",
     "ref": "main",
     "events": [
+      {
+        "sha": "ec237486242a814528fde4b1008331221627e0ba",
+        "subject": "test(cards): try the player's data extensions for card updates (#2270)",
+        "at": "2027-01-02T09:50:50Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "82953531bfe9db83021d7e7899bf0dafb5753f2f",
+        "subject": "feat(wall): estimate how fast other chips would draw the panel (#2268)",
+        "at": "2027-01-02T09:34:24Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "d246b5399815105609f32aaf001004dc20cc2752",
+        "subject": "perf(wall): fetch the display's next rows ahead while the panel draws (#2267)",
+        "at": "2027-01-02T01:34:27Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "b5e34a06b334bbe0571c5ec28ea4a5778b8b8455",
+        "subject": "feat(wall): have the simulator's data cache fetch ahead (#2265)",
+        "at": "2027-01-02T01:07:57Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "4a7a48f2e5834e91e6a4ad3642a967308e831674",
+        "subject": "fix(wall): keep the picture in place while the panel's memory is busy (#2264)",
+        "at": "2027-01-02T00:38:27Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "046753c6b3470a120125d2371d0a712c99170010",
+        "subject": "chore(main): release 1.23.0 (#2254)",
+        "at": "2027-01-01T23:38:22Z",
+        "author": "github-actions[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "dc9eb37447469faa6c86be6c6634e5325d3b14e1",
+        "subject": "fix(wall): keep the display's place after something blocks the panel (#2263)",
+        "at": "2027-01-01T23:05:14Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "c0f82fc136acc6f6abcb204486ceee0d874e449d",
+        "subject": "fix(wall): don't ring a card for a moment when a swipe begins on it (#2262)",
+        "at": "2027-01-01T22:04:13Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "2bd8c314ffd2c69387c07c77d7b63e88e806c49c",
+        "subject": "fix(wall): keep the cards below a display stall where they are, without moving good pictures (#2260)",
+        "at": "2027-01-01T21:45:43Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "c4a693df29df33f48ee4c495c0ec4baaef6a19c6",
+        "subject": "fix(wall): count a mark on what is touched as the panel's answer (#2261)",
+        "at": "2027-01-01T21:40:56Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "a6deeb1a9008821d54ed2e2be7a5037cf56f585d",
         "subject": "fix(cards): keep the letters of a round thermostat's name whole where text is larger (#2259)",
@@ -402,86 +482,6 @@
         "sha": "70e989e2c790f835299097482c428eabb0d0ab35",
         "subject": "feat(wall): draw a card's own design on a wall panel's shared screen (#2201)",
         "at": "2026-12-31T10:42:02Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "42a1c8ecd380a0e4d8d7d6ca3fd52e47636ba461",
-        "subject": "chore(deps): update dependency firebase-tools to v16 (#2195)",
-        "at": "2026-12-31T10:41:39Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "eef9ef394fab6b4f754da91453bc02932a14ea22",
-        "subject": "feat(wall-panel): show what a frame needs of the code cache, and simulate other boards (#2206)",
-        "at": "2026-12-31T10:40:17Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "24f11121f0b2c3df7959fb4aa044f0dff2e3aec4",
-        "subject": "fix(wall): draw missing backgrounds and keep pages beside a large design (#2205)",
-        "at": "2026-12-31T10:20:08Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "93340c517b0c61c3ea898098129a22ddb387e9f0",
-        "subject": "feat(wall): offer the card styles that suit a wall panel first (#2202)",
-        "at": "2026-12-31T10:07:58Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "68a492dba96eafa8a0f42f4986de015ac866fc7a",
-        "subject": "feat(wall): take designs of up to 512 KB on a wall panel (#2204)",
-        "at": "2026-12-31T10:07:54Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "28a43018c4699279723b28c9fdee324bb93e476d",
-        "subject": "feat(wall): see-through colours, tilted layers and cards that fit on the panel (#2203)",
-        "at": "2026-12-31T10:06:39Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "c790978ce289a46ebbaf1cd812cb27792cd326fc",
-        "subject": "feat(wall): photos and saved pages on a wall panel (#2198)",
-        "at": "2026-12-31T09:42:45Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "8f0a60ed58124e6ece4814d96c94373d27408ef2",
-        "subject": "fix: keep the LCARS and demo launcher icons whole in a circle (#2199)",
-        "at": "2026-12-31T09:34:13Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "1208d81f451e0a92854c3e84ea14433ac1ca0743",
-        "subject": "feat(wall): open the weather's details with a tap, and chart its readings (#2196)",
-        "at": "2026-12-31T09:02:23Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "43c6b27bbaa5cd51f38534d8a8402e90895cec59",
-        "subject": "feat(wall): show where a wall panel can go after a tap on nothing (#2197)",
-        "at": "2026-12-31T08:57:23Z",
         "author": "Yuri Schimke",
         "previewIds": [],
         "components": []
